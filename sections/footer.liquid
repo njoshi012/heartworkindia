@@ -103,6 +103,29 @@
     }
   }
 
+  /* Rounded corners on image boxes and cards, to match the footer card */
+  .prd-image-wrap,
+  #shopify-section-collections-grid .image-container,
+  #shopify-section-hero-slideshow .swiper-slide img {
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  .prd-image-wrap img { border-radius: 16px; }
+  .review-inside,
+  .faq-item,
+  .faq-tab-content .faq-item,
+  .tab-accordion-item,
+  .block-accordion > * {
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  @media (max-width: 767px) {
+    .prd-image-wrap,
+    #shopify-section-collections-grid .image-container,
+    .review-inside,
+    .faq-item { border-radius: 12px; }
+  }
+
   /* Collection card labels: readable over photos */
   #shopify-section-collections-grid .swiper-slide-caption .swiper-slide-text {
     font-weight: 600;
