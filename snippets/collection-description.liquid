@@ -94,9 +94,7 @@
           <h1>{{ title }}</h1>
           {% render 'collection-subtitle' %}
       </div>
-      {%- if collection_description -%}
-        <div class="category-page-description-text">{{- collection_description -}}</div>
-      {%- endif -%}
+      {%- comment -%} Description is shown at the bottom of the collection page (see main-collection-product-grid) {%- endcomment -%}
       {%- if settings.subcollection_vendor != 'none' -%}
       {%- if subcollection_vendor != 'none' and match or filter_vendor.values.size > 1 and results_count > 0 -%}
       {%- if subcollection_vendor == 'subcollection' -%}

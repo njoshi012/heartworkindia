@@ -337,6 +337,23 @@
     </div>
     <!-- /Two columns -->
 
+    {%- if settings.collection_description and collection.description != blank and current_page == 1 -%}
+      <div class="collection-bottom-description category-page-description-text text-center mx-auto">
+        {{- collection.description -}}
+      </div>
+      <style>
+        .collection-bottom-description {
+          max-width: 900px;
+          margin-top: 48px;
+          padding: 32px 16px 0;
+          border-top: 1px solid rgba(32, 42, 68, 0.15);
+          font-size: 14px;
+          line-height: 1.7;
+          color: #4a5160;
+        }
+      </style>
+    {%- endif -%}
+
     {% render 'facets-mobile-popup-container' results: collection, sort_by: sort_by %}
 
     </div>
