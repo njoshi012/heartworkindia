@@ -31,24 +31,24 @@
   }
 
   /* Faint heart pattern on the Pale Pink sections */
-  #shopify-section-hero-slideshow,
-  #shopify-section-hero-slideshow main-slider,
-  #shopify-section-hero-slideshow .swiper-slider-container,
-  #shopify-section-collections-grid > div,
-  #shopify-section-index_testimonials_wckhT8 > div,
-  #shopify-section-index_trust_badges_3TkKyJ {
+  [id^="shopify-section-"][id$="__hero-slideshow"],
+  [id^="shopify-section-"][id$="__hero-slideshow"] main-slider,
+  [id^="shopify-section-"][id$="__hero-slideshow"] .swiper-slider-container,
+  [id^="shopify-section-"][id$="__collections-grid"] > div,
+  [id^="shopify-section-"][id$="__index_testimonials_wckhT8"] > div,
+  [id^="shopify-section-"][id$="__index_trust_badges_3TkKyJ"] {
     background-color: #FDEAF3;
     background-image: url('{{ 'heartwork-hearts-faint.jpg' | asset_url }}');
     background-size: 340px 340px;
     background-repeat: repeat;
   }
   @media (max-width: 767px) {
-    #shopify-section-hero-slideshow,
-    #shopify-section-hero-slideshow main-slider,
-    #shopify-section-hero-slideshow .swiper-slider-container,
-    #shopify-section-collections-grid > div,
-    #shopify-section-index_testimonials_wckhT8 > div,
-    #shopify-section-index_trust_badges_3TkKyJ { background-size: 240px 240px; }
+    [id^="shopify-section-"][id$="__hero-slideshow"],
+    [id^="shopify-section-"][id$="__hero-slideshow"] main-slider,
+    [id^="shopify-section-"][id$="__hero-slideshow"] .swiper-slider-container,
+    [id^="shopify-section-"][id$="__collections-grid"] > div,
+    [id^="shopify-section-"][id$="__index_testimonials_wckhT8"] > div,
+    [id^="shopify-section-"][id$="__index_trust_badges_3TkKyJ"] { background-size: 240px 240px; }
   }
 
   /* Footer frame: heart pattern border around one Raspberry + Navy card */
@@ -107,8 +107,8 @@
 
   /* Rounded corners on image boxes and cards, to match the footer card */
   .prd-image-wrap,
-  #shopify-section-collections-grid .image-container,
-  #shopify-section-hero-slideshow .swiper-slide img {
+  [id^="shopify-section-"][id$="__collections-grid"] .image-container,
+  [id^="shopify-section-"][id$="__hero-slideshow"] .swiper-slide img {
     border-radius: 16px;
     overflow: hidden;
   }
@@ -123,13 +123,13 @@
   }
   @media (max-width: 767px) {
     .prd-image-wrap,
-    #shopify-section-collections-grid .image-container,
+    [id^="shopify-section-"][id$="__collections-grid"] .image-container,
     .review-inside,
     .faq-item { border-radius: 12px; }
   }
 
   /* Collection card labels: readable over photos */
-  #shopify-section-collections-grid .swiper-slide-caption .swiper-slide-text {
+  [id^="shopify-section-"][id$="__collections-grid"] .swiper-slide-caption .swiper-slide-text {
     font-weight: 600;
     text-shadow: 0 1px 8px rgba(32, 42, 68, 0.9), 0 0 2px rgba(32, 42, 68, 0.8);
   }
