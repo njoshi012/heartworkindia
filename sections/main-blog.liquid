@@ -1,0 +1,425 @@
+{% comment %}theme-check-disable UnusedAssign{% endcomment %}
+{%- liquid
+  if "ar he he-IL hi" contains localization.language.iso_code
+    assign rtl = '-rtl'
+  endif
+
+  if section.settings.layout == 'grid'
+    assign padding = 85
+    if section.blocks.size > 0
+      assign sizes = '(min-width: 1400px) 356px, (min-width: 1200px) 343px, (min-width: 992px) 280px, (min-width: 768px) 210px, calc(100vw - 30px)'
+    else
+      assign sizes = '(min-width: 1400px) 544px, (min-width: 1200px) 525px, (min-width: 992px) 451px, (min-width: 768px) 339px, (min-width: 576px) 258px, calc(100vw - 30px)'
+    endif
+
+  else
+    if section.blocks.size > 0
+      assign padding = 80
+      assign sizes = '(min-width: 1400px) 411px, (min-width: 1200px) 397px, (min-width: 992px) 342px, (min-width: 768px) 258px, (min-width: 576px) 258px, calc(100vw - 30px)'
+    else
+      assign padding = 57
+      assign sizes = '(min-width: 1400px) 478px, (min-width: 1200px) 462px, (min-width: 992px) 383px, (min-width: 768px) 290px, calc(100vw - 30px)'
+    endif
+  endif
+
+  assign padding_no_bg = padding
+  assign container = '.post-prws-listing'
+
+  assign infinite_scroll = section.settings.infinite_scroll
+
+  if section.settings.layout == 'grid'
+    assign infinite_scroll = false
+    assign container = '.post-prws-grid'
+  endif
+
+  assign store_width = settings.container_max_width
+
+  if section.settings.section_width == 'custom'
+    assign store_width = section.settings.container_max_width
+  endif
+
+  if template.suffix contains 'store-width-'
+      assign store_width = template.suffix | split: 'store-width-' | last | plus: 0
+  endif
+-%}
+{{ 'blog' | append: rtl | append: '.css' | asset_url | stylesheet_tag }}
+{%- paginate blog.articles by settings.blog_articles_per_page -%}
+  <div class="holder mt-global" {% render 'section-style', section: section %}>
+    <div class="container show-on-scroll">
+      <div class="page-title text-center">
+        <h1 class="h-lg-style">{{ blog.title | escape }}</h1>
+      </div>
+      <div class="row">
+        <div class="{% if section.blocks.size > 0 %}{% else %}col-md-12{% endif %} aside aside--content">
+          <div class="{% if section.settings.layout == 'grid' %}post-prws-grid row gx-4 gx-md-5 row-cols-1 row-cols-sm-2{% else %}post-prws-listing{% endif %}">
+            {%- for article in blog.articles -%}
+              {%- liquid
+                assign lazyload = false
+                assign class_img_only = 'fade-up-none'
+                assign lazyload_pass = 0
+
+                if forloop.index > lazyload_pass
+                  assign lazyload = true
+                  assign class_img_only = 'lazyload fade-up'
+                endif
+              -%}
+              {% if section.settings.layout == 'grid' %}<div class="col">{% endif %}
+                {%- render 'article-card',
+                  layout: section.settings.layout,
+                  article: article,
+                  show_image: section.settings.show_image,
+                  show_date: section.settings.show_date,
+                  show_author: section.settings.show_author,
+                  class: 'post-prw--full',
+                  lazyload: lazyload,
+                  class_img_only: class_img_only,
+                  padding: padding,
+                  padding_no_bg: padding_no_bg,
+                  product_aspect_ratio: false,
+                  sizes: sizes
+                -%}
+              {% if section.settings.layout == 'grid' %}</div>{% endif %}
+            {%- endfor -%}
+          </div>
+          {%- if paginate.pages > 1 -%}
+            {%- render 'pagination',
+              paginate: paginate,
+              blog: true,
+              container: container,
+              item: '.post-prw',
+              section_id: section.id,
+              infinite_scroll: infinite_scroll
+            -%}
+          {%- endif -%}
+        </div>
+        {%- if section.blocks.size > 0 -%}
+          <div class="aside aside--sidebar aside--{{ section.settings.sidebar }}">
+            <div class="aside-content">
+              {%- for block in section.blocks -%}
+                {%- case block.type -%}
+                {%- when 'tags' -%}
+                  {%- if blog.all_tags.size > 0 -%}
+                    <div class="aside-block" role="complementary" {{ block.shopify_attributes }}>
+                      <h2 class="aside-block-title heading-font">{{ block.settings.block_title }}</h2>
+                      <ul class="tags-list">
+                        {% for tag in blog.all_tags %}
+                          {% if current_tags contains tag %}
+                            <li class="active">{{ tag | link_to_remove_tag: tag }}</li>
+                          {% else %}
+                            <li>{{ tag | link_to_tag: tag }}</li>
+                          {% endif %}
+                        {% endfor %}
+                      </ul>
+                    </div>
+                  {%- endif -%}
+                {%- when 'featured_posts' -%}
+                  <div class="aside-block" {{ block.shopify_attributes }}>
+                    <h2 class="aside-block-title heading-font">{{ block.settings.title }}</h2>
+                    {%- for i in (1..4) -%}
+                      {% capture article %}article_{{ i }}{% endcapture %}
+                      {%- assign article = block.settings[article] -%}
+                      {%- if article != blank -%}
+                        <article class="post-prw-sm">
+                          <div class="row gx-3">
+                            {%- if article.image -%}
+                              <div class="col-auto">
+                                <a href="{{ article.url }}" class="post-prw-img">
+                                  {% render 'image-container',
+                                    image: article.image,
+                                    padding: 100,
+                                    sizes: '85px',
+                                    image_ratio: "landscape"
+                                  %}
+                                </a>
+                              </div>
+                            {%- endif -%}
+                            <div class="col d-flex flex-column align-self-center">
+                              <h4 class="post-prw-title heading-font"><a href="{{ article.url }}">{{ article.title | escape }}</a></h4>
+                              {%- if section.settings.show_date -%}
+                                <div class="post-prw-date">{{- article.published_at | time_tag: format: 'date' -}}</div>
+                              {%- endif -%}
+                            </div>
+                          </div>
+                        </article>
+                      {%- endif -%}
+                    {%- endfor -%}
+                  </div>
+                {%- when 'featured_products' -%}
+                  {%- if block.settings.collection != blank -%}
+                    <div class="aside-block" {{ block.shopify_attributes }}>
+                      <h2 class="aside-block-title heading-font">{{ block.settings.title }}</h2>
+                      {%- for product in collections[block.settings.collection].products limit: block.settings.limit -%}
+                        {% render 'product-card-horizontal-xs', product: product %}
+                      {%- endfor -%}
+                    </div>
+                  {%- endif -%}
+                {%- endcase -%}
+              {%- endfor -%}
+            </div>
+          </div>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+{%- endpaginate -%}
+{% schema %}
+{
+  "name": "t:sections.main-blog.name",
+  "tag": "section",
+  "class": "spaced-section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "t:sections.main-blog.settings.content.section_width"
+    },
+    {
+      "type": "select",
+      "id": "section_width",
+      "label": "Select width source",
+      "options": [
+        {
+          "value": "global",
+          "label": "Use store width"
+        },
+        {
+          "value": "custom",
+          "label": "Custom width"
+        }
+      ],
+      "default": "global",
+      "info": "Store width you can set in Theme Settings / General"
+    },
+    {
+      "type": "range",
+      "id": "container_max_width",
+      "min": 1178,
+      "max": 1978,
+      "step": 8,
+      "unit": "px",
+      "label": "Custom width",
+      "default": 1178,
+      "info": "The specified width may differ from the actual width of the section because this section uses a smart grid for the most successful arrangement of columns in rows and for best view. Columns are not scaled, but added when the section width is increased."
+    },
+    {
+      "type": "header",
+      "content": "t:sections.main-blog.settings.content.section_margin"
+    },
+    {
+      "type": "range",
+      "id": "spacing_sections",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "t:sections.main-blog.settings.spacing_sections.label",
+      "default": 100
+    },
+    {
+      "type": "checkbox",
+      "id": "use_global_desktop_space",
+      "label": "t:sections.main-blog.settings.use_global_desktop_space.label",
+      "default": true,
+      "info": "t:sections.main-blog.settings.use_global_desktop_space.info"
+    },
+    {
+      "type": "range",
+      "id": "spacing_sections_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "t:sections.main-blog.settings.spacing_sections_mobile.label",
+      "default": 70
+    },
+    {
+      "type": "checkbox",
+      "id": "use_global_mobile_space",
+      "label": "t:sections.main-blog.settings.use_global_mobile_space.label",
+      "default": true,
+      "info": "t:sections.main-blog.settings.use_global_mobile_space.info"
+    },
+    {
+      "type": "header",
+      "content": "SECTION PADDING",
+      "info": "Only if  SECTION BACKGROUND or SECTION SEPARATOR was enabled"
+    },
+    {
+      "type": "range",
+      "id": "spacing_padding_sections",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "t:sections.main-blog.settings.spacing_padding_sections.label",
+      "default": 100
+    },
+    {
+      "type": "checkbox",
+      "id": "use_global_desktop_space_padding",
+      "label": "t:sections.main-blog.settings.use_global_desktop_space_padding.label",
+      "default": true,
+      "info": "t:sections.main-blog.settings.use_global_desktop_space_padding.info"
+    },
+    {
+      "type": "range",
+      "id": "spacing_padding_sections_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "t:sections.main-blog.settings.spacing_padding_sections_mobile.label",
+      "default": 70
+    },
+    {
+      "type": "checkbox",
+      "id": "use_global_mobile_space_padding",
+      "label": "t:sections.main-blog.settings.use_global_mobile_space_padding.label",
+      "default": true,
+      "info": "t:sections.main-blog.settings.use_global_mobile_space_padding.info"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.main-blog.settings.content.blog_post_card"
+    },
+    {
+      "type": "radio",
+      "id": "layout",
+      "options": [
+        {
+          "value": "grid",
+          "label": "t:sections.main-blog.settings.layout.options.grid"
+        },
+        {
+          "value": "list",
+          "label": "t:sections.main-blog.settings.layout.options.list"
+        }
+      ],
+      "default": "list",
+      "label": "t:sections.main-blog.settings.layout.label"
+    },
+    {
+      "type": "radio",
+      "id": "sidebar",
+      "options": [
+        {
+          "value": "left",
+          "label": "t:sections.main-blog.settings.sidebar.options.left"
+        },
+        {
+          "value": "right",
+          "label": "t:sections.main-blog.settings.sidebar.options.right"
+        }
+      ],
+      "default": "left",
+      "label": "t:sections.main-blog.settings.sidebar.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_image",
+      "default": true,
+      "label": "Show featured image"
+    },
+    {
+      "type": "checkbox",
+      "id": "infinite_scroll",
+      "label": "t:sections.main-blog.settings.infinite_scroll.label",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_date",
+      "default": true,
+      "label": "Show date"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_author",
+      "default": true,
+      "label": "Show author"
+    },
+    {
+      "type": "paragraph",
+      "content": "t:sections.main-blog.settings.content.change_excerpts_by_editing_your_blog_posts_learn_more_https_help_shopify_com_man"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "tags",
+      "name": "t:sections.main-blog.blocks.tags.name",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "header",
+          "content": "t:sections.main-blog.blocks.tags.settings.content.tags_filter.content",
+          "info": "t:sections.main-blog.blocks.tags.settings.content.tags_filter.info"
+        },
+        {
+          "type": "text",
+          "id": "block_title",
+          "label": "t:sections.main-blog.blocks.tags.settings.block_title.label",
+          "default": "Category"
+        }
+      ]
+    },
+    {
+      "type": "featured_posts",
+      "name": "t:sections.main-blog.blocks.featured_posts.name",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "t:sections.main-blog.blocks.featured_posts.settings.title.label",
+          "default": "Featured Posts"
+        },
+        {
+          "type": "article",
+          "id": "article_1",
+          "label": "t:sections.main-blog.blocks.featured_posts.settings.article_1.label"
+        },
+        {
+          "type": "article",
+          "id": "article_2",
+          "label": "t:sections.main-blog.blocks.featured_posts.settings.article_2.label"
+        },
+        {
+          "type": "article",
+          "id": "article_3",
+          "label": "t:sections.main-blog.blocks.featured_posts.settings.article_3.label"
+        },
+        {
+          "type": "article",
+          "id": "article_4",
+          "label": "t:sections.main-blog.blocks.featured_posts.settings.article_4.label"
+        }
+      ]
+    },
+    {
+      "type": "featured_products",
+      "name": "t:sections.main-blog.blocks.featured_products.name",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "t:sections.main-blog.blocks.featured_products.settings.title.label",
+          "default": "Featured Products"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "t:sections.main-blog.blocks.featured_products.settings.collection.label"
+        },
+        {
+          "type": "range",
+          "id": "limit",
+          "min": 1,
+          "max": 8,
+          "step": 1,
+          "unit": "prd",
+          "label": "t:sections.main-blog.blocks.featured_products.settings.limit.label",
+          "default": 4
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

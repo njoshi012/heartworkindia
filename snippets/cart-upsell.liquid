@@ -1,0 +1,482 @@
+{% comment %}theme-check-disable NestedSnippet{% endcomment %}
+{%- if settings.header_cart_upsell and cart != empty -%}
+  {%- liquid
+    assign upsell_limit = settings.header_cart_upsell_limit | default: 6
+
+    # For each product in the cart, find its most specific real "category"
+    # collection: among the product's own collections (excluding catch-alls),
+    # prefer the SMALLEST one — a narrow category like "Pillow Cases" rather
+    # than a broad merchandising collection like "All Products" or
+    # "Bestsellers" — and separately check whether any of those collections
+    # carries a custom.cart_upsell_collection metafield (type: collection
+    # reference).
+    #
+    # - If that metafield is set, upsell from the LINKED collection instead
+    #   (cross-category, e.g. "Pillow Covers" -> "Mattress Covers"). Same
+    #   pattern already used by the frequently-bought-together collection
+    #   metafield in this theme.
+    # - Otherwise, upsell more products from the item's OWN (smallest/most
+    #   specific) collection — no metafield setup needed.
+    #
+    # IMPORTANT: collection.products is a "paginated array" in Shopify
+    # Liquid, which silently does NOT support concat/map/where/join/etc —
+    # those filters no-op on it instead of erroring. So target collections
+    # are tracked as a list of HANDLES here, and each one's .products is
+    # iterated directly at render time below — never merged via concat.
+    assign target_handles = ','
+    for item in cart.items
+      assign mapped_collection = nil
+      assign mapped_best_count = -1
+      assign own_collection = nil
+      assign own_best_count = 999999999
+      for c in item.product.collections
+        if c.handle != 'all' and c.handle != 'frontpage'
+          assign metafield_value = c.metafields.custom.cart_upsell_collection.value
+          # Normalize: the metafield definition may be a single "Collection"
+          # reference (a collection object) or a "Collection list" reference
+          # (an array of collection objects) — support either.
+          if metafield_value.handle == blank and metafield_value.first.handle != blank
+            assign metafield_value = metafield_value.first
+          endif
+          if metafield_value.handle != blank and c.all_products_count > mapped_best_count
+            assign mapped_collection = metafield_value
+            assign mapped_best_count = c.all_products_count
+          endif
+          if c.all_products_count > 0 and c.all_products_count < own_best_count
+            assign own_collection = c
+            assign own_best_count = c.all_products_count
+          endif
+        endif
+      endfor
+
+      assign target_collection_for_item = mapped_collection | default: own_collection
+      if target_collection_for_item != nil
+        assign handle_wrapped = target_collection_for_item.handle | prepend: ',' | append: ','
+        unless target_handles contains handle_wrapped
+          assign target_handles = target_handles | append: target_collection_for_item.handle | append: ','
+        endunless
+      endif
+    endfor
+    assign target_handles = target_handles | split: ','
+
+    assign has_category_match = false
+    for handle in target_handles
+      if collections[handle].products.size > 0
+        assign has_category_match = true
+      endif
+    endfor
+
+    # No category-specific match for anything in the cart (or none configured
+    # yet) — fall back to the single merchant-picked upsell collection.
+    unless has_category_match
+      assign fallback_handle = settings.header_cart_upsell_collection.handle | default: ''
+      assign target_handles = fallback_handle | split: ','
+    endunless
+  -%}
+
+  {%- liquid
+    assign sizes = '(min-width: 1400px) 264px, (min-width: 1200px) 255px, (min-width: 992px) 210px, (min-width: 768px) 150px, calc((100vw - 30px - 20px) / 2)'
+    assign widths = ''
+    assign breakpoints = '540,450,350,289,255,210,198,150' | split: ','
+    for i in (1..2)
+      assign k = i
+      if i == 1
+        assign k = 1.4
+      endif
+      for breakpoint in breakpoints
+        assign width_ = breakpoint | plus: 0 | times: k
+        assign widths = widths | append: width_ | append: ','
+      endfor
+    endfor
+
+    assign shown_count = 0
+    assign shown_ids = ','
+  -%}
+  {%- capture upsell_cards -%}
+    {%- for handle in target_handles -%}
+      {%- assign target_collection = collections[handle] -%}
+      {%- if target_collection != nil -%}
+        {%- for product in target_collection.products limit: 20 -%}
+          {%- assign already_in_cart = false -%}
+          {%- for item in cart.items -%}
+            {%- if item.product_id == product.id -%}
+              {%- assign already_in_cart = true -%}
+            {%- endif -%}
+          {%- endfor -%}
+          {%- assign id_wrapped = product.id | prepend: ',' | append: ',' -%}
+          {%- assign already_shown = false -%}
+          {%- if shown_ids contains id_wrapped -%}
+            {%- assign already_shown = true -%}
+          {%- endif -%}
+          {%- if already_in_cart == false and already_shown == false and shown_count < upsell_limit -%}
+            {%- assign shown_ids = shown_ids | append: product.id | append: ',' -%}
+            {%- assign shown_count = shown_count | plus: 1 -%}
+            {%- assign width_ = product.featured_media.preview_image.width -%}
+            {%- assign card_widths = widths | append: width_ -%}
+            {% render 'product-card-cart-upsell',
+              product: product,
+              sizes: sizes,
+              widths: card_widths,
+              position: shown_count
+            %}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+
+  {%- if upsell_cards != blank -%}
+      <div class="minicart-upsell mt-3">
+        {%- if settings.header_cart_upsell_heading != blank -%}
+          <div class="minicart-upsell-heading">{{ settings.header_cart_upsell_heading }}</div>
+        {%- endif -%}
+        <div class="minicart-upsell-scroller" body-scroll-lock-ignore>
+          {{ upsell_cards }}
+        </div>
+      </div>
+      <style>
+        .minicart-upsell-heading{
+          font-size: 16px;
+          font-weight: var(--font-weight-600);
+          margin-bottom: 10px;
+        }
+        .minicart-upsell{padding-left: 20px}
+        .minicart-upsell-scroller{
+          display: flex;
+          gap: 10px;
+          overflow-x: auto;
+          scroll-snap-type: x proximity;
+          -webkit-overflow-scrolling: touch;
+          scrollbar-width: none;
+          -ms-overflow-style: none;
+          touch-action: pan-y;
+          cursor: grab;
+          user-select: none;
+        }
+        .minicart-upsell-scroller::-webkit-scrollbar{
+          display: none;
+        }
+        .minicart-upsell-scroller.is-dragging{
+          cursor: grabbing;
+          scroll-snap-type: none;
+        }
+        .upsell-card{
+          flex: 0 0 38%;
+          scroll-snap-align: start;
+          display: flex;
+          flex-direction: column;
+          height: auto;
+          width: 140px;
+        }
+        .upsell-card-image{
+          position: relative;
+          aspect-ratio: 1 / 1;
+          border-radius: 8px;
+          overflow: hidden;
+          background-color: var(--placeholder-bg, #f2f2f2);
+        }
+        .upsell-card-image-link{
+          display: block;
+          width: 100%;
+          height: 100%;
+        }
+        .upsell-card-img{
+          display: block;
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          -webkit-user-drag: none;
+        }
+        .upsell-card-add{
+          position: absolute;
+          right: 6px;
+          bottom: 6px;
+          width: 26px;
+          height: 26px;
+          padding: 0;
+          border: 0;
+          border-radius: 5px;
+          background-color: #000;
+          color: #fff;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          cursor: pointer;
+        }
+        .upsell-card-add:disabled{
+          opacity: .4;
+          cursor: not-allowed;
+        }
+        .upsell-card-add-icon{
+          font-size: 16px;
+          line-height: 1;
+        }
+        .upsell-card-add [data-load]{
+          width: 16px;
+          height: 16px;
+          background: transparent;
+        }
+        .upsell-card-add [data-load=loading]:after{
+          width: 5px;
+          height: 5px;
+          top: calc(50% - 2.5px);
+          left: calc(50% - 2.5px);
+          background-color: #fff;
+        }
+        .upsell-card-add .loading-overlay__spinner:not(.hidden) ~ .upsell-card-add-icon{
+          opacity: 0;
+        }
+        .upsell-card-name{
+          display: block;
+          margin-top: 8px;
+          font-size: 12px;
+          font-weight: var(--font-weight-600);
+          color: var(--text-color);
+          text-decoration: none;
+          overflow: hidden;
+          white-space: nowrap;
+          text-overflow: ellipsis;
+        }
+        .upsell-card-price{
+          display: flex;
+          align-items: baseline;
+          flex-wrap: wrap;
+          gap: 4px;
+          margin-top: 3px;
+          font-size: 12px;
+        }
+        .upsell-card-price-current{
+          color: var(--text-color);
+          font-weight: var(--font-weight-700);
+        }
+        .upsell-card-price-old{
+          font-size: 11px;
+          color: #888;
+          text-decoration: line-through;
+        }
+        .upsell-card-discount{
+          font-size: 11px;
+          font-weight: var(--font-weight-600);
+          color: #0cae61;
+        }
+      </style>
+      <script>
+        (function () {
+          // .minicart-upsell-scroller is a plain overflow-x:auto strip nested
+          // inside the drawer's smooth-scrollbar-controlled container. A
+          // diagonal drag has both an x and a y component; touch-action:pan-y
+          // above lets the browser keep delegating the y component to the
+          // ancestor (so pure vertical swipes still scroll the drawer as
+          // normal), but the browser has no way to hand off just the x
+          // component to us, so a diagonal drag would otherwise still
+          // trigger the ancestor's (laggy, JS-driven) vertical scroll at the
+          // same time as our horizontal one. We detect which axis a drag is
+          // dominantly moving in on the first few pixels and, once it's
+          // horizontal, claim the gesture fully (preventDefault + drive
+          // scrollLeft ourselves) so no vertical bleed-through reaches the
+          // ancestor for the rest of that drag.
+          //
+          // This block re-runs every time the cart drawer re-renders via
+          // AJAX (CartItems.renderContentsAndDependencies in cart.js
+          // manually re-executes any <script> tags in freshly-injected HTML,
+          // since browsers otherwise silently ignore <script> tags inserted
+          // via innerHTML). The guard below makes repeat runs a no-op.
+          if (window.__minicartUpsellDragBound) return;
+          window.__minicartUpsellDragBound = true;
+
+          document.addEventListener('wheel', function (event) {
+            var scroller = event.target.closest('.minicart-upsell-scroller');
+            if (scroller && Math.abs(event.deltaX) > Math.abs(event.deltaY)) event.stopPropagation();
+          }, {passive: true, capture: true});
+
+          var touch = null;
+          var touchRafId = null;
+
+          function applyTouchScroll() {
+            touchRafId = null;
+            if (!touch || touch.axis !== 'x') return;
+            touch.scroller.scrollLeft = touch.startScrollLeft - touch.pendingDeltaX;
+          }
+
+          function endTouch() {
+            if (touch) touch.scroller.classList.remove('is-dragging');
+            if (touchRafId !== null) {
+              cancelAnimationFrame(touchRafId);
+              touchRafId = null;
+            }
+            touch = null;
+          }
+
+          document.addEventListener('touchstart', function (event) {
+            var scroller = event.target.closest('.minicart-upsell-scroller');
+            if (!scroller) { touch = null; return; }
+            var point = event.touches[0];
+            touch = {scroller: scroller, x: point.clientX, y: point.clientY, axis: null, startScrollLeft: scroller.scrollLeft, pendingDeltaX: 0};
+          }, {passive: true, capture: true});
+
+          document.addEventListener('touchmove', function (event) {
+            if (!touch) return;
+            var point = event.touches[0];
+            var deltaX = point.clientX - touch.x;
+            var deltaY = point.clientY - touch.y;
+
+            if (!touch.axis) {
+              // Decide the gesture's axis only once there's enough movement
+              // to be confident about intent. Locking onto whichever axis
+              // had the larger (possibly noisy) delta at just 6px was too
+              // eager: a real finger rarely swipes in a perfectly straight
+              // line, so a slight natural diagonal drift in the first few
+              // pixels of an intended horizontal swipe could tip the
+              // decision to 'y' by chance — permanently disabling
+              // horizontal scroll for the rest of that gesture, since the
+              // axis is never re-evaluated afterward. Waiting for 14px
+              // gives the true direction time to become unambiguous.
+              if (Math.abs(deltaX) < 14 && Math.abs(deltaY) < 14) return;
+              touch.axis = Math.abs(deltaX) > Math.abs(deltaY) ? 'x' : 'y';
+              // Scroll-snap fights JS-driven scrollLeft updates mid-drag,
+              // producing a stutter — same reason the mouse-drag path below
+              // disables it while .is-dragging is set.
+              if (touch.axis === 'x') touch.scroller.classList.add('is-dragging');
+            }
+            if (touch.axis !== 'x') return;
+
+            event.stopPropagation();
+            if (event.cancelable) event.preventDefault();
+            touch.pendingDeltaX = deltaX;
+            // Batch the scrollLeft write to one per frame instead of one per
+            // touchmove (which can fire faster than the display refreshes),
+            // so the drag doesn't force a layout more often than the screen
+            // can actually show it.
+            if (touchRafId === null) touchRafId = requestAnimationFrame(applyTouchScroll);
+          }, {passive: false, capture: true});
+
+          document.addEventListener('touchend', endTouch, {passive: true, capture: true});
+          document.addEventListener('touchcancel', endTouch, {passive: true, capture: true});
+
+          var drag = null;
+          var justDragged = false;
+
+          document.addEventListener('pointerdown', function (event) {
+            if (event.pointerType === 'touch') return;
+            var scroller = event.target.closest('.minicart-upsell-scroller');
+            if (!scroller || (event.pointerType === 'mouse' && event.button !== 0)) return;
+            drag = {
+              scroller: scroller,
+              pointerId: event.pointerId,
+              startX: event.clientX,
+              startScrollLeft: scroller.scrollLeft,
+              captured: false
+            };
+            // Pointer capture is deliberately NOT taken here. Once an
+            // element captures a pointer, the browser retargets that
+            // pointer's resulting "click" event to the capturing element
+            // instead of whatever was actually under the cursor — so
+            // capturing unconditionally on every press was silently
+            // redirecting every click (including plain, non-drag clicks)
+            // away from the product link / add button and onto this
+            // scroller div, killing navigation and add-to-cart entirely.
+            // Capture is taken lazily below, only once we've confirmed
+            // this gesture is actually a drag.
+          });
+
+          document.addEventListener('pointermove', function (event) {
+            if (!drag || event.pointerId !== drag.pointerId) return;
+            var deltaX = event.clientX - drag.startX;
+            // 6px matches the touch-drag threshold above. A few px of
+            // jitter between mousedown and mouseup is normal on many mice
+            // and trackpads; a threshold this tight was misclassifying
+            // ordinary clicks as drags.
+            if (Math.abs(deltaX) > 6) {
+              if (!drag.captured) {
+                drag.scroller.setPointerCapture(event.pointerId);
+                drag.captured = true;
+              }
+              justDragged = true;
+              drag.scroller.classList.add('is-dragging');
+            }
+            if (!justDragged) return;
+            drag.scroller.scrollLeft = drag.startScrollLeft - deltaX;
+            event.preventDefault();
+          });
+
+          function endDrag(event) {
+            if (!drag || event.pointerId !== drag.pointerId) return;
+            drag.scroller.classList.remove('is-dragging');
+            if (drag.captured) drag.scroller.releasePointerCapture(event.pointerId);
+            drag = null;
+          }
+          document.addEventListener('pointerup', endDrag);
+          document.addEventListener('pointercancel', endDrag);
+
+          document.addEventListener('dragstart', function (event) {
+            if (event.target.closest('.minicart-upsell-scroller')) event.preventDefault();
+          });
+
+          // Swallow the click a drag ends on, so dragging over a product
+          // card doesn't also navigate to it or submit its add-to-cart form.
+          document.addEventListener('click', function (event) {
+            if (justDragged && event.target.closest('.minicart-upsell-scroller')) {
+              event.preventDefault();
+              event.stopPropagation();
+            }
+            justDragged = false;
+          }, true);
+        })();
+      </script>
+      <script>
+        (function () {
+          // Fires two DOM CustomEvents for anyone (GTM, GA4, a Shopify
+          // custom pixel, etc.) to listen for later:
+          //   - 'upsell:view'          when an upsell card scrolls into view
+          //   - 'upsell:add_to_cart'   when its add-to-cart button succeeds
+          // Both carry { productId, variantId, price, title, position, list }.
+          function dispatchUpsellEvent(name, cardEl) {
+            document.dispatchEvent(new CustomEvent(name, {
+              detail: {
+                productId: cardEl.dataset.productId,
+                variantId: cardEl.dataset.variantId,
+                price: cardEl.dataset.price,
+                title: cardEl.dataset.title,
+                position: cardEl.dataset.position,
+                list: 'cart_drawer_upsell'
+              }
+            }));
+          }
+
+          // This whole block re-runs on every AJAX re-render of the drawer
+          // (see the comment on the drag-handling script above), which
+          // replaces .upsell-card elements with fresh ones each time — so
+          // the view observer below is safely rebuilt from scratch on every
+          // run rather than needing a re-run guard.
+          var cards = document.querySelectorAll('.minicart-upsell .upsell-card');
+          if (cards.length) {
+            var viewObserver = new IntersectionObserver(function (entries) {
+              entries.forEach(function (entry) {
+                if (!entry.isIntersecting) return;
+                viewObserver.unobserve(entry.target);
+                dispatchUpsellEvent('upsell:view', entry.target);
+              });
+            }, { threshold: 0.5 });
+
+            cards.forEach(function (card) { viewObserver.observe(card); });
+          }
+
+          // product-form.js dispatches a bubbling 'product-form:added'
+          // event on every successful add-to-cart, theme-wide; filter it
+          // down to ones that originated from an upsell card. Bound once
+          // globally (delegated via document) since re-binding on every
+          // drawer re-render would fire duplicate listeners.
+          if (!window.__minicartUpsellAddTrackingBound) {
+            window.__minicartUpsellAddTrackingBound = true;
+            document.addEventListener('product-form:added', function (event) {
+              var card = event.target.closest('.upsell-card');
+              if (card) dispatchUpsellEvent('upsell:add_to_cart', card);
+            });
+          }
+        })();
+      </script>
+    {%- endif -%}
+{%- endif -%}

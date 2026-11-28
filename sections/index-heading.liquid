@@ -1,0 +1,277 @@
+{% comment %}theme-check-disable UndefinedObject{% endcomment %}
+
+<div class="holder mt-global {% if section.settings.background %}py-global bg-alt{% endif %}" {% render 'section-style', section: section %}>
+  <div class="container show-on-scroll">
+    {%- liquid
+      assign heading = heading | default: section.settings.heading
+      assign subtitle = subtitle | default: section.settings.subtitle
+    -%}
+    {%- if heading != blank -%}
+      <div class="title-wrap text-center">
+        <{{ section.settings.heading_tag }} class="{{ section.settings.font_heading_font_size }}">
+          {{ heading }}</{{ section.settings.heading_tag }}>
+          {%- if subtitle != blank -%}
+            <div class="h-sub w-800" style="font-size: {{ settings.font_heading_subtitle_font_size }}px;">{{ subtitle }}</div>
+          {%- endif -%}
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+  {% schema %}
+{
+  "name": "t:sections.index-heading.name",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "t:sections.index-heading.settings.content.section_general"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.index-heading.settings.content.text"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.index-heading.settings.heading.label",
+      "default": "Heading"
+    },
+    {
+      "type": "radio",
+      "id": "heading_tag",
+      "label": "t:sections.index-heading.settings.heading_tag.label",
+      "options": [
+        {
+          "value": "h1",
+          "label": "t:sections.index-heading.settings.heading_tag.options.h1"
+        },
+        {
+          "value": "h2",
+          "label": "t:sections.index-heading.settings.heading_tag.options.h2"
+        }
+      ],
+      "default": "h2"
+    },
+    {
+      "type": "select",
+      "id": "font_heading_font_size",
+      "label": "t:sections.index-heading.settings.font_heading_font_size.label",
+      "options": [
+        {
+          "value": "h2-style",
+          "label": "t:sections.index-heading.settings.font_heading_font_size.options.h2-style"
+        },
+        {
+          "value": "h1-style",
+          "label": "t:sections.index-heading.settings.font_heading_font_size.options.h1-style"
+        },
+        {
+          "value": "h-xl-style",
+          "label": "t:sections.index-heading.settings.font_heading_font_size.options.h-xl-style"
+        },
+        {
+          "value": "h-xxl-style",
+          "label": "t:sections.index-heading.settings.font_heading_font_size.options.h-xxl-style"
+        }
+      ],
+      "default": "h1-style"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "t:sections.index-heading.settings.subtitle.label",
+      "default": "Subtitle"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.index-heading.settings.content.section_margin"
+    },
+    {
+      "type": "range",
+      "id": "spacing_sections",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "t:sections.index-heading.settings.spacing_sections.label",
+      "default": 100
+    },
+    {
+      "type": "checkbox",
+      "id": "use_global_desktop_space",
+      "label": "t:sections.index-heading.settings.use_global_desktop_space.label",
+      "default": true,
+      "info": "t:sections.index-heading.settings.use_global_desktop_space.info"
+    },
+    {
+      "type": "range",
+      "id": "spacing_sections_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "t:sections.index-heading.settings.spacing_sections_mobile.label",
+      "default": 70
+    },
+    {
+      "type": "checkbox",
+      "id": "use_global_mobile_space",
+      "label": "t:sections.index-heading.settings.use_global_mobile_space.label",
+      "default": true,
+      "info": "t:sections.index-heading.settings.use_global_mobile_space.info"
+    },
+    {
+      "type": "header",
+      "content": "SECTION PADDING",
+      "info": "Only if  SECTION BACKGROUND or SECTION SEPARATOR was enabled"
+    },
+    {
+      "type": "range",
+      "id": "spacing_padding_sections",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "t:sections.index-heading.settings.spacing_padding_sections.label",
+      "default": 100
+    },
+    {
+      "type": "checkbox",
+      "id": "use_global_desktop_space_padding",
+      "label": "t:sections.index-heading.settings.use_global_desktop_space_padding.label",
+      "default": true,
+      "info": "t:sections.index-heading.settings.use_global_desktop_space_padding.info"
+    },
+    {
+      "type": "range",
+      "id": "spacing_padding_sections_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "t:sections.index-heading.settings.spacing_padding_sections_mobile.label",
+      "default": 70
+    },
+    {
+      "type": "checkbox",
+      "id": "use_global_mobile_space_padding",
+      "label": "t:sections.index-heading.settings.use_global_mobile_space_padding.label",
+      "default": true,
+      "info": "t:sections.index-heading.settings.use_global_mobile_space_padding.info"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.index-heading.settings.content.section_background"
+    },
+    {
+      "type": "checkbox",
+      "id": "background",
+      "label": "Enable background",
+      "default": false,
+      "info": "by default inherits Secondary background color from Theme Settings / Colors - General Secondary"
+    },
+    {
+      "type": "select",
+      "id": "background_preset",
+      "label": "Background image - preset",
+      "options": [
+        {
+          "value": "none",
+          "label": "None"
+        },
+        {
+          "value": "product-cosmetics-bg.png",
+          "label": "Leaves 1"
+        },
+        {
+          "value": "bottom-cosmetics-bg.png",
+          "label": "Leaves 2"
+        },
+        {
+          "value": "bg-makeup1.png,bg-makeup1-m.png",
+          "label": "Pink and Waves 1"
+        },
+        {
+          "value": "bg-makeup2.png,bg-makeup2-m.png",
+          "label": "Pink and Waves 2"
+        },
+        {
+          "value": "bg-makeup4.png,bg-makeup4-m.png",
+          "label": "Pink and Waves 3"
+        },
+        {
+          "value": "bg-makeup3.png,bg-makeup3-m.png",
+          "label": "Purple Splash"
+        },
+        {
+          "value": "bg-sweets1.png",
+          "label": "Blue Sun Rays"
+        }
+      ],
+      "default": "none",
+      "info": "default from theme"
+    },
+    {
+      "type": "image_picker",
+      "id": "background_image",
+      "label": "Background image - custom on Desktop"
+    },
+    {
+      "type": "select",
+      "id": "background_behavior",
+      "label": "Background image behavior",
+      "options": [
+        {
+          "value": "bg-cover",
+          "label": "Cover"
+        },
+        {
+          "value": "bg-contain",
+          "label": "Contain"
+        },
+        {
+          "value": "bg-repeat",
+          "label": "Repeat"
+        }
+      ],
+      "default": "bg-cover"
+    },
+    {
+      "type": "image_picker",
+      "id": "background_image_mobile",
+      "label": "Background image - custom on Mobile",
+      "info": "only if Background image - custom on Desktop selected"
+    },
+    {
+      "type": "select",
+      "id": "background_image_placeholder_type",
+      "label": "Placeholder background color",
+      "options": [
+        {
+          "value": "color_global_primary_bg",
+          "label": "Primary background color"
+        },
+        {
+          "value": "color_global_secondary_bg",
+          "label": "Secondary background color"
+        },
+        {
+          "value": "custom",
+          "label": "Custom color"
+        }
+      ],
+      "default": "color_global_secondary_bg"
+    },
+    {
+      "type": "color",
+      "id": "background_image_placeholder",
+      "label": "Custom - Placeholder background color"
+    }
+  ],
+  "presets": [
+    {
+      "name": "t:sections.index-heading.presets.heading_h_1_h_2_for_seo.name"
+    }
+  ]
+}
+{% endschema %}

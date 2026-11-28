@@ -1,0 +1,145 @@
+{%- liquid
+  assign show = false
+  for block in section.blocks
+    if block.settings.image != blank
+      assign show = true
+    endif
+  endfor
+-%}
+{%- if show -%}
+  {{ 'slider.css' | asset_url | stylesheet_tag }}
+  <style>
+    #shopify-section-{{ section.id }} .hero-banner-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 2.65 / 1;
+      overflow: hidden;
+    }
+    #shopify-section-{{ section.id }} .hero-banner-media img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    @media (max-width: 767px) {
+      #shopify-section-{{ section.id }} .hero-banner-media {
+        aspect-ratio: 0.775 / 1;
+      }
+    }
+  </style>
+  <main-slider {% if section.blocks.size > 1 %}data-autoplay="6000" style="--autoplay: 6000ms"{% endif %}>
+    <div class="swiper-slider-container swiper-container">
+      <div class="swiper-wrapper">
+        {%- for block in section.blocks -%}
+          {%- liquid
+            assign has_link = false
+            if block.settings.link != blank
+              assign has_link = true
+            endif
+
+            assign loading_attr = 'lazy'
+            if forloop.first
+              assign loading_attr = 'eager'
+            endif
+
+            assign has_mobile_image = false
+            assign desktop_class = 'w-100 h-100'
+            if block.settings.image_mobile != blank
+              assign has_mobile_image = true
+              assign desktop_class = 'w-100 h-100 d-none d-md-block'
+            endif
+          -%}
+          {% if has_link %}
+            <a href="{{ block.settings.link }}" class="swiper-slide" {{ block.shopify_attributes }}>
+          {% else %}
+            <div class="swiper-slide" {{ block.shopify_attributes }}>
+          {% endif %}
+
+            <div class="hero-banner-media">
+              {%- if has_mobile_image -%}
+                {{
+                  block.settings.image_mobile
+                  | image_url: width: 1500
+                  | image_tag:
+                    loading: loading_attr,
+                    sizes: '100vw',
+                    widths: '375, 500, 750, 1000, 1500',
+                    class: 'w-100 h-100 d-md-none',
+                    alt: block.settings.image.alt
+                }}
+              {%- endif -%}
+
+              {{
+                block.settings.image
+                | image_url: width: 3000
+                | image_tag:
+                  loading: loading_attr,
+                  sizes: '100vw',
+                  widths: '750, 1100, 1500, 2000, 2600, 3000',
+                  class: desktop_class,
+                  alt: block.settings.image.alt
+              }}
+            </div>
+
+          {% if has_link %}
+            </a>
+          {% else %}
+            </div>
+          {% endif %}
+        {%- endfor -%}
+      </div>
+
+      {%- if section.blocks.size > 1 -%}
+        <div class="swiper-pagination"></div>
+        <div class="swiper-arrows-carousel container-fluid holder--max-width">
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+      {%- endif -%}
+    </div>
+  </main-slider>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Hero banner",
+  "tag": "section",
+  "settings": [],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "Slide",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Desktop image"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_mobile",
+          "label": "Mobile image"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Banner link"
+        },
+        {
+          "type": "paragraph",
+          "content": "Recommended image size — Desktop: 2000 x 754px (landscape). Mobile: 1500 x 1936px (portrait). Use the same aspect ratio for every slide so the banner height doesn't jump when it changes slides."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Hero banner",
+      "blocks": [
+        { "type": "slide" }
+      ]
+    }
+  ]
+}
+{% endschema %}

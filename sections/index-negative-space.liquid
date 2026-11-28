@@ -1,0 +1,64 @@
+<div class="holder mt-global-negative" {% render 'section-style', section: section %}></div>
+{% schema %}
+{
+  "name": "t:sections.index-negative-space.name",
+  "tag": "section",
+  "class": "section-negative-margin",
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "t:sections.index-negative-space.settings.content.the_section_is_needed_in_order_to_glue_the_last_section_and_the_footer_it_is_rec"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.index-negative-space.settings.content.section_margin"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.index-negative-space.settings.content.section_margin"
+    },
+    {
+      "type": "range",
+      "id": "spacing_sections",
+      "min": 0,
+      "max": 200,
+      "step": 2,
+      "unit": "px",
+      "label": "t:sections.index-negative-space.settings.spacing_sections.label",
+      "default": 0
+    },
+    {
+      "type": "checkbox",
+      "id": "use_global_desktop_space",
+      "label": "t:sections.index-negative-space.settings.use_global_desktop_space.label",
+      "default": true,
+      "info": "t:sections.index-negative-space.settings.use_global_desktop_space.info"
+    },
+    {
+      "type": "range",
+      "id": "spacing_sections_mobile",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "label": "t:sections.index-negative-space.settings.spacing_sections_mobile.label",
+      "default": 0
+    },
+    {
+      "type": "checkbox",
+      "id": "use_global_mobile_space",
+      "label": "t:sections.index-negative-space.settings.use_global_mobile_space.label",
+      "default": true,
+      "info": "t:sections.index-negative-space.settings.use_global_mobile_space.info"
+    }
+  ],
+  "presets": [
+    {
+      "name": "t:sections.index-negative-space.presets.negative_space_for_footer.name"
+    },
+    {
+      "name": "t:sections.index-negative-space.presets.negative_space.name"
+    }
+  ]
+}
+{% endschema %}

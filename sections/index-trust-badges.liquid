@@ -1,0 +1,150 @@
+{%- liquid
+  assign show = false
+  for block in section.blocks
+    if block.settings.title != blank
+      assign show = true
+    endif
+  endfor
+-%}
+{%- if show -%}
+  <style>
+    #shopify-section-{{ section.id }} .trust-badges-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px 40px;
+      max-width: 1178px;
+      margin: 0 auto;
+      padding: 40px 24px 0;
+    }
+    #shopify-section-{{ section.id }} .trust-badge {
+      display: grid;
+      grid-template-columns: 64px 1fr;
+      column-gap: 12px;
+      row-gap: 8px;
+      align-items: start;
+    }
+    #shopify-section-{{ section.id }} .trust-badge-icon {
+      width: 64px;
+      height: 64px;
+      grid-column: 1;
+      grid-row: 1;
+      flex-shrink: 0;
+      border-radius: 50%;
+      overflow: hidden;
+    }
+    #shopify-section-{{ section.id }} .trust-badge-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    #shopify-section-{{ section.id }} .trust-badge-text {
+      display: contents;
+    }
+    #shopify-section-{{ section.id }} .trust-badge-title {
+      font-weight: 700;
+      margin: 0;
+      grid-column: 2;
+      grid-row: 1;
+      align-self: center;
+    }
+    #shopify-section-{{ section.id }} .trust-badge-subtitle {
+      color: var(--body-color-light, #767676);
+      margin: 0;
+      grid-column: 1 / -1;
+      grid-row: 2;
+    }
+    @media (min-width: 768px) {
+      #shopify-section-{{ section.id }} .trust-badges-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px 60px;
+        padding-bottom: 40px;
+      }
+      #shopify-section-{{ section.id }} .trust-badge {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+      }
+      #shopify-section-{{ section.id }} .trust-badge-text {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      #shopify-section-{{ section.id }} .trust-badge-title {
+        margin: 0 0 4px;
+        align-self: unset;
+      }
+      #shopify-section-{{ section.id }} .trust-badge-subtitle {
+        grid-column: unset;
+        grid-row: unset;
+      }
+    }
+  </style>
+
+  <div class="trust-badges-grid">
+    {%- for block in section.blocks -%}
+      {%- if block.settings.title == blank -%}{%- continue -%}{%- endif -%}
+      <div class="trust-badge" {{ block.shopify_attributes }}>
+        {%- if block.settings.icon != blank -%}
+          <div class="trust-badge-icon">
+            {{ block.settings.icon | image_url: width: 128 | image_tag: loading: 'lazy', sizes: '64px', widths: '64, 96, 128', alt: block.settings.title }}
+          </div>
+        {%- endif -%}
+        <div class="trust-badge-text">
+          {%- if block.settings.title != blank -%}
+            <p class="trust-badge-title">{{ block.settings.title }}</p>
+          {%- endif -%}
+          {%- if block.settings.subtitle != blank -%}
+            <p class="trust-badge-subtitle">{{ block.settings.subtitle }}</p>
+          {%- endif -%}
+        </div>
+      </div>
+    {%- endfor -%}
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Trust badges",
+  "tag": "section",
+  "settings": [],
+  "blocks": [
+    {
+      "type": "badge",
+      "name": "Badge",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Icon"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "textarea",
+          "id": "subtitle",
+          "label": "Description"
+        },
+        {
+          "type": "paragraph",
+          "content": "Recommended icon size — 128 x 128px, square, transparent background."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Trust badges",
+      "blocks": [
+        { "type": "badge" },
+        { "type": "badge" },
+        { "type": "badge" },
+        { "type": "badge" }
+      ]
+    }
+  ]
+}
+{% endschema %}

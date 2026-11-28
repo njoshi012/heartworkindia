@@ -1,0 +1,3381 @@
+{
+  "settings_schema": {
+    "theme_verification": {
+      "name": "テーマの検証",
+      "settings": {
+        "content": {
+          "info": "情報"
+        }
+      }
+    },
+    "general": {
+      "name": "全般的",
+      "settings": {
+        "content": {
+          "documentation_https_big_skins_com_lumia_documentation_online": "[ドキュメント](https://big-skins.com/lumia/documentation/online/)",
+          "layout": "レイアウト",
+          "products_image_aspect_ratio": "製品画像のアスペクト比",
+          "if_custom_width_height": {
+            "content": "カスタムの場合幅:高さ",
+            "info": "画像の幅と高さに基づいてアスペクト比を自動的に計算します"
+          },
+          "global_settings": "全体設定",
+          "sections": "セクション"
+        }
+      }
+    },
+    "brands_for_header_navigation": {
+      "name": "ヘッダー ナビゲーションのブランド",
+      "settings": {
+        "content": {
+          "brand_1": "ブランド 1",
+          "brand_2": "ブランド 2",
+          "brand_3": "ブランド 3",
+          "brand_4": "ブランド 4",
+          "brand_5": "ブランド 5",
+          "brand_6": "ブランド 6",
+          "brand_7": "ブランド 7",
+          "brand_8": "ブランド 8",
+          "brand_9": "ブランド 9",
+          "brand_10": "ブランド 10",
+          "brand_11": "ブランド11",
+          "brand_12": "ブランド12",
+          "brand_13": "ブランド13",
+          "brand_14": "ブランド14",
+          "brand_15": "ブランド15",
+          "brand_16": "ブランド16",
+          "brand_17": "ブランド17",
+          "brand_18": "ブランド18",
+          "brand_19": "ブランド19",
+          "brand_20": "ブランド20"
+        }
+      }
+    },
+    "breadcrumbs": {
+      "name": "パン粉",
+      "settings": {
+        "content": {
+          "hide_breadcrumbs_for_content_types": "コンテンツ タイプのブレッドクラムを非表示:",
+          "prev_next_products_on_the_product_page": {
+            "content": "製品ページの次の製品",
+            "info": "商品ページのみで動作します"
+          }
+        }
+      }
+    },
+    "catalog_popup": {
+      "name": "カタログポップアップ",
+      "settings": {
+        "content": {
+          "select_navigation_for_catalog_popup_in_theme_settings_subcollections_parent_chil": "!!!テーマ設定 / サブコレクション / 親子コレクションのカタログ ポップアップのナビゲーションを選択します (最初のナビゲーション セレクター)"
+        }
+      }
+    },
+    "collection_page": {
+      "name": "コレクションページ",
+      "settings": {
+        "content": {
+          "color_pics": {
+            "content": "カラー写真",
+            "info": "リスト フィルター スタイルを写真に置き換えます。"
+          },
+          "sizes": "サイズ",
+          "top_content_filter": "トップ コンテンツ フィルタ",
+          "filters": "フィルター",
+          "categories": "カテゴリー"
+        }
+      }
+    },
+    "colors_general_primary": {
+      "name": "色 - 一般プライマリ",
+      "settings": {
+        "content": {
+          "global": "グローバル",
+          "other": "他の"
+        }
+      }
+    },
+    "colors_general_secondary": {
+      "name": "色 - 一般セカンダリ",
+      "settings": {
+        "content": {
+          "global": {
+            "content": "グローバル",
+            "info": "デフォルトでは、「プライマリ背景色」を除く「色 - 一般プライマリ」を継承します"
+          }
+        }
+      }
+    },
+    "colors_ards": {
+      "name": "色 - カード",
+      "settings": {
+        "content": {
+          "stars": "出演者",
+          "icons": {
+            "content": "アイコン",
+            "info": "ウィッシュリスト、クイック ビュー"
+          },
+          "product_card_only": "商品カードのみ"
+        }
+      }
+    },
+    "colors_header": {
+      "name": "色 - ヘッダー",
+      "settings": {
+        "content": {
+          "search_input": {
+            "content": "検索入力",
+            "info": "ヘッダー 5,6 用"
+          },
+          "top_part_colorization_header_5_6": "上部の色分け (header-5,6)",
+          "bottom_part_colorization_header_2_3_4_with_subcollections": "下部の色分け (ヘッダー 2、3、4、サブコレクションあり)",
+          "global_all_parts_of_header": {
+            "content": "ヘッダーのすべての部分をグローバルに",
+            "info": "トップ、ミドル（メイン）、ボトム、サブコレクションのパーツ"
+          },
+          "middle_main_part_colorization": "中間（メイン）部分のカラー化",
+          "subcollections_part_colorization": {
+            "content": "サブコレクション部分の色分け",
+            "info": "コレクションページにのみ表示"
+          }
+        }
+      }
+    },
+    "colors_header_transparent": {
+      "name": "色 - ヘッダー透明",
+      "settings": {
+        "content": {
+          "search_input": {
+            "content": "検索入力",
+            "info": "ヘッダー 5,6 用"
+          },
+          "top_part_colorization_header_5_6": "上部の色分け (header-5,6)",
+          "bottom_part_colorization_header_2_3_4_with_subcollections": "下部の色分け (ヘッダー 2、3、4、サブコレクションあり)",
+          "global_all_parts_of_header": {
+            "content": "ヘッダーのすべての部分をグローバルに",
+            "info": "トップ、ミドル（メイン）、ボトム、サブコレクションのパーツ"
+          },
+          "middle_main_part_colorization": "中間（メイン）部分のカラー化"
+        }
+      }
+    },
+    "colors_footer": {
+      "name": "色 - フッター",
+      "settings": {
+        "content": {
+          "top_part_colorization": "上部の色分け",
+          "bottom_part_colorization": "下部の色分け",
+          "global_all_parts_of_footer": {
+            "content": "フッターのすべての部分をグローバルに",
+            "info": "トップ、メイン、ボトムパーツ"
+          },
+          "middle_main_part_colorization": "中間（メイン）部分のカラー化"
+        }
+      }
+    },
+    "colors_buttons": {
+      "name": "色 - ボタン",
+      "settings": {
+        "content": {
+          "buy_now": {
+            "content": "今買う",
+            "info": "商品ページに"
+          },
+          "global": "グローバル",
+          "primary_blue_by_default": "プライマリ (デフォルトでは青)",
+          "secondary_black_by_default": "セカンダリ (デフォルトでは黒)",
+          "third_grey_by_default": "3 番目 (既定ではグレー)",
+          "fourth_white_by_default": "4 番目 (デフォルトでは白)",
+          "fifth_custom": "5 番目 (カスタム)"
+        }
+      }
+    },
+    "colors_badges": {
+      "name": "色 - バッジ",
+      "settings": {
+        "content": {
+          "bagde_1_soldout_product_navigation": "Bagde 1（売り切れ商品・ナビ）",
+          "bagde_2_subscription_product_navigation": "Bagde 2 (サブスクリプション製品、ナビゲーション)",
+          "bagde_3_sale_product_navigation": "Bagde 3（セール品、ナビ）",
+          "bagde_4_new_product_navigation": "Bagde 4 (新製品、ナビゲーション)",
+          "bagde_5_navigation": "Bagde 5 (ナビゲーション)",
+          "bagde_6_navigation": "Bagde 6 (ナビゲーション)",
+          "g_lobal_badges_colorization": "グローバル バッジの色分け",
+          "bagde_ticker_sale": "Bagde ティッカー (セール)"
+        }
+      }
+    },
+    "colors_banners": {
+      "name": "色 - バナー"
+    },
+    "colors_interface_elements": {
+      "name": "色 - インターフェイス要素",
+      "settings": {
+        "content": {
+          "scroll": "スクロール",
+          "input_alt": {
+            "content": "入力代替",
+            "info": "共有、購読、FAQ フィルター"
+          },
+          "lookbook": "本を見て",
+          "faq_section": "よくある質問セクション",
+          "slideshow": "スライドショー",
+          "categories_navigation": "カテゴリ ナビゲーション",
+          "loader": "ローダ",
+          "product_page_availability": "製品ページの利用可能性",
+          "product_inventory": "製品在庫"
+        }
+      }
+    },
+    "interface_elements": {
+      "name": "インターフェイス要素",
+      "settings": {
+        "content": {
+          "input_alt": {
+            "content": "入力代替",
+            "info": "共有、購読、FAQ フィルター"
+          }
+        }
+      }
+    },
+    "currency_format": {
+      "name": "通貨形式",
+      "settings": {
+        "content": {
+          "currency_codes": "通貨コード",
+          "cart_and_checkout_prices_always_show_currency_codes_example_1_00_usd": "カートとチェックアウトの価格には常に通貨コードが表示されます。例: $1.00 米ドル。"
+        }
+      }
+    },
+    "favicon": {
+      "name": "ファビコン"
+    },
+    "free_shipping": {
+      "name": "送料無料",
+      "settings": {
+        "content": {
+          "free_shipping_supports_all_store_currencies": "送料無料 すべてのストア通貨をサポート",
+          "for_single_currency_store": {
+            "content": "単一通貨ストアの場合",
+            "info": "ストアが 1 つの通貨で販売している場合は記入してください"
+          },
+          "for_multi_currency_store": {
+            "content": "多通貨店向け",
+            "info": "ストアが複数の通貨で販売している場合にのみ記入してください"
+          }
+        }
+      }
+    },
+    "header_navigation": {
+      "name": "ヘッダー ナビゲーション",
+      "settings": {
+        "content": {
+          "documentation_https_big_skins_com_lumia_documentation_online_setup_navigation": "[ドキュメント](https://big-skins.com/lumia/documentation/online/#SetupNavigation)",
+          "additional_navigation_only_for_mobile": "モバイル専用の追加ナビゲーション"
+        }
+      }
+    },
+    "layout": {
+      "name": "レイアウト",
+      "settings": {
+        "content": {
+          "sections_margin": "セクションマージン",
+          "sections_padding": {
+            "content": "セクションのパディング",
+            "info": "現在のセクションのセカンダリ背景が有効になっている場合にのみ役立ちます"
+          }
+        }
+      }
+    },
+    "login_popup_page": {
+      "name": "ログインポップアップ/ページ",
+      "settings": {
+        "content": {
+          "login_popup": "ログインポップアップ"
+        }
+      }
+    },
+    "newsletter_popup": {
+      "name": "ニュースレターのポップアップ"
+    },
+    "page_speed_insight": {
+      "name": "ページ スピード インサイト",
+      "settings": {
+        "content": {
+          "we_recommend_set_closed_filter_by_default_sidebar_filter_in_theme_settings_colle": "テーマ設定/コレクションページで「デフォルトでクローズドフィルター」サイドバーフィルターを設定することをお勧めします。"
+        }
+      }
+    },
+    "pagination": {
+      "name": "ページネーション",
+      "settings": {
+        "content": {
+          "collection_page": "コレクションページ",
+          "search_page": "検索ページ",
+          "blog_page": "ブログページ"
+        }
+      }
+    },
+    "product_badges": {
+      "name": "製品バッジ",
+      "settings": {
+        "content": {
+          "badges": {
+            "content": "バッジ",
+            "info": "製品カード、製品ページ、クイック ビュー"
+          }
+        }
+      }
+    },
+    "product_card": {
+      "name": "商品カード",
+      "settings": {
+        "content": {
+          "image": "画像",
+          "short_description": {
+            "content": "簡単な説明",
+            "info": "リストビューでグリッドに表示"
+          },
+          "truncate_title": "タイトルを切り捨てる",
+          "variant_picker": "バリアントピッカー",
+          "if_selected_button": "-> 「ボタン」を選択した場合:",
+          "if_checked_use_product_variants_images": "->-> 「製品バリエーションの画像を使用する」がチェックされている場合",
+          "other": "他の",
+          "add_to_cart": "カートに追加"
+        },
+        "product_direct": {
+          "label": "「カートに追加」の代わりに「商品を見る」ボタンを設定します",
+          "info": "必要な場合は、カートに追加する代わりに製品に移動してください"
+        }
+      }
+    },
+    "save_subscribe": {
+      "name": "保存して購読"
+    },
+    "search_behavior": {
+      "name": "検索行動",
+      "settings": {
+        "content": {
+          "product_suggestions": "製品提案"
+        }
+      }
+    },
+    "shipping_rates_calculator": {
+      "name": "配送料計算ツール",
+      "settings": {
+        "content": {
+          "if_your_customer_is_logged_in_the_country_in_his_default_shipping_address_will_b": "顧客がログインしている場合、デフォルトの配送先住所の国が選択されます。ここで使用するスペルがわからない場合は、最初のチェックアウト ページを参照してください。",
+          "dynamic_shipping_information": "動的な配送情報",
+          "static_shipping_information": {
+            "content": "静的な配送情報",
+            "info": "Shopify サプライヤーからの配送をサポートしていない国や、静的な配送サプライヤー情報のみを表示する必要がある場合に便利です。"
+          },
+          "suppliers_for_static_shipping_info": "静的な配送情報のサプライヤー",
+          "supplier_1": "サプライヤー 1",
+          "supplier_2": "サプライヤー 2",
+          "supplier_3": "サプライヤー 3"
+        }
+      }
+    },
+    "social_media": {
+      "name": "ソーシャルメディア",
+      "settings": {
+        "content": {
+          "social_accounts": "ソーシャルアカウント",
+          "facebook": "フェイスブック",
+          "pinterest": "ピンタレスト",
+          "instagram": "インスタグラム",
+          "tiktok": "チクタク",
+          "tumblr": "タンブラー",
+          "snapchat": "スナップチャット",
+          "youtube": "ユーチューブ",
+          "vimeo": "ヴィメオ",
+          "discord": "不和",
+          "wechat": "微信",
+          "whatsapp": "ワッツアップ",
+          "google_map": "グーグルマップ",
+          "x_twitter": "X（ツイッター）"
+        }
+      }
+    },
+    "store_policies": {
+      "name": "ポリシーの保存",
+      "settings": {
+        "content": {
+          "on_checkout": {
+            "content": "チェックアウト時",
+            "info": "これらのポリシーは、管理画面のストアの [法的設定] (https://www.shopify.com/admin/settings/legal) で設定できます。"
+          }
+        }
+      }
+    },
+    "typography": {
+      "name": "タイポグラフィ",
+      "settings": {
+        "content": {
+          "body": "体",
+          "headings": "見出し",
+          "each_font_family_needs_to_be_calibrated_differently": "各フォント ファミリは、個別に調整する必要があります。",
+          "general_font_weight_calibration": "一般的なフォントの太さの調整",
+          "banners_font_weight_calibration": "バナーのフォントの太さの調整",
+          "font_size_sections": "フォントサイズ セクション",
+          "font_size_header": "フォントサイズ ヘッダー",
+          "decorations": "装飾品"
+        }
+      }
+    },
+    "subcollections": {
+      "name": "サブコレクション",
+      "settings": {
+        "content": {
+          "select_one_or_more_navigations_that_finally_will_be_concated_into_one": "最終的に 1 つに連結される 1 つまたは複数のナビゲーションを選択します",
+          "small_collection_previews_in_navigations": "ナビゲーションでの小さなコレクションのプレビュー",
+          "you_can_enable_disable_small_previews_in_different_places": "さまざまな場所で小さなプレビューを有効/無効にすることができます",
+          "subcollections_in_header": ">>ヘッダーのサブコレクション",
+          "subcollections_in_header_only_on_collections_all_page": ">> /collections/all ページのヘッダーのみのサブコレクション",
+          "subcollections_in_catalog_popup_from_header_navigation": ">> ヘッダー ナビゲーションからのカタログ ポップアップのサブコレクション",
+          "subcollections_in_categories_dropdown_header_2": ">> カテゴリ ドロップダウンのサブコレクション (ヘッダー 2)"
+        }
+      }
+    },
+    "colors_general_third": {
+      "name": "色 - ジェネラル サード",
+      "settings": {
+        "content": {
+          "global": {
+            "content": "グローバル",
+            "info": "デフォルトでは、「二次背景色」を除く「色 - 一般二次」を継承します"
+          }
+        }
+      }
+    },
+    "colors_announcement_bar": {
+      "name": "色 - お知らせバー",
+      "settings": {
+        "content": {
+          "announcement_bar": "お知らせバー"
+        }
+      }
+    },
+    "colors_minicart": {
+      "name": "色 - ミニカート"
+    },
+    "system": {
+      "name": "システム"
+    },
+    "product_page": {
+      "name": "商品ページ",
+      "settings": {
+        "content": {
+          "product_media_gallery": "製品メディア ギャラリー",
+          "related_products": "関連製品",
+          "sticky_add_to_cart": "スティッキー カートに入れる",
+          "variant_picker_for_bottom_sticky": "ボトム スティッキーのバリアント ピッカー",
+          "if_selected_button": "-> 「ボタン」を選択した場合:",
+          "if_checked_use_product_variants_images": "->-> 「製品バリエーションの画像を使用する」がチェックされている場合",
+          "content_for_products_without_variants": "バリエーションのない商品のコンテンツ",
+          "icon_1": "アイコン 1",
+          "icon_2": "アイコン 2",
+          "icon_3": "アイコン 3"
+        }
+      }
+    },
+    "multilanguages": {
+      "name": "多言語",
+      "settings": {
+        "content": {
+          "product_options": "製品オプション"
+        }
+      }
+    },
+    "order_note": {
+      "name": "注文メモ"
+    },
+    "dark_light_toggler": {
+      "name": "ダークライトトグル",
+      "settings": {
+        "content": {
+          "here_https_big_skins_com_lumia_documentation_online_colorization_steps_to_apply_": "【こちら】(https://big-skins.com/lumia/documentation/online/colorization/#steps-to-apply-preset-theme-style)【ダークテーマスタイル】(https:// big-skins.com/lumia/documentation/online/colorization/#global-color-dark) をテーマに設定します。",
+          "important_fill_dark_light_mode_settings_in_both_light_and_dark_themes_it_is_nece": "！重要！ライト テーマとダーク テーマの両方でダーク ライト モード設定を入力します。暗いテーマと明るいテーマが互いにリンクしている必要があります。"
+        }
+      }
+    },
+    "custom_css_lumia_theme": {
+      "name": "カスタム CSS (Lumia テーマ)"
+    },
+    "other": {
+      "name": "他の",
+      "settings": {
+        "content": {
+          "quick_shop_popup": "クイックショップポップアップ"
+        }
+      }
+    },
+    "pickup": {
+      "name": "選び出す"
+    },
+    "colors_ticker_section": {
+      "name": "色 - ティッカー セクション",
+      "settings": {
+        "content": {
+          "ticker_1": "ティッカー 1",
+          "ticker_2": "ティッカー 2",
+          "ticker_large": "ティッカー大"
+        }
+      }
+    },
+    "frequently_bought_together": {
+      "name": "よく一緒に購入される商品",
+      "settings": {
+        "content": {
+          "complementary_recommendations_can_be_manually_set_up_recommended_products_for_ea": "補完的な推奨事項は手動で設定できます。インテントごとに推奨される商品は、[Shopify Search & Discovery アプリ](https://apps.shopify.com/search-and-discovery?shpxid=3da80ec0-4662-4103-85B3-1E002866A225) を使用して設定できます。"
+        }
+      }
+    },
+    "quick_view_product": {
+      "name": "製品のクイックビュー"
+    },
+    "quick_view_collection": {
+      "name": "クイックビューコレクション"
+    },
+    "header_cart": {
+      "name": "ヘッダーカート"
+    },
+    "header": {
+      "name": "ヘッダ",
+      "settings": {
+        "content": {
+          "language_selector": {
+            "content": "言語セレクター",
+            "info": "言語を追加するには、[言語設定](/admin/settings/langages) に移動します。"
+          },
+          "country_region_selector": {
+            "content": "国/地域セレクター",
+            "info": "国/地域を追加するには、[支払い設定](/admin/settings/payments) に移動します。"
+          },
+          "sticky_header": "スティッキーヘッダー"
+        }
+      }
+    },
+    "header_get_help_dropdown": {
+      "name": "ヘッダーの「ヘルプを表示」ドロップダウン"
+    },
+    "product_inventory": {
+      "name": "製品在庫",
+      "settings": {
+        "content": {
+          "quantity_field": "数量フィールド"
+        }
+      }
+    },
+    "mobile_bottom_navigation": {
+      "name": "モバイルの下部ナビゲーション",
+      "settings": {
+        "content": {
+          "moving_icons_from_the_bottom_menu_to_the_header_the_header_becomes_more_crowded_": "アイコンを下部メニューからヘッダーに移動 - ヘッダーが混雑し、スペースが少なくなります"
+        }
+      }
+    },
+    "payment_logos": {
+      "name": "支払いのロゴ",
+      "settings": {
+        "content": {
+          "by_default_all_enabled_shopify_payments_are_shown_by_default_but_here_you_can_ex": "デフォルトでは、有効になっているすべての Shopify 支払いがデフォルトで表示されますが、ここでリストを手動で拡張できます"
+        }
+      }
+    },
+    "colors_mobile_bottom_navigation": {
+      "name": "色 - モバイルの下部ナビゲーション"
+    },
+    "changelog": {
+      "name": "変更履歴",
+      "settings": {
+        "content": {
+          "updates_history_https_big_skins_com_frontend_lumia_shopify_changelog": "[更新履歴](https://big-skins.com/frontend/lumia-shopify-changelog/)",
+          "if_you_need_update_your_current_theme_version_to_the_latest_read_documentation_h": "現在のテーマのバージョンを最新のものに更新する必要がある場合は、[テーマの更新方法に関するドキュメント](https://big-skins.com/lumia/documentation/online/updates/) をお読みください。",
+          "or_order_us_to_update_the_theme_and_we_will_do_everything_for_you_not_a_free_sol": "または、テーマの更新を依頼していただければ、すべて対応させていただきます (無料の解決策ではありません)。 [チケットを作成](https://big-skins.com/help/)するだけです。"
+        }
+      }
+    },
+    "product_swatches_global": {
+      "name": "製品見本 - グローバル",
+      "settings": {
+        "content": {
+          "dimensions": "寸法",
+          "typography": "タイポグラフィ",
+          "other": "他の",
+          "inventory_status": {
+            "content": "在庫状況",
+            "info": "見本に在庫状況を表示 (オプションのサイズが 3 未満の場合)"
+          }
+        }
+      }
+    },
+    "product_swatches_product_page": {
+      "name": "製品見本 - 製品ページ",
+      "settings": {
+        "content": {
+          "product_page_quick_view_quick_shop": "製品ページ、クイックビュー、クイックショップ",
+          "inherits_product_swatches_global_but_you_can_rewrite_settings": "「製品スウォッチ - グローバル」を継承しますが、設定を書き換えることができます",
+          "dimensions": "寸法",
+          "typography": "タイポグラフィ",
+          "other": "他の"
+        }
+      }
+    },
+    "colors_product_swatches": {
+      "name": "カラー - 製品見本",
+      "settings": {
+        "content": {
+          "product_cards_product_page_languages_dropdown": "製品カード、製品ページ、言語ドロップダウン",
+          "passive_state": "パッシブ状態",
+          "selected_state": "選択状態",
+          "hover_state": "ホバー状態",
+          "unavailable_state": "利用不可状態",
+          "border": "国境"
+        }
+      }
+    },
+    "separators": {
+      "name": "セパレーター",
+      "settings": {
+        "content": {
+          "global": "グローバル",
+          "header": "ヘッダ",
+          "footer": "フッター",
+          "sections": "セクション"
+        }
+      }
+    },
+    "skins_installation": {
+      "name": "スキンのインストール"
+    },
+    "store_effects": {
+      "name": "ストアエフェクト",
+      "settings": {
+        "content": {
+          "scrolling_images_effect": "画像のスクロール効果",
+          "the_recommended_images_size_is_400_x400_px": "推奨される画像サイズは 400x400px です"
+        }
+      }
+    }
+  },
+  "sections": {
+    "announcement-bar": {
+      "name": "お知らせ",
+      "blocks": {
+        "link": {
+          "name": "リンク付きテキスト"
+        },
+        "discount": {
+          "name": "割引のテキスト"
+        }
+      },
+      "settings": {
+        "height_desktop": {
+          "label": "デスクトップ上の高さ"
+        },
+        "height_mobile": {
+          "label": "モバイルでの身長"
+        },
+        "font_size_desktop": {
+          "label": "デスクトップ上のフォントサイズ"
+        },
+        "font_size_mobile": {
+          "label": "モバイルでのフォントサイズ"
+        },
+        "content": {
+          "colorization": {
+            "content": "カラー化",
+            "info": "テーマ設定/色 - アナウンスバーで設定"
+          }
+        }
+      }
+    },
+    "apps": {
+      "name": "アプリ",
+      "settings": {
+        "content": {
+          "layout": "レイアウト"
+        }
+      },
+      "presets": {
+        "apps": {
+          "name": "アプリ"
+        }
+      }
+    },
+    "collection-product-cards-only": {
+      "name": "商品カードのみ"
+    },
+    "custom-liquid": {
+      "name": "カスタムリキッド",
+      "settings": {
+        "content": {
+          "general": "全般的",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景"
+        }
+      },
+      "presets": {
+        "custom_liquid": {
+          "name": "カスタムリキッド"
+        }
+      }
+    },
+    "footer": {
+      "name": "フッター",
+      "settings": {
+        "content": {
+          "logo": "ロゴ",
+          "email_signup": {
+            "content": "メール登録",
+            "info": "サブスクライバーは、「承認されたマーケティング」顧客リストに自動的に追加されます。 [詳細](https://help.shopify.com/manual/customers/manage-customers)"
+          },
+          "separator": "セパレータ"
+        }
+      },
+      "blocks": {
+        "logo_text_socials": {
+          "name": "ロゴ+テキスト+ソーシャル",
+          "settings": {
+            "content": {
+              "social_media_icons": {
+                "content": "ソーシャル メディアのアイコン",
+                "info": "ソーシャル メディア アカウントを表示するには、テーマ設定でそれらをリンクします。"
+              }
+            }
+          }
+        },
+        "contacts": {
+          "name": "連絡先",
+          "settings": {
+            "column_opened": {
+              "label": "モバイルではデフォルトで開かれます"
+            }
+          }
+        },
+        "link_list": {
+          "name": "メニュー",
+          "settings": {
+            "column_opened": {
+              "label": "モバイルではデフォルトで開かれます"
+            }
+          }
+        },
+        "text": {
+          "name": "文章",
+          "settings": {
+            "column_opened": {
+              "label": "モバイルではデフォルトで開かれます"
+            }
+          }
+        },
+        "subscribe": {
+          "name": "申し込む"
+        },
+        "image": {
+          "name": "画像"
+        }
+      }
+    },
+    "header-cart": {
+      "name": "ヘッダーカート"
+    },
+    "header": {
+      "name": "ヘッダ",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "logo": "ロゴ",
+          "logo_for_transparent_header": {
+            "content": "透過ヘッダーのロゴ",
+            "info": "デフォルトでは、以前の透明でないロゴと同じです。透明ヘッダーのロゴを通常の暗い色よりも明るくする必要がある場合に設定すると便利です。"
+          },
+          "logo_for_sticky_header": "スティッキー ヘッダーのロゴ",
+          "other_settings": "その他の設定",
+          "header_layout_2": {
+            "content": "ヘッダー レイアウト 2",
+            "info": "ヘッダー レイアウト 2 のみの設定"
+          },
+          "separator": "セパレータ"
+        },
+        "header_mobile_search_open": {
+          "label": "モバイル検索がオープンしました"
+        },
+        "header_border_on_home_page_disabled_select": {
+          "label": "ホームページの下枠を無効にする",
+          "options": {
+            "0": "いいえ",
+            "1": "はい"
+          }
+        },
+        "header_sticky_compact": {
+          "label": "ボックス化されたスティッキーヘッダー",
+          "options": {
+            "0": "いいえ",
+            "1": "はい"
+          }
+        }
+      }
+    },
+    "index-banner-grid": {
+      "name": "バナーグリッド",
+      "settings": {
+        "content": {
+          "layout_general": "レイアウト全般",
+          "layout_for_desktop": "デスクトップ用のレイアウト",
+          "layout_for_mobile": "モバイル用レイアウト",
+          "heading": "見出し",
+          "content": "コンテンツ",
+          "advanced": "高度な",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        },
+        "lazyload": {
+          "label": "画像の遅延ロード"
+        },
+        "placeholder": {
+          "label": "画像が存在しない場合はプレースホルダーを表示する"
+        },
+        "boxed": {
+          "label": "キャプションのボックス化されたレイアウト"
+        },
+        "layout": {
+          "options": {
+            "mosaic-2": "モザイク 2 (バナー 4 枚分)",
+            "mosaic-3": "モザイク 3 (バナー 3 枚分)",
+            "mosaic-4": "モザイク 4 (バナー 6 枚分)",
+            "slideshow_modern": "モダンなスライドショー",
+            "mosaic-5": "モザイク 5 (バナー 7 枚以上)"
+          }
+        },
+        "style": {
+          "options": {
+            "style-14": "スタイル14",
+            "style-15": "スタイル15"
+          },
+          "info": "テキストが非常に小さい場合、またはその逆に大きい場合は、「フォント サイズ スケール」を設定する必要があります。重要！スライドショーを設定した場合、「スライドショー」バナー レイアウトに使用できるスタイルはスタイル 1 ～ 8 のみです。"
+        }
+      },
+      "blocks": {
+        "banner": {
+          "name": "バナー",
+          "settings": {
+            "content": {
+              "content": "コンテンツ",
+              "button": "ボタン",
+              "captions_box_desktop": {
+                "content": "字幕ボックス デスクトップ",
+                "info": "高度なセットアップ用"
+              },
+              "captions_box_mobile": {
+                "content": "字幕ボックス モバイル",
+                "info": "高度なセットアップ用"
+              }
+            },
+            "video_loop": {
+              "label": "ループビデオ"
+            },
+            "custom_caption_colorization": {
+              "label": "カスタムキャプションの色付けを使用する",
+              "info": "デフォルトのバナーの代わりに、テーマ設定/色 - バナーから色付けします。"
+            },
+            "color_title": {
+              "label": "タイトル"
+            },
+            "color_subtitle": {
+              "label": "字幕"
+            },
+            "color_description": {
+              "label": "説明"
+            },
+            "video": {
+              "label": "ビデオ"
+            },
+            "color_caption_bg": {
+              "label": "キャプションの背景 (有効な場合)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "banners_constructor": {
+          "name": "バナー/コンストラクター"
+        },
+        "banners_preset_1_cars_ex_boxed_2_x2": {
+          "name": "バナー / プリセット 1 (Cars ex. boxed 2x2)"
+        },
+        "banners_preset_2_fashion_ex_fullwidth_2_x1": {
+          "name": "バナー / プリセット 2 (ファッション ex. 全幅 2x1)"
+        },
+        "banners_preset_3_fashion_ex_fullwidth_3_x1_with_white_box": {
+          "name": "バナー / プリセット 3 (ファッション ex. 全幅 3x1、ホワイト ボックス付き)"
+        },
+        "banners_preset_4_fashion_ex_fullwidth_4_x1_with_short_white_box": {
+          "name": "バナー / プリセット 4 (ファッション ex. 全幅 4x1、短い白いボックス)"
+        },
+        "banners_preset_5_fashion_ex_fullwidth_2_x1_with_white_box": {
+          "name": "バナー / プリセット 5 (ファッション ex. 全幅 2x1、ホワイト ボックス付き)"
+        },
+        "banners_preset_6_shoes_ex_fullwidth_2_x1": {
+          "name": "バナー / プリセット 6 (靴 ex. 全幅 2x1)"
+        },
+        "banners_preset_7_toys_ex_fullwidth_2_x1_1_x1": {
+          "name": "バナー / プリセット 7 (Toys ex. 全幅 2x1+1x1)"
+        },
+        "banners_preset_8_toys_ex_fullwidth_2_x1": {
+          "name": "バナー / プリセット 8 (Toys ex. fullwidth 2x1)"
+        },
+        "banners_preset_9_bags_ex_fullwidth_mosaic_2_2": {
+          "name": "バナー/プリセット 9 (バッグ ex. 全幅モザイク 2+2)"
+        },
+        "banners_preset_11_pets_ex_4_x1": {
+          "name": "バナー / プリセット 11 (ペット ex. 4x1)"
+        },
+        "banners_preset_12_nutrition_ex_fullwidth_3_x1": {
+          "name": "バナー / プリセット 12 (Nutrition ex. fullwidth 3x1)"
+        },
+        "slideshow_constructor": {
+          "name": "スライドショー / コンストラクター"
+        },
+        "banners_preset_10_electronics_ex_mosaic_4_x1": {
+          "name": "バナー / プリセット 10 (エレクトロニクス ex. モザイク 4x1)"
+        },
+        "banners_preset_13_fishing_ex_boxed_mosaic_3_x1_25_50_25": {
+          "name": "バナー / プリセット 13 (釣り 例: ボックスモザイク 3x1 25%/50%/25%)"
+        },
+        "banners_preset_14_tshirts_ex_mosaic_2_2_2": {
+          "name": "バナー / プリセット 14 (T シャツ ex. モザイク 2+2+2)"
+        },
+        "banners_preset_15_cosmetics_ex_mosaic_2_3_2": {
+          "name": "バナー / プリセット 15 (化粧品 ex. モザイク 2+3+2)"
+        },
+        "banners_preset_16_games_ex_4_in_row": {
+          "name": "バナー / プリセット 16 (ゲーム例: 4 行)"
+        },
+        "slideshow_preset_10_modern_games_ex": {
+          "name": "スライドショー / プリセット 10 モダン (ゲームなど)"
+        },
+        "slideshow_preset_1_classic_style_1": {
+          "name": "スライドショー/プリセット1 クラシックスタイル1"
+        },
+        "slideshow_preset_2_classic_style_2": {
+          "name": "スライドショー/プリセット2 クラシックスタイル2"
+        },
+        "slideshow_preset_3_fullheight_style_1": {
+          "name": "スライドショー / プリセット 3 フルハイト スタイル 1"
+        },
+        "slideshow_preset_4_fullheight_style_2": {
+          "name": "スライドショー / プリセット 4 フルハイト スタイル 2"
+        },
+        "slideshow_preset_5_boxed_style_1": {
+          "name": "スライドショー/プリセット 5 ボックススタイル 1"
+        },
+        "slideshow_preset_6_ellipse": {
+          "name": "スライドショー / プリセット 6 楕円"
+        },
+        "slideshow_preset_7_ellipse_fullheight_style_3": {
+          "name": "スライドショー / プリセット 7 楕円フルハイト スタイル 3"
+        },
+        "slideshow_preset_8_fullheight_style_4": {
+          "name": "スライドショー / プリセット 8 フルハイト スタイル 4"
+        },
+        "slideshow_preset_9_fullheight_style_5": {
+          "name": "スライドショー / プリセット 9 フルハイト スタイル 5"
+        },
+        "slideshow_preset_11_boxed_sweets_ex": {
+          "name": "スライドショー / プリセット 11 ボックス入り (スイーツ例)"
+        }
+      }
+    },
+    "index-blog-posts": {
+      "name": "ブログ投稿",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        },
+        "layout": {
+          "options": {
+            "accordion": "アコーディオン"
+          }
+        },
+        "inner_space": {
+          "label": "内部空間",
+          "info": "アコーディオンデザインのみ。"
+        }
+      },
+      "presets": {
+        "blog_posts_constructor": {
+          "name": "ブログ投稿 / コンストラクター"
+        },
+        "blog_posts_preset_1_default": {
+          "name": "ブログ投稿 / プリセット 1 デフォルト"
+        },
+        "blog_posts_preset_2_modern": {
+          "name": "ブログ記事 / プリセット 2 モダン"
+        },
+        "blog_posts_preset_3_compact": {
+          "name": "ブログ記事 / プリセット 3 コンパクト"
+        },
+        "blog_posts_preset_4_accordion": {
+          "name": "ブログ投稿 / プリセット 4 アコーディオン"
+        }
+      }
+    },
+    "index-brands-carousel": {
+      "name": "ブランド",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "button": "ボタン",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        },
+        "brands_auto_limit": {
+          "label": "自動車ブランドの制限"
+        },
+        "slides_per_column": {
+          "label": "デスクトップ上の列ごとのスライド",
+          "info": "カルーセルとして表示されている場合のみ"
+        },
+        "slides_per_column_mobile": {
+          "label": "モバイルでの列ごとのスライド数",
+          "info": "カルーセルとして表示されている場合のみ"
+        },
+        "layout": {
+          "label": "として表示",
+          "options": {
+            "grid_carousel": "グリッドのカルーセル",
+            "grid": "グリッド"
+          }
+        },
+        "style": {
+          "label": "ブランドのデザインバリエーションを選択してください"
+        },
+        "images_auto_height_padding": {
+          "label": "自動高さのアスペクト比"
+        }
+      },
+      "blocks": {
+        "brand": {
+          "name": "ブランド"
+        }
+      },
+      "presets": {
+        "brands_constructor": {
+          "name": "ブランド / コンストラクター"
+        },
+        "brands_preset_default": {
+          "name": "ブランド / プリセット デフォルト"
+        },
+        "brands_preset_1_4_x3_grid_carousel": {
+          "name": "ブランド / プリセット 1 (4x3 グリッドカルーセル)"
+        },
+        "brands_preset_2_6_x1_carousel_of_circles": {
+          "name": "ブランド / プリセット 2 (円の 6x1 カルーセル)"
+        },
+        "brands_preset_3_6_x1_carousel_of_rectangles": {
+          "name": "ブランド / プリセット 3 (長方形の 6x1 カルーセル)"
+        },
+        "brands_preset_4_6_x1_carousel_of_bordered_circles": {
+          "name": "ブランド / プリセット 4 (縁取りされた円の 6x1 カルーセル)"
+        },
+        "brands_preset_5_6_x1_large_ex_fish_skin": {
+          "name": "ブランド / プリセット 5 (6x1 大 - 例: 魚皮)"
+        }
+      }
+    },
+    "index-categories-styled": {
+      "name": "カテゴリのスタイル",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "button": "ボタン",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        }
+      },
+      "blocks": {
+        "category": {
+          "name": "カテゴリー"
+        }
+      },
+      "presets": {
+        "categories_styled": {
+          "name": "カテゴリのスタイル"
+        }
+      }
+    },
+    "index-categories-with-subcategories-banners": {
+      "name": "カテゴリ ツリー + スライダー",
+      "settings": {
+        "content": {
+          "content": "コンテンツ",
+          "be_sure_that_you_created_navigation_catalog_with_all_1_st_level_and_2_nd_level_c": "すべての第 1 レベルおよび第 2 レベルのコレクションを含むナビゲーション -> カタログを作成したことを確認してください。",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        }
+      },
+      "blocks": {
+        "banner": {
+          "name": "バナー"
+        }
+      },
+      "presets": {
+        "categories_tree_slider": {
+          "name": "カテゴリ ツリー + スライダー"
+        }
+      }
+    },
+    "index-categories-with-subcategories": {
+      "name": "カテゴリが展開されました",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "be_sure_that_you_created_navigation_catalog_with_all_1_st_level_and_2_nd_level_c": "すべての第 1 レベルおよび第 2 レベルのコレクションを含むナビゲーション -> カタログを作成したことを確認してください。",
+          "button": "ボタン",
+          "widget_outputs_by_default_outputs_all_subcategories_from_selected_navigation_but": "ウィジェット出力はデフォルトで、選択したナビゲーションからすべてのサブカテゴリを出力しますが、セクション ブロックを追加することで、指定したカテゴリのみを手動で出力できます",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        }
+      },
+      "blocks": {
+        "category": {
+          "name": "カテゴリー"
+        }
+      },
+      "presets": {
+        "categories_expanded": {
+          "name": "カテゴリが展開されました"
+        }
+      }
+    },
+    "index-categories": {
+      "name": "カテゴリー",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "button": "ボタン",
+          "section_width": "セクションの幅",
+          "autoloader": {
+            "content": "オートローダー",
+            "info": "コレクションのプレビュー、タイトル、URL を手動ではなく自動的に入力します (「バナーの追加」による)"
+          },
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        },
+        "autoload": {
+          "label": "コレクションからセクションを埋める",
+          "info": "手動の「バナーを追加」の代わりに"
+        },
+        "collection_list": {
+          "label": "コレクションを選択する"
+        },
+        "style": {
+          "options": {
+            "tiny": "小さい"
+          }
+        },
+        "heading": {
+          "label": "見出し"
+        },
+        "layout": {
+          "options": {
+            "title_middle_shaped": "タイトル内側（整形）"
+          }
+        }
+      },
+      "blocks": {
+        "category": {
+          "name": "カテゴリー",
+          "settings": {
+            "content": {
+              "informative_layout": "有益なレイアウト",
+              "captions_colorization_instead_of_default_banners_colorization_from_theme_setting": "キャプションの色付け。デフォルトのバナーの代わりに、テーマ設定/色 - バナーから色付けします。"
+            },
+            "title": {
+              "label": "タイトル"
+            },
+            "color_title": {
+              "label": "キャプション"
+            },
+            "color_subtitle": {
+              "label": "字幕"
+            }
+          }
+        }
+      },
+      "presets": {
+        "categories_constructor": {
+          "name": "カテゴリー / コンストラクター"
+        },
+        "categories_preset_default": {
+          "name": "カテゴリ / プリセット デフォルト"
+        },
+        "categories_preset_informative": {
+          "name": "カテゴリー / プリセット"
+        },
+        "categories_preset_big": {
+          "name": "カテゴリ/プリセットビッグ"
+        },
+        "categories_preset_title_inner": {
+          "name": "カテゴリー / プリセット タイトル インナー"
+        },
+        "categories_preset_title_inner_rectangular": {
+          "name": "カテゴリー / プリセット タイトル インナー (長方形)"
+        },
+        "categories_preset_title_inner_rectangular_fluid": {
+          "name": "カテゴリー / プリセット タイトル インナー (長方形) 流体"
+        },
+        "categories_preset_title_under_circle_4_in_row": {
+          "name": "カテゴリ / プリセット タイトルの下 (丸、4 行)"
+        },
+        "categories_preset_title_under_circle_6_in_row": {
+          "name": "カテゴリ / プリセット タイトルの下 (丸、6 行)"
+        },
+        "categories_preset_title_under_rectangular_4_in_row": {
+          "name": "カテゴリ / プリセット タイトル下 (長方形、4 列)"
+        },
+        "categories_preset_title_under_rectangular_6_in_row": {
+          "name": "カテゴリ / プリセット タイトル下 (長方形、6 列)"
+        },
+        "categories_preset_default_carousel": {
+          "name": "カテゴリ / プリセット デフォルト / カルーセル"
+        },
+        "categories_preset_informative_carousel": {
+          "name": "カテゴリ / プリセット情報 / カルーセル"
+        },
+        "categories_preset_big_carousel": {
+          "name": "カテゴリ / プリセット Big / カルーセル"
+        },
+        "categories_preset_title_under_circle_4_in_row_carousel": {
+          "name": "カテゴリ / プリセット タイトルの下 (円、4 行) / カルーセル"
+        },
+        "categories_preset_title_under_circle_6_in_row_carousel": {
+          "name": "カテゴリ / プリセット タイトルの下 (円、6 行) / カルーセル"
+        },
+        "categories_preset_title_under_rectangular_4_in_row_carousel": {
+          "name": "カテゴリ / プリセット タイトル下 (長方形、4 行) / カルーセル"
+        },
+        "categories_preset_title_under_rectangular_6_in_row_carousel": {
+          "name": "カテゴリ / プリセット タイトル下 (長方形、6 列) / カルーセル"
+        },
+        "categories_preset_title_inner_carousel": {
+          "name": "カテゴリ / プリセット タイトルインナー / カルーセル"
+        },
+        "categories_preset_title_inner_rectangular_carousel": {
+          "name": "カテゴリ / プリセット タイトルインナー (長方形) / カルーセル"
+        },
+        "categories_preset_title_inner_rectangular_fluid_carousel": {
+          "name": "カテゴリ / プリセット タイトル内部 (長方形) 流体 / カルーセル"
+        },
+        "categories_preset_title_under_circle_8_in_row": {
+          "name": "カテゴリ / プリセット タイトルの下 (丸、8 行)"
+        },
+        "categories_preset_title_inner_shaped": {
+          "name": "カテゴリ/プリセット タイトルインナー（形状）"
+        },
+        "categories_preset_title_inner_shaped_carousel": {
+          "name": "カテゴリ / プリセット タイトルインナー (形状) / カルーセル"
+        }
+      }
+    },
+    "index-chart": {
+      "name": "情報チャート",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        }
+      },
+      "blocks": {
+        "chart": {
+          "name": "チャート"
+        },
+        "chart-custom": {
+          "name": "チャートカスタム"
+        }
+      },
+      "presets": {
+        "info_charts": {
+          "name": "情報: チャート"
+        }
+      }
+    },
+    "index-contact": {
+      "name": "コンタクト",
+      "blocks": {
+        "form": {
+          "name": "形"
+        },
+        "map": {
+          "name": "地図",
+          "settings": {
+            "content": {
+              "social_media_icons": {
+                "content": "ソーシャル メディアのアイコン",
+                "info": "ソーシャル メディア アカウントを表示するには、テーマ設定でそれらをリンクします。"
+              },
+              "map": "地図"
+            }
+          }
+        },
+        "info": {
+          "name": "情報"
+        }
+      },
+      "presets": {
+        "contact_form_constructor": {
+          "name": "お問い合わせフォーム / コンストラクタ"
+        },
+        "contact_form_preset_1_feedback_form_map": {
+          "name": "お問い合わせフォーム / プリセット 1 フィードバック フォーム + 地図"
+        },
+        "contact_form_preset_2_map_feedback_form": {
+          "name": "お問い合わせフォーム / プリセット 2 マップ + フィードバック フォーム"
+        },
+        "contact_form_preset_3_only_feedback_form": {
+          "name": "お問い合わせフォーム / プリセット 3 のみ フィードバック フォーム"
+        },
+        "contact_form_preset_4_only_map": {
+          "name": "お問い合わせフォーム / プリセット 4 専用マップ"
+        }
+      },
+      "settings": {
+        "content": {
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        }
+      }
+    },
+    "index-faq": {
+      "name": "よくある質問",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景"
+        },
+        "collapsible_tabs": {
+          "label": "折りたたみ可能な回答"
+        },
+        "collapsible_tabs_style": {
+          "label": "折りたたみ可能な回答スタイル",
+          "options": {
+            "default": "デフォルト",
+            "bg": "背景"
+          }
+        }
+      },
+      "blocks": {
+        "qa": {
+          "name": "質疑応答"
+        }
+      },
+      "presets": {
+        "faq_constructor": {
+          "name": "よくある質問 / コンストラクタ"
+        },
+        "faq_preset_1_classic_tabbed": {
+          "name": "よくある質問 / プリセット 1 クラシック タブ付き"
+        },
+        "faq_preset_2_full_list": {
+          "name": "よくある質問 / プリセット 2 全リスト"
+        },
+        "faq_preset_3_alternate": {
+          "name": "よくある質問 / プリセット 3 代替"
+        },
+        "faq_preset_4_modern_tabbed": {
+          "name": "よくある質問 / プリセット 4 モダン タブ付き"
+        },
+        "faq_preset_5_modern_full_list": {
+          "name": "よくある質問 / プリセット 5 モダン全リスト"
+        },
+        "faq_preset_2_full_list_collapsible": {
+          "name": "FAQ / プリセット 2 全リスト - 折りたたみ可能"
+        },
+        "faq_preset_6_tabbed_list_collapsible_style_2": {
+          "name": "FAQ / プリセット 6 タブ付きリスト - 折りたたみ可能なスタイル 2"
+        }
+      }
+    },
+    "index-featured-product": {
+      "name": "製品単品",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "captions_colorization_instead_of_default_banners_colorization_from_theme_setting": "キャプションの色付け。デフォルトのバナーの代わりに、テーマ設定/色 - バナーから色付けします。",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        },
+        "color_title": {
+          "label": "商品タイトル"
+        },
+        "color_subtitle": {
+          "label": "製品サブタイトル"
+        },
+        "color_stars": {
+          "label": "製品のスター"
+        },
+        "image_aspect_ratio": {
+          "label": "メディアのアスペクト比"
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "画像"
+        }
+      },
+      "presets": {
+        "product_single_constructor": {
+          "name": "製品単体 / コンストラクタ"
+        },
+        "product_single_preset_1_central_image_toys_ex": {
+          "name": "商品単品・プリセット1枚 中央画像(Toys ex.)"
+        },
+        "product_single_preset_1_central_image_reversed_toys_ex": {
+          "name": "商品単体/プリセット1 中央画像反転(Toys ex.)"
+        },
+        "product_single_preset_2_side_image_bags_ex": {
+          "name": "商品単品・プリセット2 サイドイメージ（バッグ等）"
+        },
+        "product_single_preset_2_side_image_reversed_bags_ex": {
+          "name": "商品単体/プリセット2 側面画像反転(袋等)"
+        }
+      }
+    },
+    "index-gallery": {
+      "name": "ギャラリー",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        },
+        "ticker_mode": {
+          "label": "ティッカーモード",
+          "info": "写真が5枚以上ある場合にのみオンになります"
+        },
+        "images_auto_height": {
+          "label": "画像の自動高さ",
+          "info": "画像のサイズが異なる場合に便利です。"
+        },
+        "images_auto_height_padding": {
+          "label": "画像の高さのアスペクト比"
+        },
+        "ticker_mode_size": {
+          "label": "ティッカー画像のサイズ",
+          "options": {
+            "sm": "小さい",
+            "md": "真ん中",
+            "lg": "大きい"
+          }
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "画像"
+        }
+      },
+      "presets": {
+        "gallery": {
+          "name": "ギャラリー"
+        },
+        "gallery_ticker": {
+          "name": "ギャラリー - ティッカー"
+        },
+        "gallery_ticker_small": {
+          "name": "ギャラリー - ティッカー - 小"
+        }
+      }
+    },
+    "index-icons": {
+      "name": "アイコン",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        },
+        "heading_alignment": {
+          "label": "見出しの配置",
+          "options": {
+            "left": "左",
+            "center": "中心"
+          }
+        },
+        "heading": {
+          "label": "見出し"
+        },
+        "subtitle": {
+          "label": "字幕"
+        },
+        "per_view": {
+          "label": "デスクトップ上の行ごとのアイコン",
+          "info": "このセクションでは行内の列を最も適切に配置し、最適なビューを得るためにスマート グリッドを使用しているため、行ごとに指定された列は行セットごとに異なる場合があります。",
+          "options": {
+            "2": "2",
+            "3": "3",
+            "4": "4",
+            "5": "5"
+          }
+        },
+        "per_view_mobile": {
+          "label": "モバイルの行ごとのアイコン",
+          "options": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      },
+      "blocks": {
+        "icon": {
+          "name": "アイコン",
+          "settings": {
+            "only_image": {
+              "label": "画像のみを表示"
+            }
+          }
+        }
+      },
+      "presets": {
+        "icons_constructor": {
+          "name": "アイコン / コンストラクター"
+        },
+        "icons_preset_1_horizontal": {
+          "name": "アイコン / プリセット 1 横"
+        },
+        "icons_preset_2_vertical": {
+          "name": "アイコン / プリセット 2 縦"
+        },
+        "icons_preset_1_horizontal_style_2": {
+          "name": "アイコン / プリセット 1 横型スタイル 2"
+        },
+        "icons_preset_1_horizontal_with_background": {
+          "name": "アイコン / プリセット 1 背景あり横向き"
+        },
+        "icons_preset_2_vertical_with_background": {
+          "name": "アイコン / プリセット 2 背景あり縦長"
+        },
+        "icons_preset_3_vertical_bordered": {
+          "name": "アイコン / プリセット 3 縦枠"
+        },
+        "icons_preset_4_vertical_partly_backgrounded": {
+          "name": "アイコン / プリセット 4 垂直部分背景あり"
+        },
+        "icons_preset_4_horizontal_partly_backgrounded": {
+          "name": "アイコン / プリセット 4 横一部背景あり"
+        },
+        "icons_preset_4_horizontal_partly_backgrounded_tshirts": {
+          "name": "アイコン / プリセット 4 横一部背景 - T シャツ"
+        }
+      }
+    },
+    "index-image-bg-text": {
+      "name": "テキスト付きの全角画像",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_general": "セクションジェネラル"
+        }
+      },
+      "presets": {
+        "text_with_image_preset_cars_in_footer": {
+          "name": "画像付きテキスト/フッターに車をプリセット"
+        },
+        "text_with_image_preset_cars_in_header": {
+          "name": "ヘッダーに画像/プリセット車を含むテキスト"
+        }
+      }
+    },
+    "index-instagram": {
+      "name": "インスタグラム",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        },
+        "layout": {
+          "options": {
+            "square_grid_3": "正方形のグリッド 3"
+          }
+        }
+      },
+      "blocks": {
+        "photo": {
+          "name": "写真"
+        }
+      },
+      "presets": {
+        "instagram_constructor": {
+          "name": "Instagram / コンストラクター"
+        },
+        "instagram_preset_1_grid_of_circles": {
+          "name": "Instagram / プリセット 1 円のグリッド"
+        },
+        "instagram_preset_2_grid_of_squares": {
+          "name": "Instagram / プリセット 2 正方形のグリッド"
+        },
+        "instagram_preset_3_grid_of_squares": {
+          "name": "Instagram / プリセット 3 正方形のグリッド"
+        },
+        "instagram_preset_4_carousel_of_squares": {
+          "name": "Instagram / プリセット 4 正方形のカルーセル"
+        },
+        "instagram_preset_5_grid_of_squares_mixed": {
+          "name": "Instagram / プリセット 5 正方形のグリッド 混合"
+        }
+      }
+    },
+    "index-lookbook": {
+      "name": "本を見て",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "button": "ボタン",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        },
+        "per_row": {
+          "options": {
+            "1": "1"
+          }
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "画像",
+          "settings": {
+            "content": {
+              "product_1": "製品 1",
+              "product_2": "製品 2",
+              "product_3": "製品 3",
+              "product_4": "製品 4",
+              "product_5": "製品 5"
+            }
+          }
+        }
+      },
+      "presets": {
+        "lookbook_constructor": {
+          "name": "ルックブック / コンストラクター"
+        },
+        "lookbook_preset_1_fullwidth_3_x1": {
+          "name": "ルックブック / プリセット 1 全幅 3x1"
+        },
+        "lookbook_preset_2_boxed_2_x2": {
+          "name": "ルックブック / プリセット 2 ボックス入り 2x2"
+        },
+        "lookbook_preset_3_boxed_3_x1": {
+          "name": "ルックブック / プリセット 3 ボックス入り 3x1"
+        },
+        "lookbook_preset_4_fullwidth_4_x2_no_space": {
+          "name": "ルックブック / プリセット 4 全角 4x2 スペースなし"
+        }
+      }
+    },
+    "index-product-carousel-tabs": {
+      "name": "製品カルーセルのタブ付き",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        }
+      },
+      "blocks": {
+        "tab": {
+          "name": "タブ"
+        }
+      },
+      "presets": {
+        "products_carousel_tabbed": {
+          "name": "製品カルーセルのタブ付き"
+        }
+      }
+    },
+    "index-product-carousel": {
+      "name": "製品カルーセル",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "banner": "バナー",
+          "background": {
+            "content": "バックグラウンド",
+            "info": "流体モードを無効にします"
+          },
+          "section_width": "セクションの幅",
+          "button": {
+            "content": "ボタン",
+            "info": "見出しレイアウトが「左」に設定されているか、カルーセルのバナーがチェックされている場合のみ"
+          },
+          "advanced": "高度な",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル",
+          "if_wide_layout_with_banner": "バナー付きワイドレイアウトの場合"
+        },
+        "compact": {
+          "label": "コンパクト モード 1 ビューあたり 1 スライドの場合"
+        },
+        "reverse": {
+          "label": "逆モード 1 ビューあたり 1 つのスライドの場合"
+        },
+        "placeholder": {
+          "label": "画像が存在しない場合はプレースホルダーを表示する"
+        },
+        "hide_on_mobile": {
+          "label": "モバイルで非表示にする"
+        },
+        "banner_position": {
+          "label": "バナーの位置",
+          "options": {
+            "flex-row-reverse": "右",
+            "flex-row": "左"
+          }
+        },
+        "banner_text_decor": {
+          "label": "キャプション装飾",
+          "info": "タイトルにストロークを適用し、サブタイトルに影を適用します"
+        },
+        "image_bg": {
+          "label": "内側のブロックの背景"
+        },
+        "pagination_invert_color": {
+          "label": "ページネーションの色を反転する"
+        }
+      },
+      "presets": {
+        "products_carousel_constructor": {
+          "name": "製品カルーセル / コンストラクター"
+        },
+        "products_carousel_preset_1_default": {
+          "name": "製品カルーセル / プリセット 1 デフォルト"
+        },
+        "products_carousel_preset_2_small_banner": {
+          "name": "製品カルーセル / プリセット 2 小さなバナー"
+        },
+        "products_carousel_preset_3_wide_banner": {
+          "name": "製品カルーセル / プリセット 3 ワイド バナー"
+        },
+        "products_carousel_preset_4_countdown": {
+          "name": "製品カルーセル / プリセット 4 カウントダウン"
+        },
+        "products_carousel_preset_5_compact_heading": {
+          "name": "製品カルーセル / プリセット 5 コンパクトな見出し"
+        },
+        "products_carousel_preset_6_single_product": {
+          "name": "製品カルーセル / プリセット 6 単一製品"
+        }
+      }
+    },
+    "index-product-grid": {
+      "name": "製品グリッド",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "banner": "バナー",
+          "button": "ボタン",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        },
+        "layout": {
+          "options": {
+            "fixed_banner_reversed": "バナーを修正 - 反転"
+          }
+        },
+        "mini_horizontal_banner_reversed": {
+          "label": "「バナー付きミニ横型」の反転"
+        }
+      },
+      "presets": {
+        "products_grid_constructor": {
+          "name": "製品グリッド / コンストラクター"
+        },
+        "products_grid_preset_default": {
+          "name": "製品グリッド / プリセット デフォルト"
+        },
+        "products_grid_preset_1_fullwidth_carousel_of_grids": {
+          "name": "製品グリッド / プリセット 1 グリッドの全幅カルーセル"
+        },
+        "products_grid_preset_2_mini": {
+          "name": "プロダクト グリッド / プリセット 2 ミニ"
+        },
+        "products_carousel_preset_6_carousel_2_x1_with_wide_card": {
+          "name": "製品カルーセル / プリセット 6 カルーセル 2x1 ワイド カード付き"
+        },
+        "products_grid_preset_3_mini_with_banner": {
+          "name": "製品グリッド / プリセット 3 Mini バナー付き"
+        },
+        "products_grid_preset_4_default_with_banner": {
+          "name": "製品グリッド/プリセット 4 バナー付きのデフォルト"
+        },
+        "products_grid_preset_5_default_with_banner_reversed": {
+          "name": "製品グリッド/プリセット 5 バナー付きのデフォルト - 反転"
+        }
+      }
+    },
+    "index-quote-image": {
+      "name": "情報: 見積もり + 画像",
+      "settings": {
+        "content": {
+          "content": "コンテンツ",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        }
+      },
+      "presets": {
+        "info_quote_image": {
+          "name": "情報: 見積もり + 画像"
+        }
+      }
+    },
+    "index-recently-viewed-items": {
+      "name": "最近チェックした商品",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        }
+      },
+      "presets": {
+        "recently_viewed_items": {
+          "name": "最近チェックした商品"
+        }
+      }
+    },
+    "index-reviews": {
+      "name": "商品レビュー",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "button": "ボタン",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        },
+        "masonry": {
+          "label": "石積みグリッド",
+          "info": "Ajax セクションが有効な場合は推奨されません"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "レビュー"
+        }
+      },
+      "presets": {
+        "product_reviews_constructor": {
+          "name": "商品レビュー・施工業者"
+        },
+        "product_reviews_preset_toys": {
+          "name": "商品レビュー・プリセットおもちゃ"
+        }
+      }
+    },
+    "index-testimonials": {
+      "name": "お店の声",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "banner": {
+            "content": "バナー",
+            "info": "バナー付きレイアウトカルーセル用"
+          },
+          "button": {
+            "content": "ボタン",
+            "info": "バナー付きレイアウトカルーセル用"
+          },
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "レビュー"
+        }
+      },
+      "presets": {
+        "store_testimonials_constructor": {
+          "name": "お店の声・施工業者"
+        },
+        "store_testimonials_preset_1_carousel": {
+          "name": "お店の声 / プリセット 1 カルーセル"
+        },
+        "store_testimonials_preset_2_carousel_with_banner": {
+          "name": "ストアの声 / プリセット 2 バナー付きカルーセル"
+        }
+      }
+    },
+    "index-text-social-media": {
+      "name": "情報: テキスト + ソーシャル メディア",
+      "blocks": {
+        "text": {
+          "name": "文章"
+        },
+        "social-media": {
+          "name": "ソーシャルメディア",
+          "settings": {
+            "content": {
+              "social_media_icons": {
+                "content": "ソーシャル メディアのアイコン",
+                "info": "ソーシャル メディア アカウントを表示するには、テーマ設定でそれらをリンクします。"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "social_icons_with_text": {
+          "name": "テキスト付きのソーシャルアイコン"
+        }
+      },
+      "settings": {
+        "content": {
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        }
+      }
+    },
+    "index-video": {
+      "name": "ビデオ",
+      "settings": {
+        "content": {
+          "layout_general": "レイアウト全般",
+          "content": "コンテンツ",
+          "shopify_hosted_video": "SHOPIFY がホストする動画",
+          "or_embed_video_from_url": "または URL からビデオを埋め込む",
+          "shows_when_no_shopify_hosted_video_is_selected": "Shopifyがホストする動画が選択されていない場合に表示されます。",
+          "button": "ボタン",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        }
+      },
+      "presets": {
+        "video_you_tube_player": {
+          "name": "ビデオ YouTube プレーヤー"
+        },
+        "video_vimeo_player": {
+          "name": "ビデオ Vimeo プレーヤー"
+        },
+        "video_self_hosted": {
+          "name": "ビデオセルフホスト"
+        }
+      }
+    },
+    "index-welcome": {
+      "name": "画像付きテキスト",
+      "settings": {
+        "content": {
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "image": "画像",
+          "background": "バックグラウンド",
+          "button": "ボタン",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        },
+        "side_spaces": {
+          "label": "サイドスペース",
+          "info": "レイアウト「右側の画像（反転あり）」のみ"
+        },
+        "text_column_max": {
+          "label": "コンテンツの幅を制限する"
+        },
+        "text_column_max_width": {
+          "label": "コンテンツ列の幅",
+          "info": "デスクトップおよびレイアウト 3、4、5、6 のみのコンテンツ列の最大幅"
+        },
+        "image_column_width": {
+          "label": "画像列の幅",
+          "info": "デスクトップおよびレイアウト 3、4、5 のみの画像列の幅"
+        },
+        "color_placeholder": {
+          "label": "プレースホルダー バックグラウンド ローダー",
+          "info": "画像のメインカラーを設定します (画像の外観を視覚的に柔らかくします)"
+        },
+        "description_aligment": {
+          "label": "テキストの配置",
+          "info": "すべてのレイアウトでは機能しません",
+          "options": {
+            "start": "始める",
+            "center": "中心",
+            "end": "右"
+          }
+        },
+        "layout": {
+          "options": {
+            "layout_6": "クラウド内のテキスト"
+          }
+        },
+        "image_bg": {
+          "label": "背景画像"
+        }
+      },
+      "presets": {
+        "text_with_image_constructor": {
+          "name": "画像付きテキスト / コンストラクター"
+        },
+        "text_with_image_preset_shoes": {
+          "name": "画像付きテキスト/プリセットシューズ"
+        },
+        "text_with_image_preset_toys": {
+          "name": "画像付きテキスト / プリセット おもちゃ"
+        },
+        "text_with_image_preset_image_on_the_left": {
+          "name": "左に画像付きテキスト/プリセット画像"
+        },
+        "text_with_image_preset_pets": {
+          "name": "画像付きテキスト/プリセットペット"
+        },
+        "text_with_image_preset_image_on_the_right": {
+          "name": "右側に画像付きテキスト/プリセット画像"
+        },
+        "text_with_image_preset_image_on_the_right_no_spaces": {
+          "name": "右側に画像付きのテキスト/プリセット画像 (スペースなし)"
+        },
+        "text_inside_the_cloud_preset_sweets": {
+          "name": "クラウド内のテキスト/プリセットスイーツ"
+        }
+      }
+    },
+    "main-404": {
+      "name": "404",
+      "settings": {
+        "content": {
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景"
+        }
+      }
+    },
+    "main-article": {
+      "name": "メインのブログ投稿",
+      "blocks": {
+        "featured_image": {
+          "name": "アイキャッチ画像"
+        },
+        "title": {
+          "name": "題名"
+        },
+        "content": {
+          "name": "コンテンツ"
+        },
+        "share": {
+          "name": "シェア",
+          "settings": {
+            "content": {
+              "if_you_include_a_link_in_social_media_posts_the_page_s_featured_image_will_be_sh": "ソーシャル メディアの投稿にリンクを含めると、ページのアイキャッチ画像がプレビュー画像として表示されます。 [詳細](https://help.shopify.com/manual/online-store/images/showing-social-media-thumbnail-images)。",
+              "a_store_title_and_description_are_included_with_the_preview_image_learn_more_htt": "プレビュー画像にはストアのタイトルと説明が含まれています。 [詳細](https://help.shopify.com/manual/promoting-marketing/seo/adding-keywords#set-a-title-and-description-for-your-online-store)。"
+            }
+          }
+        },
+        "featured_post": {
+          "name": "注目のポスト"
+        }
+      },
+      "settings": {
+        "content": {
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景"
+        }
+      }
+    },
+    "main-blog": {
+      "name": "メインブログ",
+      "settings": {
+        "content": {
+          "blog_post_card": "ブログポストカード",
+          "change_excerpts_by_editing_your_blog_posts_learn_more_https_help_shopify_com_man": "ブログ投稿を編集して抜粋を変更します。 [詳細](https://help.shopify.com/manual/online-store/blogs/writing-blogs#display-an-excerpt-from-a-blog-post)",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白"
+        }
+      },
+      "blocks": {
+        "tags": {
+          "name": "タグ フィルター",
+          "settings": {
+            "content": {
+              "tags_filter": {
+                "content": "タグ フィルター",
+                "info": "ブログのすべての記事のすべてのタグを表示します"
+              }
+            }
+          }
+        },
+        "featured_posts": {
+          "name": "おすすめの投稿"
+        },
+        "featured_products": {
+          "name": "注目商品"
+        }
+      }
+    },
+    "main-cart-items": {
+      "name": "アイテム",
+      "settings": {
+        "content": {
+          "general": "全般的",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景"
+        }
+      },
+      "blocks": {
+        "subtotal": {
+          "name": "小計価格"
+        },
+        "buttons": {
+          "name": "チェックアウトボタン"
+        }
+      }
+    },
+    "main-collection-product-grid": {
+      "name": "主なコレクション",
+      "settings": {
+        "content": {
+          "general": "全般的",
+          "products_per_page_option_is_located_in_theme_settings_collection_page": "ページごとの製品オプションは、テーマ設定/コレクションページにあります",
+          "layout": "レイアウト",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景"
+        }
+      }
+    },
+    "main-page": {
+      "name": "ページ",
+      "settings": {
+        "content": {
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景"
+        }
+      }
+    },
+    "main-password": {
+      "name": "パスワードページ",
+      "blocks": {
+        "heading": {
+          "name": "見出し"
+        },
+        "paragraph": {
+          "name": "段落"
+        },
+        "email_form": {
+          "name": "メールフォーム",
+          "settings": {
+            "content": {
+              "each_email_subscription_creates_a_customer_account_learn_more_https_help_shopify": "電子メールのサブスクリプションごとに顧客アカウントが作成されます。 [詳細](https://help.shopify.com/en/manual/customers)"
+            }
+          }
+        }
+      }
+    },
+    "main-product": {
+      "name": "主要製品",
+      "blocks": {
+        "meta": {
+          "name": "メタ",
+          "settings": {
+            "content": {
+              "layout": "レイアウト",
+              "general": "全般的"
+            }
+          }
+        },
+        "meta_extended": {
+          "name": "メタ拡張",
+          "settings": {
+            "content": {
+              "layout": "レイアウト",
+              "general": "全般的"
+            }
+          }
+        },
+        "divider": {
+          "name": "ラインデバイダー",
+          "settings": {
+            "content": {
+              "layout": "レイアウト"
+            }
+          }
+        },
+        "wish_free_ship": {
+          "name": "ウィッシュリスト + 送料無料",
+          "settings": {
+            "content": {
+              "layout": "レイアウト",
+              "general": "全般的"
+            }
+          }
+        },
+        "short_description": {
+          "name": "簡単な説明",
+          "settings": {
+            "content": {
+              "layout": "レイアウト"
+            }
+          }
+        },
+        "text": {
+          "name": "文章",
+          "settings": {
+            "content": {
+              "layout": "レイアウト",
+              "general": "全般的"
+            }
+          }
+        },
+        "title": {
+          "name": "題名",
+          "settings": {
+            "content": {
+              "layout": "レイアウト"
+            }
+          }
+        },
+        "price": {
+          "name": "価格",
+          "settings": {
+            "content": {
+              "layout": "レイアウト"
+            },
+            "product_page_price_tax_included": {
+              "label": "税込みまたは配送ポリシーを表示する"
+            }
+          }
+        },
+        "variant_picker": {
+          "name": "バリアントピッカー",
+          "settings": {
+            "content": {
+              "layout": "レイアウト",
+              "general": "全般的",
+              "if_selected_button": "-> 「ボタン」を選択した場合:",
+              "if_checked_use_product_variants_images": "->-> 「製品バリエーションの画像を使用する」がチェックされている場合"
+            }
+          }
+        },
+        "fbt": {
+          "name": "よく買う商品",
+          "settings": {
+            "content": {
+              "layout": "レイアウト",
+              "the_same_as_complementary_products_or_pairs_with_products": "「補完商品」または「商品との組み合わせ」と同じ",
+              "click_save_and_open_frontend_view_of_the_store_to_see_the_widget_is_not_visible_": "!! [保存] をクリックしてストアのフロントエンド ビューを開き、ウィジェットを表示します (エディター モードでは表示されません)。",
+              "other_settings_you_can_find_in_theme_settings_frequently_bought_together": "テーマ設定/よく一緒に購入されるテーマにあるその他の設定"
+            }
+          }
+        },
+        "buy_buttons": {
+          "name": "購入ボタン",
+          "settings": {
+            "content": {
+              "layout": "レイアウト",
+              "general": "全般的",
+              "add_to_cart_button": "カートに入れるボタン"
+            },
+            "wishlist": {
+              "label": "ウィッシュリストを表示"
+            },
+            "add_to_cart_ajax": {
+              "label": "アヤックスをカートに入れる",
+              "info": "すぐにカートページに移動する必要がある場合はチェックを外してください"
+            },
+            "checkout_agreement": {
+              "label": "ストアポリシーに同意します"
+            }
+          }
+        },
+        "description": {
+          "name": "説明",
+          "settings": {
+            "content": {
+              "layout": "レイアウト",
+              "general": "全般的"
+            }
+          }
+        },
+        "share": {
+          "name": "シェア",
+          "settings": {
+            "content": {
+              "layout": "レイアウト",
+              "general": "全般的",
+              "if_you_include_a_link_in_social_media_posts_the_page_s_featured_image_will_be_sh": "ソーシャル メディアの投稿にリンクを含めると、ページのアイキャッチ画像がプレビュー画像として表示されます。 [詳細](https://help.shopify.com/manual/online-store/images/showing-social-media-thumbnail-images)",
+              "a_store_title_and_description_are_included_with_the_preview_image_learn_more_htt": "プレビュー画像にはストアのタイトルと説明が含まれています。 [詳細](https://help.shopify.com/manual/promoting-marketing/seo/adding-keywords#set-a-title-and-description-for-your-online-store)"
+            }
+          }
+        },
+        "custom_liquid": {
+          "name": "カスタム液体",
+          "settings": {
+            "content": {
+              "layout": "レイアウト",
+              "general": "全般的"
+            }
+          }
+        },
+        "image": {
+          "name": "保証された安全なチェックアウト",
+          "settings": {
+            "content": {
+              "layout": "レイアウト",
+              "general": "全般的"
+            },
+            "payment_image": {
+              "label": "支払いリストの手動アップロード",
+              "info": "Shopifyからの自動支払いの代わりに"
+            }
+          }
+        },
+        "collapsible_tab_apps": {
+          "name": "アプリの折りたたみ可能なタブ",
+          "settings": {
+            "content": {
+              "layout": "レイアウト",
+              "general": "全般的",
+              "if_you_add_this_tab_then_all_apps_will_be_gathered_in_the_one_tab": "このタブを追加すると、すべてのアプリが 1 つのタブにまとめられます"
+            }
+          }
+        },
+        "collapsible_tab": {
+          "name": "折りたたみ可能なタブ",
+          "settings": {
+            "content": {
+              "layout": "レイアウト",
+              "general": "全般的"
+            }
+          }
+        },
+        "ask_about_the_product": {
+          "name": "商品について聞く",
+          "settings": {
+            "content": {
+              "layout": "レイアウト",
+              "general": "全般的"
+            }
+          }
+        },
+        "popup": {
+          "name": "現れる",
+          "settings": {
+            "content": {
+              "layout": "レイアウト",
+              "general": "全般的"
+            }
+          }
+        },
+        "rating": {
+          "name": "製品評価",
+          "settings": {
+            "content": {
+              "layout": "レイアウト",
+              "general": "全般的",
+              "to_display_a_rating_add_a_product_rating_app_learn_more_https_help_shopify_com_m": "評価を表示するには、製品評価アプリを追加します。 [詳細](https://help.shopify.com/manual/online-store/themes/theme-structure/page-types#product-rating-block)"
+            }
+          }
+        },
+        "html": {
+          "name": "カスタムHTML",
+          "settings": {
+            "content": {
+              "general": "全般的",
+              "you_can_fill_both_fields_and_html_outputs_one_after_another": "フィールドと HTML 出力の両方に次々と入力できます。"
+            }
+          }
+        },
+        "icons": {
+          "name": "アイコン情報",
+          "settings": {
+            "content": {
+              "general": "全般的",
+              "icon_1": "アイコン1",
+              "icon_2": "アイコン2",
+              "icon_3": "アイコン3",
+              "icon_4": "アイコン 4"
+            },
+            "only_image_1": {
+              "label": "画像のみを表示"
+            },
+            "only_image_2": {
+              "label": "画像のみを表示"
+            },
+            "only_image_3": {
+              "label": "画像のみを表示"
+            },
+            "only_image_4": {
+              "label": "画像のみを表示"
+            }
+          }
+        }
+      },
+      "settings": {
+        "content": {
+          "general": "全般的",
+          "media": {
+            "content": "メディア",
+            "info": "[メディアの種類](https://help.shopify.com/manual/products/product-media)の詳細をご覧ください。"
+          },
+          "social_media_icons": {
+            "content": "ソーシャル メディアのアイコン",
+            "info": "ソーシャル メディア アカウントを表示するには、テーマ設定でそれらをリンクします。"
+          },
+          "sticky_add_to_cart": "スティッキー カートに入れる",
+          "set_it_up_in_theme_settings_product_page": "テーマ設定/製品ページで設定します",
+          "availability": "可用性",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景"
+        },
+        "inner_tabs_to_horizontal": {
+          "label": "内側の折りたたみ可能なタブをクラシックな水平スタイルに変換します"
+        },
+        "thumbs_cover": {
+          "label": "親指カバーモード"
+        },
+        "color_title": {
+          "label": "商品名のカラー",
+          "info": "グローバルな色付けを置き換える設定"
+        },
+        "color_price_regular": {
+          "label": "通常価格カラー",
+          "info": "グローバルな色付けを置き換える設定"
+        },
+        "color_price_old": {
+          "label": "旧価格カラー",
+          "info": "グローバルな色付けを置き換える設定"
+        }
+      }
+    },
+    "main-search": {
+      "name": "の検索結果",
+      "settings": {
+        "content": {
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景"
+        }
+      }
+    },
+    "megamenu": {
+      "name": "ナビゲーション ドロップダウン",
+      "blocks": {
+        "megamenu": {
+          "name": "ナビゲーション項目のドロップダウン",
+          "settings": {
+            "content": {
+              "if_selected_boxed": {
+                "content": "-> 「箱入り」を選択した場合",
+                "info": "ボックス レイアウトには、3 つのリンク列 + 1 つのバナー + ブランド カルーセルが表示されます"
+              },
+              "banner": "バナー",
+              "brands": "ブランド",
+              "if_selected_fullwidth": {
+                "content": "-> 「全角」を選択した場合",
+                "info": "全幅レイアウトには 4 つのリンク列と 2 つのバナーが表示されます"
+              },
+              "banner_1": "バナー 1",
+              "banner_2": "バナー 2",
+              "if_selected_only_column_links": {
+                "content": "-> 「列リンクのみ」を選択した場合",
+                "info": "2 番目と 3 番目のレベルのすべてのナビゲーションが自動的に表示されます"
+              },
+              "if_selected_popup": {
+                "content": "-> 「ポップアップ」を選択した場合",
+                "info": "選択したナビゲーションを地図として表示"
+              },
+              "popup_settings_are_in_the_theme_settings_catalog_popup": "ポップアップ設定は、テーマ設定 / CATALOG POPUP にあります"
+            }
+          }
+        }
+      }
+    },
+    "predictive-search": {
+      "name": "予測検索"
+    },
+    "product-recommendations": {
+      "name": "製品の推奨事項",
+      "settings": {
+        "content": {
+          "general": "全般的",
+          "dynamic_recommendations_use_order_and_product_information_to_change_and_improve_": "動的レコメンデーションでは、注文と製品情報を使用して、時間の経過とともに変更および改善されます。 [詳細](https://help.shopify.com/themes/development/recommended-products)",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景"
+        }
+      }
+    },
+    "product-related": {
+      "name": "関連製品",
+      "settings": {
+        "content": {
+          "general": "全般的",
+          "products_limit_and_infinite_mode_you_can_disable_enable_in_theme_settings_produc": "テーマ設定/製品ページで無効/有効にできる製品制限および無限モード",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景"
+        }
+      }
+    },
+    "promo-products": {
+      "name": "製品プロモーション",
+      "settings": {
+        "content": {
+          "truncate_title": "タイトルを切り詰める"
+        },
+        "product_title_truncate": {
+          "label": "後：",
+          "info": "手紙"
+        }
+      }
+    },
+    "index-negative-space": {
+      "name": "フッターの負のスペース",
+      "settings": {
+        "content": {
+          "the_section_is_needed_in_order_to_glue_the_last_section_and_the_footer_it_is_rec": "セクションは、最後のセクションとフッターを接着するために必要です。最後のセクションのみを順番に使用することをお勧めします。",
+          "section_margin": "セクションの余白"
+        },
+        "spacing_sections": {
+          "label": "デスクトップ上のセクション上の垂直方向のスペース"
+        },
+        "spacing_sections_mobile": {
+          "label": "モバイルのセクション上の垂直方向のスペース"
+        },
+        "use_global_desktop_space": {
+          "label": "デスクトップ上のグローバルスペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "use_global_mobile_space": {
+          "label": "モバイルでグローバル スペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        }
+      },
+      "presets": {
+        "negative_space_for_footer": {
+          "name": "フッターの負のスペース"
+        },
+        "negative_space": {
+          "name": "ネガティブスペース"
+        }
+      }
+    },
+    "index-heading": {
+      "name": "SEO のための見出し H1 ～ H2",
+      "settings": {
+        "content": {
+          "text": "文章",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_general": "セクションジェネラル"
+        }
+      },
+      "presets": {
+        "heading_h_1_h_2_for_seo": {
+          "name": "SEO のための見出し H1 ～ H2"
+        }
+      }
+    },
+    "index-ticker": {
+      "name": "ティッカー",
+      "presets": {
+        "ticker": {
+          "name": "ティッカー"
+        },
+        "ticker_double": {
+          "name": "ティッカー - ダブル"
+        },
+        "ticker_large": {
+          "name": "ティッカー - 大"
+        },
+        "ticker_large_countdown": {
+          "name": "ティッカー - 大 + カウントダウン"
+        }
+      },
+      "settings": {
+        "text_2": {
+          "label": "ティッカーテキスト 2"
+        },
+        "megaphone": {
+          "label": "メガホンを見せる"
+        },
+        "under_slider": {
+          "info": "スライドショーはフルハイトにする必要があり、順序で最初に、アイコンセクションが 2 番目である必要があります。シングルティッカーラインのみ（ダブルではない）"
+        },
+        "content": {
+          "section_margin": "セクションの余白",
+          "section_general": "セクションジェネラル",
+          "layout": "レイアウト",
+          "if_large_ticker_text": "大きなティッカーテキストの場合",
+          "button": {
+            "content": "ボタン",
+            "info": "見出しレイアウトが「左」に設定されているか、カルーセルのバナーがチェックされている場合のみ"
+          },
+          "background": "背景",
+          "section_background": "セクションの背景"
+        },
+        "layout": {
+          "label": "シングルティッカーテキスト行のデザインバリアントを選択してください",
+          "options": {
+            "default": "デフォルト",
+            "large": "大きい"
+          }
+        },
+        "color_text": {
+          "label": "「ティッカーテキスト」の色"
+        },
+        "countdown": {
+          "label": "カウントダウンを表示"
+        },
+        "countdown_text": {
+          "label": "カウントダウンの説明"
+        },
+        "color_countdown_text": {
+          "label": "「カウントダウンの説明」の色"
+        },
+        "image_bg": {
+          "label": "背景",
+          "info": "「背景プリセット」を使用する場合は空に設定してください"
+        },
+        "color_text2": {
+          "label": "「ティッカーテキスト2」の色"
+        },
+        "spacing_padding_sections": {
+          "label": "デスクトップ上の垂直方向の内側のパディング"
+        },
+        "use_global_desktop_space_padding": {
+          "label": "デスクトップでグローバル内部パディングを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "spacing_padding_sections_mobile": {
+          "label": "モバイルの垂直方向の内側パディング"
+        },
+        "use_global_mobile_space_padding": {
+          "label": "モバイルでグローバル内部パディングを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        }
+      }
+    },
+    "index-chart-grid": {
+      "name": "機能一覧",
+      "settings": {
+        "content": {
+          "section_width": "セクションの幅",
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        },
+        "spacing_sections": {
+          "label": "デスクトップ上のセクション上の垂直方向のスペース"
+        },
+        "use_global_desktop_space": {
+          "label": "デスクトップ上のグローバルスペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "spacing_sections_mobile": {
+          "label": "モバイルのセクション上の垂直方向のスペース"
+        },
+        "use_global_mobile_space": {
+          "label": "モバイルでグローバル スペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "spacing_padding_sections": {
+          "label": "デスクトップ上の垂直方向の内側のパディング"
+        },
+        "use_global_desktop_space_padding": {
+          "label": "デスクトップでグローバル内部パディングを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "spacing_padding_sections_mobile": {
+          "label": "モバイルの垂直方向の内側パディング"
+        },
+        "use_global_mobile_space_padding": {
+          "label": "モバイルでグローバル内部パディングを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "heading_alignment": {
+          "label": "見出しの配置",
+          "options": {
+            "left": "左",
+            "center": "中心"
+          }
+        },
+        "heading": {
+          "label": "見出し"
+        },
+        "subtitle": {
+          "label": "字幕"
+        },
+        "image": {
+          "label": "画像"
+        },
+        "layout": {
+          "label": "レイアウト",
+          "options": {
+            "grid": "グリッド",
+            "circle": "丸",
+            "cards": "カード"
+          }
+        },
+        "url": {
+          "label": "リンク画像"
+        }
+      },
+      "blocks": {
+        "feature": {
+          "name": "特徴",
+          "settings": {
+            "auto_colorization": {
+              "label": "自動カラー化",
+              "info": "カラーバッジと同じ色付けになるようにチェックを入れるか、手動で色を設定します"
+            },
+            "bg": {
+              "label": "背景色"
+            },
+            "color": {
+              "label": "テキストの色"
+            },
+            "number": {
+              "label": "番号"
+            },
+            "title": {
+              "label": "タイトル"
+            },
+            "content": {
+              "only_if_grid_layout": "グリッドレイアウトの場合のみ",
+              "only_if_circle_or_cards_layout": "サークルまたはカードレイアウトの場合のみ",
+              "only_if_cards_layout": "カードレイアウトの場合のみ"
+            },
+            "bg_alt": {
+              "label": "背景色を塗りつぶす",
+              "info": "デフォルトでは、テーマ設定/色 - 一般の二次背景色を継承します。"
+            },
+            "description": {
+              "label": "説明"
+            }
+          }
+        }
+      },
+      "presets": {
+        "features_list_grid": {
+          "name": "機能リスト - グリッド"
+        },
+        "features_list_circle": {
+          "name": "機能リスト - サークル"
+        },
+        "features_list_cards": {
+          "name": "機能リスト - カード"
+        }
+      }
+    },
+    "index-search": {
+      "name": "検索",
+      "settings": {
+        "content": {
+          "section_width": "セクションの幅",
+          "heading": "見出し",
+          "subtitle": "字幕",
+          "search": "検索",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター",
+          "section_general": "セクションジェネラル"
+        },
+        "fluid_bg": {
+          "label": "流体の背景"
+        },
+        "spacing_sections": {
+          "label": "デスクトップ上のセクション上の垂直方向のスペース"
+        },
+        "use_global_desktop_space": {
+          "label": "デスクトップ上のグローバルスペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "spacing_sections_mobile": {
+          "label": "モバイルのセクション上の垂直方向のスペース"
+        },
+        "use_global_mobile_space": {
+          "label": "モバイルでグローバル スペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "spacing_padding_sections": {
+          "label": "デスクトップ上の垂直方向の内側のパディング"
+        },
+        "use_global_desktop_space_padding": {
+          "label": "デスクトップでグローバル内部パディングを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "spacing_padding_sections_mobile": {
+          "label": "モバイルの垂直方向の内側パディング"
+        },
+        "use_global_mobile_space_padding": {
+          "label": "モバイルでグローバル内部パディングを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "global_alignment": {
+          "label": "水平方向の配置",
+          "options": {
+            "start": "左",
+            "end": "右",
+            "center": "中心"
+          }
+        },
+        "bg_color": {
+          "label": "内部ブロックの背景色"
+        },
+        "bg_image": {
+          "label": "内部ブロックの背景画像"
+        },
+        "invert_color": {
+          "label": "キャプションの色を反転する",
+          "info": "テーマ設定/一般/色 - 一般で設定できる色の反転"
+        },
+        "heading": {
+          "label": "見出しテキスト"
+        },
+        "heading_tag": {
+          "label": "見出しタグ",
+          "options": {
+            "h1": "H1",
+            "h2": "H2",
+            "h3": "H3",
+            "h4": "H4",
+            "h5": "H5",
+            "h6": "H6",
+            "p": "p"
+          }
+        },
+        "font_heading_font_size_desktop": {
+          "label": "見出しのフォントサイズデスクトップ"
+        },
+        "font_heading_font_size_mobile": {
+          "label": "見出しのフォントサイズモバイル"
+        },
+        "font_headings_weight": {
+          "label": "ヘディングフォント重量",
+          "options": {
+            "300": "300",
+            "400": "400",
+            "500": "500",
+            "700": "700"
+          }
+        },
+        "font_headings_color": {
+          "label": "見出しの色"
+        },
+        "subtitle": {
+          "label": "字幕テキスト"
+        },
+        "subtitle_tag": {
+          "label": "字幕タグ",
+          "options": {
+            "h1": "H1",
+            "h2": "H2",
+            "h3": "H3",
+            "h4": "H4",
+            "h5": "H5",
+            "h6": "H6",
+            "p": "p"
+          }
+        },
+        "font_subtitle_font_size_desktop": {
+          "label": "デスクトップの字幕フォントサイズ"
+        },
+        "font_subtitle_font_size_mobile": {
+          "label": "モバイル版の字幕フォントサイズ"
+        },
+        "font_subtitle_weight": {
+          "label": "字幕のフォントの太さ",
+          "options": {
+            "300": "300",
+            "400": "400",
+            "500": "500",
+            "700": "700"
+          }
+        },
+        "font_subtitle_color": {
+          "label": "字幕の色"
+        },
+        "search_width": {
+          "label": "検索入力幅"
+        },
+        "search_placeholder": {
+          "label": "プレースホルダーテキスト"
+        },
+        "search_text_color": {
+          "label": "テキストの色"
+        },
+        "search_placeholder_color": {
+          "label": "プレースホルダーの色"
+        },
+        "search_bg_color": {
+          "label": "背景色"
+        },
+        "search_border_color": {
+          "label": "ボーダの色"
+        },
+        "search_border_focus_color": {
+          "label": "境界線のフォーカスカラー"
+        },
+        "search_button_color": {
+          "label": "アイコンの色"
+        },
+        "search_button_hover_color": {
+          "label": "アイコンのホバー色"
+        }
+      },
+      "presets": {
+        "search_constructor": {
+          "name": "検索/コンストラクター"
+        },
+        "search_boxed_background": {
+          "name": "検索 / ボックス + 背景"
+        },
+        "search_fullwidth_with_background": {
+          "name": "検索 / 背景付き全角"
+        },
+        "search_boxed_only_input": {
+          "name": "検索 / ボックスのみ入力"
+        }
+      }
+    },
+    "index-categories-accordion": {
+      "name": "カテゴリー アコーディオン",
+      "settings": {
+        "content": {
+          "section_general": "セクションジェネラル",
+          "layout": "レイアウト",
+          "content": "コンテンツ",
+          "autoloader": {
+            "content": "オートローダー",
+            "info": "コレクションのプレビュー、タイトル、URL を手動ではなく自動的に入力します (「バナーの追加」による)"
+          },
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白",
+          "section_background": "セクションの背景",
+          "section_separator": "セクション区切り文字",
+          "top_separator": "トップセパレーター",
+          "bottom_separator": "ボトムセパレーター"
+        },
+        "inner_space": {
+          "label": "内部空間"
+        },
+        "title_font_size": {
+          "label": "タイトルのフォントサイズ"
+        },
+        "images_auto_height_padding": {
+          "label": "デスクトップ上の画像の高さのアスペクト比"
+        },
+        "images_auto_height_padding_mobile": {
+          "label": "モバイルでの画像の高さのアスペクト比"
+        },
+        "heading_alignment": {
+          "label": "見出しの配置",
+          "options": {
+            "left": "左",
+            "center": "中心"
+          }
+        },
+        "heading": {
+          "label": "見出し"
+        },
+        "autoload": {
+          "label": "コレクションからセクションを埋める",
+          "info": "手動の「バナーを追加」の代わりに"
+        },
+        "collection_list": {
+          "label": "コレクションを選択する"
+        },
+        "invert_color_autoload": {
+          "label": "自動ロードされたコレクションのキャプションの色を反転します",
+          "info": "テーマ設定/一般/色 - 一般で設定できる色の反転"
+        },
+        "spacing_sections": {
+          "label": "デスクトップ上のセクション上の垂直方向のスペース"
+        },
+        "use_global_desktop_space": {
+          "label": "デスクトップ上のグローバルスペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "spacing_sections_mobile": {
+          "label": "モバイルのセクション上の垂直方向のスペース"
+        },
+        "use_global_mobile_space": {
+          "label": "モバイルでグローバル スペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "spacing_padding_sections": {
+          "label": "デスクトップ上の垂直方向の内側のパディング"
+        },
+        "use_global_desktop_space_padding": {
+          "label": "デスクトップでグローバル内部パディングを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "spacing_padding_sections_mobile": {
+          "label": "モバイルの垂直方向の内側パディング"
+        },
+        "use_global_mobile_space_padding": {
+          "label": "モバイルでグローバル内部パディングを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        }
+      },
+      "blocks": {
+        "category": {
+          "name": "カテゴリー",
+          "settings": {
+            "title": {
+              "label": "タイトル"
+            },
+            "invert_color": {
+              "label": "キャプションの色を反転する",
+              "info": "テーマ設定/一般/色 - 一般で設定できる色の反転"
+            },
+            "content": {
+              "captions_colorization_instead_of_default_banners_colorization_from_theme_setting": "キャプションの色付け。デフォルトのバナーの代わりに、テーマ設定/色 - バナーから色付けします。"
+            },
+            "color_title": {
+              "label": "キャプション"
+            },
+            "image": {
+              "label": "プレビュー",
+              "info": "Retina ディスプレイの推奨サイズは 510x916px です ????"
+            },
+            "image_mobile": {
+              "label": "モバイル用画像",
+              "info": "Retina ディスプレイの推奨サイズは 510x916px です ?????"
+            },
+            "color_placeholder": {
+              "label": "プレースホルダー バックグラウンド ローダー",
+              "info": "画像のメインカラーを設定します (画像の外観を視覚的に柔らかくします)"
+            },
+            "url": {
+              "label": "リンク"
+            }
+          }
+        }
+      },
+      "presets": {
+        "categories_accordion": {
+          "name": "カテゴリー アコーディオン"
+        }
+      }
+    },
+    "main-account": {
+      "name": "メインアカウント",
+      "settings": {
+        "content": {
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白"
+        },
+        "spacing_sections": {
+          "label": "デスクトップ上のセクション上の垂直方向のスペース"
+        },
+        "use_global_desktop_space": {
+          "label": "デスクトップ上のグローバルスペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "spacing_sections_mobile": {
+          "label": "モバイルのセクション上の垂直方向のスペース"
+        },
+        "use_global_mobile_space": {
+          "label": "モバイルでグローバル スペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        }
+      }
+    },
+    "main-activate-account": {
+      "name": "メインアクティベートアカウント",
+      "settings": {
+        "content": {
+          "section_margin": "セクションの余白"
+        },
+        "spacing_sections": {
+          "label": "デスクトップ上のセクション上の垂直方向のスペース"
+        },
+        "use_global_desktop_space": {
+          "label": "デスクトップ上のグローバルスペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "spacing_sections_mobile": {
+          "label": "モバイルのセクション上の垂直方向のスペース"
+        },
+        "use_global_mobile_space": {
+          "label": "モバイルでグローバル スペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        }
+      }
+    },
+    "main-addresses": {
+      "name": "主な住所",
+      "settings": {
+        "content": {
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白"
+        },
+        "spacing_sections": {
+          "label": "デスクトップ上のセクション上の垂直方向のスペース"
+        },
+        "use_global_desktop_space": {
+          "label": "デスクトップ上のグローバルスペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "spacing_sections_mobile": {
+          "label": "モバイルのセクション上の垂直方向のスペース"
+        },
+        "use_global_mobile_space": {
+          "label": "モバイルでグローバル スペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        }
+      }
+    },
+    "main-login": {
+      "name": "メインログイン",
+      "settings": {
+        "content": {
+          "section_general": "セクションジェネラル",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白"
+        },
+        "image_login_page": {
+          "label": "画像",
+          "info": "推奨される幅は最小 495 ピクセルです (網膜の場合は 495x2 サイズを使用することをお勧めします)"
+        },
+        "spacing_sections": {
+          "label": "デスクトップ上のセクション上の垂直方向のスペース"
+        },
+        "use_global_desktop_space": {
+          "label": "デスクトップ上のグローバルスペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "spacing_sections_mobile": {
+          "label": "モバイルのセクション上の垂直方向のスペース"
+        },
+        "use_global_mobile_space": {
+          "label": "モバイルでグローバル スペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        }
+      }
+    },
+    "main-order": {
+      "name": "メインオーダー",
+      "settings": {
+        "content": {
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白"
+        },
+        "spacing_sections": {
+          "label": "デスクトップ上のセクション上の垂直方向のスペース"
+        },
+        "use_global_desktop_space": {
+          "label": "デスクトップ上のグローバルスペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "spacing_sections_mobile": {
+          "label": "モバイルのセクション上の垂直方向のスペース"
+        },
+        "use_global_mobile_space": {
+          "label": "モバイルでグローバル スペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        }
+      }
+    },
+    "main-register": {
+      "name": "メインレジスタ",
+      "settings": {
+        "content": {
+          "section_general": "セクションジェネラル",
+          "section_width": "セクションの幅",
+          "section_margin": "セクションの余白"
+        },
+        "image_register_page": {
+          "label": "画像",
+          "info": "推奨される幅は最小 495 ピクセルです (網膜の場合は 495x2 サイズを使用することをお勧めします)"
+        },
+        "spacing_sections": {
+          "label": "デスクトップ上のセクション上の垂直方向のスペース"
+        },
+        "use_global_desktop_space": {
+          "label": "デスクトップ上のグローバルスペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "spacing_sections_mobile": {
+          "label": "モバイルのセクション上の垂直方向のスペース"
+        },
+        "use_global_mobile_space": {
+          "label": "モバイルでグローバル スペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        }
+      }
+    },
+    "main-reset-password": {
+      "name": "メインリセットパスワード",
+      "settings": {
+        "content": {
+          "section_margin": "セクションの余白"
+        },
+        "spacing_sections": {
+          "label": "デスクトップ上のセクション上の垂直方向のスペース"
+        },
+        "use_global_desktop_space": {
+          "label": "デスクトップ上のグローバルスペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        },
+        "spacing_sections_mobile": {
+          "label": "モバイルのセクション上の垂直方向のスペース"
+        },
+        "use_global_mobile_space": {
+          "label": "モバイルでグローバル スペースを使用する",
+          "info": "テーマ設定/一般/レイアウトから"
+        }
+      }
+    }
+  }
+}

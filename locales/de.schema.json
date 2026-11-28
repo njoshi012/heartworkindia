@@ -1,0 +1,3381 @@
+{
+  "settings_schema": {
+    "theme_verification": {
+      "name": "THEMENVERIFIZIERUNG",
+      "settings": {
+        "content": {
+          "info": "Die Info"
+        }
+      }
+    },
+    "general": {
+      "name": "Allgemein",
+      "settings": {
+        "content": {
+          "documentation_https_big_skins_com_lumia_documentation_online": "[Dokumentation](https://big-skins.com/lumia/documentation/online/)",
+          "layout": "Layout",
+          "products_image_aspect_ratio": "Seitenverhältnis des Produktbildes",
+          "if_custom_width_height": {
+            "content": "Wenn benutzerdefinierte Breite:Höhe",
+            "info": "Wir berechnen das Seitenverhältnis automatisch basierend auf der Bildbreite und -höhe"
+          },
+          "global_settings": "Globale Einstellungen",
+          "sections": "Abschnitte"
+        }
+      }
+    },
+    "brands_for_header_navigation": {
+      "name": "Marken für die Header-Navigation",
+      "settings": {
+        "content": {
+          "brand_1": "Marke 1",
+          "brand_2": "Marke 2",
+          "brand_3": "Marke 3",
+          "brand_4": "Marke 4",
+          "brand_5": "Marke 5",
+          "brand_6": "Marke 6",
+          "brand_7": "Marke 7",
+          "brand_8": "Marke 8",
+          "brand_9": "Marke 9",
+          "brand_10": "Marke 10",
+          "brand_11": "Marke 11",
+          "brand_12": "Marke 12",
+          "brand_13": "Marke 13",
+          "brand_14": "Marke 14",
+          "brand_15": "Marke 15",
+          "brand_16": "Marke 16",
+          "brand_17": "Marke 17",
+          "brand_18": "Marke 18",
+          "brand_19": "Marke 19",
+          "brand_20": "Marke 20"
+        }
+      }
+    },
+    "breadcrumbs": {
+      "name": "Semmelbrösel",
+      "settings": {
+        "content": {
+          "hide_breadcrumbs_for_content_types": "Breadcrumbs für Inhaltstypen ausblenden:",
+          "prev_next_products_on_the_product_page": {
+            "content": "Zurück Weiter Produkte auf der Produktseite",
+            "info": "funktioniert nur auf der Produktseite"
+          }
+        }
+      }
+    },
+    "catalog_popup": {
+      "name": "Katalog-Popup",
+      "settings": {
+        "content": {
+          "select_navigation_for_catalog_popup_in_theme_settings_subcollections_parent_chil": "!!! Wählen Sie die Navigation für das Katalog-Popup in den Designeinstellungen / Untersammlungen / Über- und Untersammlungen aus (erste Navigationsauswahl)."
+        }
+      }
+    },
+    "collection_page": {
+      "name": "Sammlungsseite",
+      "settings": {
+        "content": {
+          "color_pics": {
+            "content": "Farbige Bilder",
+            "info": "Ersetzt den Listenfilterstil durch Bilder."
+          },
+          "sizes": "Größen",
+          "top_content_filter": "Top-Content-Filter",
+          "filters": "Filter",
+          "categories": "Kategorien"
+        }
+      }
+    },
+    "colors_general_primary": {
+      "name": "Farben - Allgemeine Primärfarben",
+      "settings": {
+        "content": {
+          "global": "Global",
+          "other": "Sonstiges"
+        }
+      }
+    },
+    "colors_general_secondary": {
+      "name": "Farben - Allgemein Sekundär",
+      "settings": {
+        "content": {
+          "global": {
+            "content": "Global",
+            "info": "Standardmäßig erbt 'Colors - General Primary' außer 'Primary background color'"
+          }
+        }
+      }
+    },
+    "colors_ards": {
+      "name": "Farben - Karten",
+      "settings": {
+        "content": {
+          "stars": "Sterne",
+          "icons": {
+            "content": "Symbole",
+            "info": "Wunschliste, Schnellansicht"
+          },
+          "product_card_only": "Nur Produktkarte"
+        }
+      }
+    },
+    "colors_header": {
+      "name": "Farben - Kopfzeile",
+      "settings": {
+        "content": {
+          "search_input": {
+            "content": "Sucheingabe",
+            "info": "für Kopfzeile 5,6"
+          },
+          "top_part_colorization_header_5_6": "Einfärbung des oberen Teils (header-5,6)",
+          "bottom_part_colorization_header_2_3_4_with_subcollections": "Kolorierung des unteren Teils (Header-2,3,4, mit Untersammlungen)",
+          "global_all_parts_of_header": {
+            "content": "Global alle Teile des Headers",
+            "info": "Obere, mittlere (Haupt-), untere und untergeordnete Sammlungsteile"
+          },
+          "middle_main_part_colorization": "Einfärbung des mittleren (Haupt-) Teils",
+          "subcollections_part_colorization": {
+            "content": "Unterkollektionen Teil Kolorierung",
+            "info": "nur auf der Sammlungsseite sichtbar"
+          }
+        }
+      }
+    },
+    "colors_header_transparent": {
+      "name": "Farben - Kopfzeile transparent",
+      "settings": {
+        "content": {
+          "search_input": {
+            "content": "Sucheingabe",
+            "info": "für Kopfzeile 5,6"
+          },
+          "top_part_colorization_header_5_6": "Einfärbung des oberen Teils (header-5,6)",
+          "bottom_part_colorization_header_2_3_4_with_subcollections": "Kolorierung des unteren Teils (Header-2,3,4, mit Untersammlungen)",
+          "global_all_parts_of_header": {
+            "content": "Global alle Teile des Headers",
+            "info": "Obere, mittlere (Haupt-), untere und untergeordnete Sammlungsteile"
+          },
+          "middle_main_part_colorization": "Einfärbung des mittleren (Haupt-) Teils"
+        }
+      }
+    },
+    "colors_footer": {
+      "name": "Farben - Fußzeile",
+      "settings": {
+        "content": {
+          "top_part_colorization": "Einfärbung des oberen Teils",
+          "bottom_part_colorization": "Einfärbung des unteren Teils",
+          "global_all_parts_of_footer": {
+            "content": "Global alle Teile der Fußzeile",
+            "info": "Ober-, Haupt- und Unterteil"
+          },
+          "middle_main_part_colorization": "Einfärbung des mittleren (Haupt-) Teils"
+        }
+      }
+    },
+    "colors_buttons": {
+      "name": "Farben - Knöpfe",
+      "settings": {
+        "content": {
+          "buy_now": {
+            "content": "Kaufe jetzt",
+            "info": "auf der Produktseite"
+          },
+          "global": "Global",
+          "primary_blue_by_default": "Primär (standardmäßig blau)",
+          "secondary_black_by_default": "Sekundär (standardmäßig schwarz)",
+          "third_grey_by_default": "Drittens (standardmäßig grau)",
+          "fourth_white_by_default": "Vierte (standardmäßig weiß)",
+          "fifth_custom": "Fünfter (benutzerdefiniert)"
+        }
+      }
+    },
+    "colors_badges": {
+      "name": "Farben - Abzeichen",
+      "settings": {
+        "content": {
+          "bagde_1_soldout_product_navigation": "Bagde 1 (ausverkauftes Produkt, Navigation)",
+          "bagde_2_subscription_product_navigation": "Bagde 2 (Abonnementprodukt, Navigation)",
+          "bagde_3_sale_product_navigation": "Bagde 3 (Verkaufsprodukt, Navigation)",
+          "bagde_4_new_product_navigation": "Bagde 4 (neues Produkt, Navigation)",
+          "bagde_5_navigation": "Bagde 5 (Navigation)",
+          "bagde_6_navigation": "Bagde 6 (Navigation)",
+          "g_lobal_badges_colorization": "Kolorierung globaler Abzeichen",
+          "bagde_ticker_sale": "Bagde Ticker (Verkauf)"
+        }
+      }
+    },
+    "colors_banners": {
+      "name": "Farben - Banner"
+    },
+    "colors_interface_elements": {
+      "name": "Farben - Elemente der Benutzeroberfläche",
+      "settings": {
+        "content": {
+          "scroll": "Scrollen",
+          "input_alt": {
+            "content": "Alternativ eingeben",
+            "info": "Teilen, Abonnieren, FAQ-Filter"
+          },
+          "lookbook": "Lookbook",
+          "faq_section": "FAQ-Bereich",
+          "slideshow": "Diashow",
+          "categories_navigation": "Kategorien-Navigation",
+          "loader": "Lader",
+          "product_page_availability": "Verfügbarkeit der Produktseite",
+          "product_inventory": "Produkt Inventar"
+        }
+      }
+    },
+    "interface_elements": {
+      "name": "Schnittstellenelemente",
+      "settings": {
+        "content": {
+          "input_alt": {
+            "content": "Alternativ eingeben",
+            "info": "Teilen, Abonnieren, FAQ-Filter"
+          }
+        }
+      }
+    },
+    "currency_format": {
+      "name": "Währungsformat",
+      "settings": {
+        "content": {
+          "currency_codes": "Währungscodes",
+          "cart_and_checkout_prices_always_show_currency_codes_example_1_00_usd": "Warenkorb- und Checkout-Preise zeigen immer Währungscodes an. Beispiel: 1,00 USD."
+        }
+      }
+    },
+    "favicon": {
+      "name": "Favicon"
+    },
+    "free_shipping": {
+      "name": "Kostenloser Versand",
+      "settings": {
+        "content": {
+          "free_shipping_supports_all_store_currencies": "Kostenloser Versand unterstützt alle Store-Währungen",
+          "for_single_currency_store": {
+            "content": "Für Einzelwährungsspeicher",
+            "info": "Füllen Sie es aus, wenn Ihr Geschäft in einer Währung verkauft"
+          },
+          "for_multi_currency_store": {
+            "content": "Für Multi-Währungs-Shop",
+            "info": "Füllen Sie es nur aus, wenn Ihr Geschäft in mehr als einer Währung verkauft"
+          }
+        }
+      }
+    },
+    "header_navigation": {
+      "name": "Kopfnavigation",
+      "settings": {
+        "content": {
+          "documentation_https_big_skins_com_lumia_documentation_online_setup_navigation": "[Dokumentation](https://big-skins.com/lumia/documentation/online/#SetupNavigation)",
+          "additional_navigation_only_for_mobile": "Zusätzliche Navigation nur für Mobilgeräte"
+        }
+      }
+    },
+    "layout": {
+      "name": "Layout",
+      "settings": {
+        "content": {
+          "sections_margin": "Abschnittsrand",
+          "sections_padding": {
+            "content": "Abschnittspolsterung",
+            "info": "Nur nützlich, wenn sekundärer Hintergrund für den aktuellen Abschnitt aktiviert wurde"
+          }
+        }
+      }
+    },
+    "login_popup_page": {
+      "name": "Login-Popup / Seite",
+      "settings": {
+        "content": {
+          "login_popup": "Anmelde-Popup"
+        }
+      }
+    },
+    "newsletter_popup": {
+      "name": "Newsletter-Popup"
+    },
+    "page_speed_insight": {
+      "name": "Einblick in die Seitengeschwindigkeit",
+      "settings": {
+        "content": {
+          "we_recommend_set_closed_filter_by_default_sidebar_filter_in_theme_settings_colle": "Wir empfehlen, den Seitenleistenfilter „Standardmäßig geschlossener Filter“ auf der Seite Designeinstellungen/Sammlung festzulegen."
+        }
+      }
+    },
+    "pagination": {
+      "name": "Seitennummerierung",
+      "settings": {
+        "content": {
+          "collection_page": "Sammlungsseite",
+          "search_page": "Suchseite",
+          "blog_page": "Blog-Seite"
+        }
+      }
+    },
+    "product_badges": {
+      "name": "Produktabzeichen",
+      "settings": {
+        "content": {
+          "badges": {
+            "content": "Abzeichen",
+            "info": "in der Produktkarte, auf der Produktseite, in der Schnellansicht"
+          }
+        }
+      }
+    },
+    "product_card": {
+      "name": "Produktkarte",
+      "settings": {
+        "content": {
+          "image": "Bild",
+          "short_description": {
+            "content": "Kurze Beschreibung",
+            "info": "sichtbar auf Grids mit Listenansicht"
+          },
+          "truncate_title": "Titel abschneiden",
+          "variant_picker": "Variantenauswahl",
+          "if_selected_button": "-> wenn 'Button' ausgewählt:",
+          "if_checked_use_product_variants_images": "->-> Wenn angehakt 'Bilder Produktvarianten verwenden'",
+          "other": "Sonstiges",
+          "add_to_cart": "In den Warenkorb legen"
+        },
+        "product_direct": {
+          "label": "Stellen Sie die Schaltfläche „Produkt anzeigen“ anstelle von „In den Warenkorb“ ein.",
+          "info": "Wenn Sie möchten, gehen Sie zum Produkt, anstatt es in den Warenkorb zu legen"
+        }
+      }
+    },
+    "save_subscribe": {
+      "name": "Speichern & abonnieren"
+    },
+    "search_behavior": {
+      "name": "Suchverhalten",
+      "settings": {
+        "content": {
+          "product_suggestions": "Produktvorschläge"
+        }
+      }
+    },
+    "shipping_rates_calculator": {
+      "name": "Versandkostenrechner",
+      "settings": {
+        "content": {
+          "if_your_customer_is_logged_in_the_country_in_his_default_shipping_address_will_b": "Wenn Ihr Kunde eingeloggt ist, wird das Land in seiner Standardlieferadresse ausgewählt. Wenn Sie sich bezüglich der hier zu verwendenden Schreibweise nicht sicher sind, sehen Sie auf der ersten Checkout-Seite nach.",
+          "dynamic_shipping_information": "Dynamische Versandinformationen",
+          "static_shipping_information": {
+            "content": "Statische Versandinformationen",
+            "info": "Nützlich für Länder, die den Versand von Shopify-Lieferanten nicht unterstützen, oder wenn Sie nur statische Versandlieferanteninformationen anzeigen müssen"
+          },
+          "suppliers_for_static_shipping_info": "Lieferanten für statische Versandinformationen",
+          "supplier_1": "Lieferant 1",
+          "supplier_2": "Lieferant 2",
+          "supplier_3": "Lieferant 3"
+        }
+      }
+    },
+    "social_media": {
+      "name": "Sozialen Medien",
+      "settings": {
+        "content": {
+          "social_accounts": "Soziale Konten",
+          "facebook": "Facebook",
+          "pinterest": "Pinterest",
+          "instagram": "Instagram",
+          "tiktok": "Tick Tack",
+          "tumblr": "Tumblr",
+          "snapchat": "Snapchat",
+          "youtube": "Youtube",
+          "vimeo": "Vimeo",
+          "discord": "Zwietracht",
+          "wechat": "Wechat",
+          "whatsapp": "WhatsApp",
+          "google_map": "Google Karte",
+          "x_twitter": "X (Twitter)"
+        }
+      }
+    },
+    "store_policies": {
+      "name": "Richtlinien speichern",
+      "settings": {
+        "content": {
+          "on_checkout": {
+            "content": "An der Kasse",
+            "info": "Sie können diese Richtlinien in den [Rechtlichen Einstellungen] Ihres Shops (https://www.shopify.com/admin/settings/legal) in Ihrem Shopify-Adminbereich festlegen"
+          }
+        }
+      }
+    },
+    "typography": {
+      "name": "Typografie",
+      "settings": {
+        "content": {
+          "body": "Körper",
+          "headings": "Überschriften",
+          "each_font_family_needs_to_be_calibrated_differently": "Jede Schriftfamilie muss anders kalibriert werden",
+          "general_font_weight_calibration": "Allgemeine Schriftgewichtskalibrierung",
+          "banners_font_weight_calibration": "Kalibrierung der Schriftgewichtung von Bannern",
+          "font_size_sections": "Abschnitte mit Schriftgröße",
+          "font_size_header": "Schriftgröße Kopfzeile",
+          "decorations": "Dekorationen"
+        }
+      }
+    },
+    "subcollections": {
+      "name": "Untersammlungen",
+      "settings": {
+        "content": {
+          "select_one_or_more_navigations_that_finally_will_be_concated_into_one": "Wählen Sie eine oder mehrere Navigationen aus, die schließlich zu einer verkettet werden",
+          "small_collection_previews_in_navigations": "Kleine Sammlungsvorschau in der Navigation",
+          "you_can_enable_disable_small_previews_in_different_places": "Sie können kleine Vorschauen an verschiedenen Stellen aktivieren / deaktivieren",
+          "subcollections_in_header": ">> Unterkollektionen im Header",
+          "subcollections_in_header_only_on_collections_all_page": ">> Untersammlungen nur im Header auf der Seite /collections/all",
+          "subcollections_in_catalog_popup_from_header_navigation": ">> Unterkollektionen im Katalog-Popup aus der Header-Navigation",
+          "subcollections_in_categories_dropdown_header_2": ">> Untersammlungen in Kategorien-Dropdown (Kopfzeile 2)"
+        }
+      }
+    },
+    "colors_general_third": {
+      "name": "Farben - Allgemein Dritter",
+      "settings": {
+        "content": {
+          "global": {
+            "content": "Global",
+            "info": "Standardmäßig erbt 'Colors - General Secondary' außer 'Secondary background color'"
+          }
+        }
+      }
+    },
+    "colors_announcement_bar": {
+      "name": "Farben - Ankündigungsleiste",
+      "settings": {
+        "content": {
+          "announcement_bar": "Ankündigungsleiste"
+        }
+      }
+    },
+    "colors_minicart": {
+      "name": "Farben - Minicart"
+    },
+    "system": {
+      "name": "System"
+    },
+    "product_page": {
+      "name": "Produktseite",
+      "settings": {
+        "content": {
+          "product_media_gallery": "Produktmediengalerie",
+          "related_products": "Verwandte Produkte",
+          "sticky_add_to_cart": "Sticky in den Warenkorb legen",
+          "variant_picker_for_bottom_sticky": "Variantenauswahl für Bottom Sticky",
+          "if_selected_button": "-> wenn 'Button' ausgewählt:",
+          "if_checked_use_product_variants_images": "->-> Wenn angehakt 'Bilder Produktvarianten verwenden'",
+          "content_for_products_without_variants": "Inhalt für Produkte ohne Varianten",
+          "icon_1": "Symbol 1",
+          "icon_2": "Symbol 2",
+          "icon_3": "Symbol 3"
+        }
+      }
+    },
+    "multilanguages": {
+      "name": "Mehrere Sprachen",
+      "settings": {
+        "content": {
+          "product_options": "Produktoptionen"
+        }
+      }
+    },
+    "order_note": {
+      "name": "Bestellhinweis"
+    },
+    "dark_light_toggler": {
+      "name": "Umschalter für dunkles Licht",
+      "settings": {
+        "content": {
+          "here_https_big_skins_com_lumia_documentation_online_colorization_steps_to_apply_": "[Hier](https://big-skins.com/lumia/documentation/online/colorization/#steps-to-apply-preset-theme-style) wird beschrieben, wie man [dunkles Design](https:// big-skins.com/lumia/documentation/online/colorization/#global-color-dark) zum Thema.",
+          "important_fill_dark_light_mode_settings_in_both_light_and_dark_themes_it_is_nece": "!WICHTIG! Füllen Sie die Einstellungen für den dunklen Lichtmodus sowohl in hellen als auch in dunklen Designs. Es ist notwendig, dass dunkle und helle Themen miteinander verknüpft werden."
+        }
+      }
+    },
+    "custom_css_lumia_theme": {
+      "name": "Benutzerdefiniertes CSS (Lumia-Design)"
+    },
+    "other": {
+      "name": "Andere",
+      "settings": {
+        "content": {
+          "quick_shop_popup": "Quick-Shop-Popup"
+        }
+      }
+    },
+    "pickup": {
+      "name": "Abholen"
+    },
+    "colors_ticker_section": {
+      "name": "Farben - Ticker-Bereich",
+      "settings": {
+        "content": {
+          "ticker_1": "Ticker 1",
+          "ticker_2": "Ticker 2",
+          "ticker_large": "Ticker groß"
+        }
+      }
+    },
+    "frequently_bought_together": {
+      "name": "Wird oft zusammen gekauft",
+      "settings": {
+        "content": {
+          "complementary_recommendations_can_be_manually_set_up_recommended_products_for_ea": "Ergänzende Empfehlungen können manuell eingerichtet werden. Empfohlene Produkte für jede Absicht können mit der [Shopify Search & Discovery-App](https://apps.shopify.com/search-and-discovery?shpxid=3da80ec0-4662-4103-85B3-1E002866A225) konfiguriert werden."
+        }
+      }
+    },
+    "quick_view_product": {
+      "name": "Schnellansicht des Produkts"
+    },
+    "quick_view_collection": {
+      "name": "Schnellansicht-Sammlung"
+    },
+    "header_cart": {
+      "name": "Header-Warenkorb"
+    },
+    "header": {
+      "name": "Header",
+      "settings": {
+        "content": {
+          "language_selector": {
+            "content": "Sprachauswahl",
+            "info": "Um eine Sprache hinzuzufügen, gehen Sie zu Ihren [Spracheinstellungen.](/admin/settings/sprachen)"
+          },
+          "country_region_selector": {
+            "content": "Länder-/Regionsauswahl",
+            "info": "Um ein Land/eine Region hinzuzufügen, gehen Sie zu Ihren [Zahlungseinstellungen.](/admin/settings/zahlungen)"
+          },
+          "sticky_header": "Klebriger Header"
+        }
+      }
+    },
+    "header_get_help_dropdown": {
+      "name": "Dropdown-Liste „Hilfe abrufen“."
+    },
+    "product_inventory": {
+      "name": "Produkt Inventar",
+      "settings": {
+        "content": {
+          "quantity_field": "Mengenfeld"
+        }
+      }
+    },
+    "mobile_bottom_navigation": {
+      "name": "Mobile Navigation unten",
+      "settings": {
+        "content": {
+          "moving_icons_from_the_bottom_menu_to_the_header_the_header_becomes_more_crowded_": "Verschieben von Symbolen vom unteren Menü in die Kopfzeile – die Kopfzeile wird überfüllter und es ist wenig Platz vorhanden"
+        }
+      }
+    },
+    "payment_logos": {
+      "name": "Zahlungslogos",
+      "settings": {
+        "content": {
+          "by_default_all_enabled_shopify_payments_are_shown_by_default_but_here_you_can_ex": "Standardmäßig werden alle aktivierten Shopify-Zahlungen angezeigt, hier können Sie die Liste jedoch manuell erweitern"
+        }
+      }
+    },
+    "colors_mobile_bottom_navigation": {
+      "name": "Farben – Mobile Navigation unten"
+    },
+    "changelog": {
+      "name": "ÄNDERUNGSPROTOKOLL",
+      "settings": {
+        "content": {
+          "updates_history_https_big_skins_com_frontend_lumia_shopify_changelog": "[UPDATES-VERLAUF](https://big-skins.com/frontend/lumia-shopify-changelog/)",
+          "if_you_need_update_your_current_theme_version_to_the_latest_read_documentation_h": "Wenn Sie Ihre aktuelle Theme-Version auf die neueste Version aktualisieren müssen, lesen Sie [Dokumentation zum Aktualisieren des Themes](https://big-skins.com/lumia/documentation/online/updates/)",
+          "or_order_us_to_update_the_theme_and_we_will_do_everything_for_you_not_a_free_sol": "Oder beauftragen Sie uns mit der Aktualisierung des Themes und wir erledigen alles für Sie (keine kostenlose Lösung). Einfach [ein Ticket erstellen](https://big-skins.com/help/)."
+        }
+      }
+    },
+    "product_swatches_global": {
+      "name": "Produktmuster – weltweit",
+      "settings": {
+        "content": {
+          "dimensions": "Maße",
+          "typography": "Typografie",
+          "other": "Andere",
+          "inventory_status": {
+            "content": "Bestandsstatus",
+            "info": "Lagerbestandsstatus auf Farbfeldern anzeigen (wenn die Optionsgröße < 3 ist)"
+          }
+        }
+      }
+    },
+    "product_swatches_product_page": {
+      "name": "Produktmuster – Produktseite",
+      "settings": {
+        "content": {
+          "product_page_quick_view_quick_shop": "Produktseite, Schnellansicht, Schnellshop",
+          "inherits_product_swatches_global_but_you_can_rewrite_settings": "Erbt „Produktmuster – global“, aber Sie können die Einstellungen neu schreiben",
+          "dimensions": "Maße",
+          "typography": "Typografie",
+          "other": "Andere"
+        }
+      }
+    },
+    "colors_product_swatches": {
+      "name": "Farben – Produktmuster",
+      "settings": {
+        "content": {
+          "product_cards_product_page_languages_dropdown": "Produktkarten, Produktseite, Dropdown-Liste „Sprachen“.",
+          "passive_state": "Passiver Zustand",
+          "selected_state": "Ausgewählter Staat",
+          "hover_state": "Schwebezustand",
+          "unavailable_state": "Nicht verfügbarer Zustand",
+          "border": "Grenze"
+        }
+      }
+    },
+    "separators": {
+      "name": "Trennzeichen",
+      "settings": {
+        "content": {
+          "global": "Global",
+          "header": "Header",
+          "footer": "Fusszeile",
+          "sections": "Abschnitte"
+        }
+      }
+    },
+    "skins_installation": {
+      "name": "SKINS-INSTALLATION"
+    },
+    "store_effects": {
+      "name": "Effekte speichern",
+      "settings": {
+        "content": {
+          "scrolling_images_effect": "Bildlaufeffekt",
+          "the_recommended_images_size_is_400_x400_px": "Die empfohlene Bildgröße beträgt 400 x 400 Pixel"
+        }
+      }
+    }
+  },
+  "sections": {
+    "announcement-bar": {
+      "name": "Ankündigungen",
+      "blocks": {
+        "link": {
+          "name": "Texte mit Link"
+        },
+        "discount": {
+          "name": "Text mit Rabatt"
+        }
+      },
+      "settings": {
+        "height_desktop": {
+          "label": "Höhe auf dem Desktop"
+        },
+        "height_mobile": {
+          "label": "Höhe auf dem Handy"
+        },
+        "font_size_desktop": {
+          "label": "Schriftgröße auf dem Desktop"
+        },
+        "font_size_mobile": {
+          "label": "Schriftgröße auf Mobilgeräten"
+        },
+        "content": {
+          "colorization": {
+            "content": "Kolorierung",
+            "info": "wird in den Designeinstellungen/Farben – Ankündigungsleiste festgelegt"
+          }
+        }
+      }
+    },
+    "apps": {
+      "name": "Anwendungen",
+      "settings": {
+        "content": {
+          "layout": "Layout"
+        }
+      },
+      "presets": {
+        "apps": {
+          "name": "Anwendungen"
+        }
+      }
+    },
+    "collection-product-cards-only": {
+      "name": "Nur Produktkarten"
+    },
+    "custom-liquid": {
+      "name": "Benutzerdefinierte Flüssigkeit",
+      "settings": {
+        "content": {
+          "general": "Allgemein",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND"
+        }
+      },
+      "presets": {
+        "custom_liquid": {
+          "name": "Benutzerdefinierte Flüssigkeit"
+        }
+      }
+    },
+    "footer": {
+      "name": "Fusszeile",
+      "settings": {
+        "content": {
+          "logo": "Logo",
+          "email_signup": {
+            "content": "E-Mail anmelden",
+            "info": "Abonnenten, die automatisch zu Ihrer „akzeptierten Marketing“-Kundenliste hinzugefügt werden. [Weitere Informationen](https://help.shopify.com/manual/customers/manage-customers)"
+          },
+          "separator": "Separator"
+        }
+      },
+      "blocks": {
+        "logo_text_socials": {
+          "name": "Logo+Text+Soziale Netzwerke",
+          "settings": {
+            "content": {
+              "social_media_icons": {
+                "content": "Symbole für soziale Medien",
+                "info": "Um Ihre Social-Media-Konten anzuzeigen, verknüpfen Sie sie in Ihren Designeinstellungen."
+              }
+            }
+          }
+        },
+        "contacts": {
+          "name": "Kontakte",
+          "settings": {
+            "column_opened": {
+              "label": "Wird standardmäßig auf Mobilgeräten geöffnet"
+            }
+          }
+        },
+        "link_list": {
+          "name": "Speisekarte",
+          "settings": {
+            "column_opened": {
+              "label": "Wird standardmäßig auf Mobilgeräten geöffnet"
+            }
+          }
+        },
+        "text": {
+          "name": "Text",
+          "settings": {
+            "column_opened": {
+              "label": "Wird standardmäßig auf Mobilgeräten geöffnet"
+            }
+          }
+        },
+        "subscribe": {
+          "name": "Abonnieren"
+        },
+        "image": {
+          "name": "Bild"
+        }
+      }
+    },
+    "header-cart": {
+      "name": "Header-Warenkorb"
+    },
+    "header": {
+      "name": "Header",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "logo": "Logo",
+          "logo_for_transparent_header": {
+            "content": "Logo für transparente Kopfzeile",
+            "info": "Standardmäßig dasselbe wie das vorherige nicht transparente Logo. Nützlich zum Einrichten, wenn ein transparenter Header ein helleres Logo als das übliche dunkle haben muss."
+          },
+          "logo_for_sticky_header": "Logo für klebrigen Header",
+          "other_settings": "Andere Einstellungen",
+          "header_layout_2": {
+            "content": "Kopfzeilenlayout 2",
+            "info": "Einstellungen nur für Header-Layout 2"
+          },
+          "separator": "Separator"
+        },
+        "header_mobile_search_open": {
+          "label": "Die mobile Suche ist geöffnet"
+        },
+        "header_border_on_home_page_disabled_select": {
+          "label": "Deaktivieren Sie den unteren Rand auf der Startseite",
+          "options": {
+            "0": "NEIN",
+            "1": "Ja"
+          }
+        },
+        "header_sticky_compact": {
+          "label": "Sticky-Header im Karton",
+          "options": {
+            "0": "NEIN",
+            "1": "Ja"
+          }
+        }
+      }
+    },
+    "index-banner-grid": {
+      "name": "Banner-Raster",
+      "settings": {
+        "content": {
+          "layout_general": "Grundriss allgemein",
+          "layout_for_desktop": "Layout für den Desktop",
+          "layout_for_mobile": "Layout für Handy",
+          "heading": "Überschrift",
+          "content": "Inhalt",
+          "advanced": "Fortschrittlich",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        },
+        "lazyload": {
+          "label": "Bilder lazyload"
+        },
+        "placeholder": {
+          "label": "Platzhalter anzeigen, wenn kein Bild vorhanden ist"
+        },
+        "boxed": {
+          "label": "Box-Layout für Bildunterschriften"
+        },
+        "layout": {
+          "options": {
+            "mosaic-2": "Mosaik 2 (min. 4 Banner)",
+            "mosaic-3": "Mosaik 3 (min. 3 Banner)",
+            "mosaic-4": "Mosaik 4 (min. 6 Banner)",
+            "slideshow_modern": "Diashow modern",
+            "mosaic-5": "Mosaik 5 (min. 7 Banner)"
+          }
+        },
+        "style": {
+          "options": {
+            "style-14": "Stil 14",
+            "style-15": "Stil 15"
+          },
+          "info": "Wenn der Text sehr klein oder umgekehrt groß ist, müssen Sie die „Schriftgrößenskala“ festlegen. WICHTIG! Wenn Sie „Diashow“ festlegen, sind nur die Stile 1 bis 8 für das Banner-Layout „Diashow“ verfügbar."
+        }
+      },
+      "blocks": {
+        "banner": {
+          "name": "Banner",
+          "settings": {
+            "content": {
+              "content": "Inhalt",
+              "button": "Taste",
+              "captions_box_desktop": {
+                "content": "Beschriftungsfeld Desktop",
+                "info": "für die erweiterte Einrichtung"
+              },
+              "captions_box_mobile": {
+                "content": "Beschriftungsfeld Mobil",
+                "info": "für die erweiterte Einrichtung"
+              }
+            },
+            "video_loop": {
+              "label": "Loop-Video"
+            },
+            "custom_caption_colorization": {
+              "label": "Verwenden Sie benutzerdefinierte Einfärbungen für Untertitel",
+              "info": "Anstelle der Standard-Banner-Färbung über Theme-Einstellungen / Farben – Banner"
+            },
+            "color_title": {
+              "label": "Titel"
+            },
+            "color_subtitle": {
+              "label": "Untertitel"
+            },
+            "color_description": {
+              "label": "Beschreibung"
+            },
+            "video": {
+              "label": "Video"
+            },
+            "color_caption_bg": {
+              "label": "Untertitelhintergrund (falls aktiviert)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "banners_constructor": {
+          "name": "Banner / Konstrukteur"
+        },
+        "banners_preset_1_cars_ex_boxed_2_x2": {
+          "name": "Banner / Preset 1 (Autos ex. Boxed 2x2)"
+        },
+        "banners_preset_2_fashion_ex_fullwidth_2_x1": {
+          "name": "Banner / Preset 2 (Mode z. B. volle Breite 2x1)"
+        },
+        "banners_preset_3_fashion_ex_fullwidth_3_x1_with_white_box": {
+          "name": "Banner / Preset 3 (Mode z. B. volle Breite 3x1 mit weißer Box)"
+        },
+        "banners_preset_4_fashion_ex_fullwidth_4_x1_with_short_white_box": {
+          "name": "Banner / Preset 4 (Mode z. B. volle Breite 4x1 mit kurzer weißer Box)"
+        },
+        "banners_preset_5_fashion_ex_fullwidth_2_x1_with_white_box": {
+          "name": "Banner / Voreinstellung 5 (Mode z. B. volle Breite 2x1 mit weißer Box)"
+        },
+        "banners_preset_6_shoes_ex_fullwidth_2_x1": {
+          "name": "Banner / Voreinstellung 6 (Schuhe z. B. volle Breite 2x1)"
+        },
+        "banners_preset_7_toys_ex_fullwidth_2_x1_1_x1": {
+          "name": "Banner / Voreinstellung 7 (Spielzeuge z. B. volle Breite 2x1+1x1)"
+        },
+        "banners_preset_8_toys_ex_fullwidth_2_x1": {
+          "name": "Banner / Voreinstellung 8 (Spielzeuge z. B. volle Breite 2x1)"
+        },
+        "banners_preset_9_bags_ex_fullwidth_mosaic_2_2": {
+          "name": "Banner / Voreinstellung 9 (Taschen z. B. Mosaik in voller Breite 2+2)"
+        },
+        "banners_preset_11_pets_ex_4_x1": {
+          "name": "Banner / Voreinstellung 11 (Haustiere z. B. 4x1)"
+        },
+        "banners_preset_12_nutrition_ex_fullwidth_3_x1": {
+          "name": "Banner / Preset 12 (Nutrition ex. fullwidth 3x1)"
+        },
+        "slideshow_constructor": {
+          "name": "Diashow / Konstrukteur"
+        },
+        "banners_preset_10_electronics_ex_mosaic_4_x1": {
+          "name": "Banner / Preset 10 (Elektronik z. B. Mosaik 4x1)"
+        },
+        "banners_preset_13_fishing_ex_boxed_mosaic_3_x1_25_50_25": {
+          "name": "Banner / Voreinstellung 13 (Angeln, z. B. Boxmosaik 3x1 25 %/50 %/25 %)"
+        },
+        "banners_preset_14_tshirts_ex_mosaic_2_2_2": {
+          "name": "Banner / Voreinstellung 14 (T-Shirts z. B. Mosaik 2+2+2)"
+        },
+        "banners_preset_15_cosmetics_ex_mosaic_2_3_2": {
+          "name": "Banner / Voreinstellung 15 (Kosmetik, z. B. Mosaik 2+3+2)"
+        },
+        "banners_preset_16_games_ex_4_in_row": {
+          "name": "Banner / Voreinstellung 16 (Spiele z. B. 4 in Reihe)"
+        },
+        "slideshow_preset_10_modern_games_ex": {
+          "name": "Diashow / Voreinstellung 10 Modern (z. B. Spiele)"
+        },
+        "slideshow_preset_1_classic_style_1": {
+          "name": "Diashow / Voreinstellung 1 Klassischer Stil 1"
+        },
+        "slideshow_preset_2_classic_style_2": {
+          "name": "Diashow / Voreinstellung 2 Klassischer Stil 2"
+        },
+        "slideshow_preset_3_fullheight_style_1": {
+          "name": "Diashow / Voreinstellung 3 Vollhöhenstil 1"
+        },
+        "slideshow_preset_4_fullheight_style_2": {
+          "name": "Diashow / Voreinstellung 4 Fullheight-Stil 2"
+        },
+        "slideshow_preset_5_boxed_style_1": {
+          "name": "Diashow / Voreinstellung 5 Boxed-Stil 1"
+        },
+        "slideshow_preset_6_ellipse": {
+          "name": "Diashow / Voreinstellung 6 Ellipse"
+        },
+        "slideshow_preset_7_ellipse_fullheight_style_3": {
+          "name": "Diashow / Voreinstellung 7 Ellipse Fullheight-Stil 3"
+        },
+        "slideshow_preset_8_fullheight_style_4": {
+          "name": "Diashow / Voreinstellung 8 Fullheight-Stil 4"
+        },
+        "slideshow_preset_9_fullheight_style_5": {
+          "name": "Diashow / Voreinstellung 9 Fullheight-Stil 5"
+        },
+        "slideshow_preset_11_boxed_sweets_ex": {
+          "name": "Diashow / Voreinstellung 11 Boxed (z. B. Süßigkeiten)"
+        }
+      }
+    },
+    "index-blog-posts": {
+      "name": "Blogeinträge",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        },
+        "layout": {
+          "options": {
+            "accordion": "Akkordeon"
+          }
+        },
+        "inner_space": {
+          "label": "Innenraum",
+          "info": "Nur für Akkordeon-Design."
+        }
+      },
+      "presets": {
+        "blog_posts_constructor": {
+          "name": "Blogbeiträge / Konstrukteur"
+        },
+        "blog_posts_preset_1_default": {
+          "name": "Blogbeiträge / Voreinstellung 1 Standard"
+        },
+        "blog_posts_preset_2_modern": {
+          "name": "Blogbeiträge / Preset 2 Modern"
+        },
+        "blog_posts_preset_3_compact": {
+          "name": "Blogbeiträge / Preset 3 Kompakt"
+        },
+        "blog_posts_preset_4_accordion": {
+          "name": "Blogbeiträge / Voreinstellung 4 Akkordeon"
+        }
+      }
+    },
+    "index-brands-carousel": {
+      "name": "Marken",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "button": "Taste",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        },
+        "brands_auto_limit": {
+          "label": "Limit für Automarken"
+        },
+        "slides_per_column": {
+          "label": "Folien pro Spalte auf dem Desktop",
+          "info": "Nur wenn es als Karussell angezeigt wird"
+        },
+        "slides_per_column_mobile": {
+          "label": "Folien pro Spalte auf Mobilgeräten",
+          "info": "Nur wenn es als Karussell angezeigt wird"
+        },
+        "layout": {
+          "label": "Anzeigen als",
+          "options": {
+            "grid_carousel": "Karussell aus Gittern",
+            "grid": "Netz"
+          }
+        },
+        "style": {
+          "label": "Wählen Sie die Designvariante der Marke aus"
+        },
+        "images_auto_height_padding": {
+          "label": "Seitenverhältnis für automatische Höhe"
+        }
+      },
+      "blocks": {
+        "brand": {
+          "name": "Marke"
+        }
+      },
+      "presets": {
+        "brands_constructor": {
+          "name": "Marken / Hersteller"
+        },
+        "brands_preset_default": {
+          "name": "Marken / Voreinstellung Standard"
+        },
+        "brands_preset_1_4_x3_grid_carousel": {
+          "name": "Marken / Preset 1 (4x3 Raster-Karussell)"
+        },
+        "brands_preset_2_6_x1_carousel_of_circles": {
+          "name": "Marken / Preset 2 (6x1 Kreiskarussell)"
+        },
+        "brands_preset_3_6_x1_carousel_of_rectangles": {
+          "name": "Marken / Preset 3 (6x1 Karussell aus Rechtecken)"
+        },
+        "brands_preset_4_6_x1_carousel_of_bordered_circles": {
+          "name": "Marken / Preset 4 (6x1 Karussell mit umrandeten Kreisen)"
+        },
+        "brands_preset_5_6_x1_large_ex_fish_skin": {
+          "name": "Marken / Voreinstellung 5 (6x1 groß – z. B. Fischhaut)"
+        }
+      }
+    },
+    "index-categories-styled": {
+      "name": "Kategorien gestaltet",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "button": "Taste",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        }
+      },
+      "blocks": {
+        "category": {
+          "name": "Kategorie"
+        }
+      },
+      "presets": {
+        "categories_styled": {
+          "name": "Kategorien gestaltet"
+        }
+      }
+    },
+    "index-categories-with-subcategories-banners": {
+      "name": "Kategorienbaum + Schieberegler",
+      "settings": {
+        "content": {
+          "content": "Inhalt",
+          "be_sure_that_you_created_navigation_catalog_with_all_1_st_level_and_2_nd_level_c": "Stellen Sie sicher, dass Sie Navigation->Katalog mit allen Sammlungen der 1. und 2. Ebene erstellt haben",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        }
+      },
+      "blocks": {
+        "banner": {
+          "name": "Banner"
+        }
+      },
+      "presets": {
+        "categories_tree_slider": {
+          "name": "Kategorienbaum + Schieberegler"
+        }
+      }
+    },
+    "index-categories-with-subcategories": {
+      "name": "Kategorien erweitert",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "be_sure_that_you_created_navigation_catalog_with_all_1_st_level_and_2_nd_level_c": "Stellen Sie sicher, dass Sie Navigation->Katalog mit allen Sammlungen der 1. und 2. Ebene erstellt haben",
+          "button": "Taste",
+          "widget_outputs_by_default_outputs_all_subcategories_from_selected_navigation_but": "Widget-Ausgaben geben standardmäßig alle Unterkategorien aus der ausgewählten Navigation aus, aber Sie können nur bestimmte Kategorien manuell ausgeben, indem Sie Abschnittsblöcke hinzufügen",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        }
+      },
+      "blocks": {
+        "category": {
+          "name": "Kategorie"
+        }
+      },
+      "presets": {
+        "categories_expanded": {
+          "name": "Kategorien erweitert"
+        }
+      }
+    },
+    "index-categories": {
+      "name": "Kategorien",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "button": "Taste",
+          "section_width": "ABSCHNITTBREITE",
+          "autoloader": {
+            "content": "Autoloader",
+            "info": "Sammlungsvorschauen, Titel, URL automatisch statt manuell füllen (durch „Banner hinzufügen“)"
+          },
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        },
+        "autoload": {
+          "label": "Abschnitt aus Sammlungen füllen",
+          "info": "statt manuell 'Banner hinzufügen'"
+        },
+        "collection_list": {
+          "label": "Wählen Sie Sammlungen aus"
+        },
+        "style": {
+          "options": {
+            "tiny": "Winzig"
+          }
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "layout": {
+          "options": {
+            "title_middle_shaped": "Titel innen (geformt)"
+          }
+        }
+      },
+      "blocks": {
+        "category": {
+          "name": "Kategorie",
+          "settings": {
+            "content": {
+              "informative_layout": "Informative Gestaltung",
+              "captions_colorization_instead_of_default_banners_colorization_from_theme_setting": "Einfärbung von Bildunterschriften. Anstelle der Standard-Banner-Färbung über Theme-Einstellungen / Farben – Banner"
+            },
+            "title": {
+              "label": "Titel"
+            },
+            "color_title": {
+              "label": "Untertitel"
+            },
+            "color_subtitle": {
+              "label": "Untertitel"
+            }
+          }
+        }
+      },
+      "presets": {
+        "categories_constructor": {
+          "name": "Kategorien / Konstruktor"
+        },
+        "categories_preset_default": {
+          "name": "Kategorien / Voreinstellung Standard"
+        },
+        "categories_preset_informative": {
+          "name": "Kategorien / Preset Informativ"
+        },
+        "categories_preset_big": {
+          "name": "Kategorien / Preset Groß"
+        },
+        "categories_preset_title_inner": {
+          "name": "Kategorien / Preset Titel inner"
+        },
+        "categories_preset_title_inner_rectangular": {
+          "name": "Kategorien / Preset Titel innen (rechteckig)"
+        },
+        "categories_preset_title_inner_rectangular_fluid": {
+          "name": "Kategorien / Preset Titel innere (rechteckige) Flüssigkeit"
+        },
+        "categories_preset_title_under_circle_4_in_row": {
+          "name": "Kategorien / voreingestellter Titel unter (Kreis, 4 in Reihe)"
+        },
+        "categories_preset_title_under_circle_6_in_row": {
+          "name": "Kategorien / voreingestellter Titel unter (Kreis, 6 in Reihe)"
+        },
+        "categories_preset_title_under_rectangular_4_in_row": {
+          "name": "Kategorien / voreingestellter Titel darunter (rechteckig, 4 in Reihe)"
+        },
+        "categories_preset_title_under_rectangular_6_in_row": {
+          "name": "Kategorien / voreingestellter Titel darunter (rechteckig, 6 in Reihe)"
+        },
+        "categories_preset_default_carousel": {
+          "name": "Kategorien / voreingestellte Standardeinstellung / Karussell"
+        },
+        "categories_preset_informative_carousel": {
+          "name": "Kategorien / Voreinstellung Informativ / Karussell"
+        },
+        "categories_preset_big_carousel": {
+          "name": "Kategorien / Voreinstellung Groß / Karussell"
+        },
+        "categories_preset_title_under_circle_4_in_row_carousel": {
+          "name": "Kategorien / voreingestellter Titel unter (Kreis, 4 in Reihe) / Karussell"
+        },
+        "categories_preset_title_under_circle_6_in_row_carousel": {
+          "name": "Kategorien / voreingestellter Titel unter (Kreis, 6 in Reihe) / Karussell"
+        },
+        "categories_preset_title_under_rectangular_4_in_row_carousel": {
+          "name": "Kategorien / voreingestellter Titel unter (rechteckig, 4 in Reihe) / Karussell"
+        },
+        "categories_preset_title_under_rectangular_6_in_row_carousel": {
+          "name": "Kategorien / voreingestellter Titel unter (rechteckig, 6 in Reihe) / Karussell"
+        },
+        "categories_preset_title_inner_carousel": {
+          "name": "Kategorien / voreingestellter Titel innen / Karussell"
+        },
+        "categories_preset_title_inner_rectangular_carousel": {
+          "name": "Kategorien / voreingestellter Titel innen (rechteckig) / Karussell"
+        },
+        "categories_preset_title_inner_rectangular_fluid_carousel": {
+          "name": "Kategorien / voreingestellter Titel innere (rechteckige) Flüssigkeit / Karussell"
+        },
+        "categories_preset_title_under_circle_8_in_row": {
+          "name": "Kategorien / voreingestellter Titel unter (Kreis, 8 in Reihe)"
+        },
+        "categories_preset_title_inner_shaped": {
+          "name": "Kategorien / voreingestellter Titel innen (geformt)"
+        },
+        "categories_preset_title_inner_shaped_carousel": {
+          "name": "Kategorien / voreingestellter Titel innen (geformt) / Karussell"
+        }
+      }
+    },
+    "index-chart": {
+      "name": "Info-Charts",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        }
+      },
+      "blocks": {
+        "chart": {
+          "name": "Diagramm"
+        },
+        "chart-custom": {
+          "name": "Diagramm benutzerdefinierte"
+        }
+      },
+      "presets": {
+        "info_charts": {
+          "name": "Info: Diagramme"
+        }
+      }
+    },
+    "index-contact": {
+      "name": "Kontakt",
+      "blocks": {
+        "form": {
+          "name": "Bilden"
+        },
+        "map": {
+          "name": "Karte",
+          "settings": {
+            "content": {
+              "social_media_icons": {
+                "content": "Symbole für soziale Medien",
+                "info": "Um Ihre Social-Media-Konten anzuzeigen, verknüpfen Sie sie in Ihren Designeinstellungen."
+              },
+              "map": "Karte"
+            }
+          }
+        },
+        "info": {
+          "name": "Die Info"
+        }
+      },
+      "presets": {
+        "contact_form_constructor": {
+          "name": "Kontaktformular / Konstrukteur"
+        },
+        "contact_form_preset_1_feedback_form_map": {
+          "name": "Kontaktformular / voreingestellt 1 Feedback-Formular + Karte"
+        },
+        "contact_form_preset_2_map_feedback_form": {
+          "name": "Kontaktformular / voreingestellt 2 Karte + Feedback-Formular"
+        },
+        "contact_form_preset_3_only_feedback_form": {
+          "name": "Kontaktformular / voreingestellt 3 Nur Feedback-Formular"
+        },
+        "contact_form_preset_4_only_map": {
+          "name": "Kontaktformular / voreingestellt 4 Nur Karte"
+        }
+      },
+      "settings": {
+        "content": {
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        }
+      }
+    },
+    "index-faq": {
+      "name": "FAQ",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND"
+        },
+        "collapsible_tabs": {
+          "label": "Zusammenklappbare Antworten"
+        },
+        "collapsible_tabs_style": {
+          "label": "Zusammenklappbarer Antwortstil",
+          "options": {
+            "default": "Standard",
+            "bg": "Hintergrund"
+          }
+        }
+      },
+      "blocks": {
+        "qa": {
+          "name": "Frage Antwort"
+        }
+      },
+      "presets": {
+        "faq_constructor": {
+          "name": "FAQ / Konstrukteur"
+        },
+        "faq_preset_1_classic_tabbed": {
+          "name": "FAQ / Voreinstellung 1 Classic tabbed"
+        },
+        "faq_preset_2_full_list": {
+          "name": "FAQ / Preset 2 Vollständige Liste"
+        },
+        "faq_preset_3_alternate": {
+          "name": "FAQ / voreingestellt 3 Alternativ"
+        },
+        "faq_preset_4_modern_tabbed": {
+          "name": "FAQ / Preset 4 Modern tabbed"
+        },
+        "faq_preset_5_modern_full_list": {
+          "name": "FAQ / voreingestellt 5 Moderne vollständige Liste"
+        },
+        "faq_preset_2_full_list_collapsible": {
+          "name": "FAQ / Voreinstellung 2 Vollständige Liste – Zusammenklappbar"
+        },
+        "faq_preset_6_tabbed_list_collapsible_style_2": {
+          "name": "Häufig gestellte Fragen / voreingestellte Liste mit 6 Registerkarten – zusammenklappbarer Stil 2"
+        }
+      }
+    },
+    "index-featured-product": {
+      "name": "Produkt einzeln",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "captions_colorization_instead_of_default_banners_colorization_from_theme_setting": "Einfärbung von Bildunterschriften. Anstelle der Standard-Banner-Färbung über Theme-Einstellungen / Farben – Banner",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        },
+        "color_title": {
+          "label": "Produktname"
+        },
+        "color_subtitle": {
+          "label": "Produktuntertitel"
+        },
+        "color_stars": {
+          "label": "Produktstars"
+        },
+        "image_aspect_ratio": {
+          "label": "Medienseitenverhältnis"
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Bild"
+        }
+      },
+      "presets": {
+        "product_single_constructor": {
+          "name": "Produkt Single / Konstrukteur"
+        },
+        "product_single_preset_1_central_image_toys_ex": {
+          "name": "Produkt einzeln / voreingestellt 1 Zentrales Bild (z. B. Spielzeug)"
+        },
+        "product_single_preset_1_central_image_reversed_toys_ex": {
+          "name": "Produkt einzeln / voreingestellt 1 Mittleres Bild umgekehrt (z. B. Spielzeug)"
+        },
+        "product_single_preset_2_side_image_bags_ex": {
+          "name": "Produkt einzeln / voreingestellt 2 Seitenbild (z. B. Taschen)"
+        },
+        "product_single_preset_2_side_image_reversed_bags_ex": {
+          "name": "Produkt einzeln / voreingestellt 2 Seitenbild umgekehrt (z. B. Taschen)"
+        }
+      }
+    },
+    "index-gallery": {
+      "name": "Galerie",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        },
+        "ticker_mode": {
+          "label": "Tickermodus",
+          "info": "Wird nur aktiviert, wenn mehr als 5 Fotos vorhanden sind"
+        },
+        "images_auto_height": {
+          "label": "Automatische Höhe für Bilder",
+          "info": "Nützlich, wenn Bilder unterschiedliche Abmessungen haben."
+        },
+        "images_auto_height_padding": {
+          "label": "Seitenverhältnis für die Bildhöhe"
+        },
+        "ticker_mode_size": {
+          "label": "Ticker-Bildgröße",
+          "options": {
+            "sm": "Klein",
+            "md": "Mitte",
+            "lg": "Groß"
+          }
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Bild"
+        }
+      },
+      "presets": {
+        "gallery": {
+          "name": "Galerie"
+        },
+        "gallery_ticker": {
+          "name": "Galerie – Ticker"
+        },
+        "gallery_ticker_small": {
+          "name": "Galerie – Ticker – Klein"
+        }
+      }
+    },
+    "index-icons": {
+      "name": "Symbole",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        },
+        "heading_alignment": {
+          "label": "Überschriftenausrichtung",
+          "options": {
+            "left": "Links",
+            "center": "Center"
+          }
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "subtitle": {
+          "label": "Untertitel"
+        },
+        "per_view": {
+          "label": "Symbole pro Zeile auf dem Desktop",
+          "info": "Die angegebenen Spalten pro Zeile können vom Satz pro Zeile abweichen, da in diesem Abschnitt ein Smart Grid für die erfolgreichste Anordnung der Spalten in Zeilen und für die beste Ansicht verwendet wird.",
+          "options": {
+            "2": "2",
+            "3": "3",
+            "4": "4",
+            "5": "5"
+          }
+        },
+        "per_view_mobile": {
+          "label": "Symbole pro Zeile auf Mobilgeräten",
+          "options": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      },
+      "blocks": {
+        "icon": {
+          "name": "Symbol",
+          "settings": {
+            "only_image": {
+              "label": "Nur Bild anzeigen"
+            }
+          }
+        }
+      },
+      "presets": {
+        "icons_constructor": {
+          "name": "Symbole / Konstrukteur"
+        },
+        "icons_preset_1_horizontal": {
+          "name": "Symbole / Voreinstellung 1 Horizontal"
+        },
+        "icons_preset_2_vertical": {
+          "name": "Symbole / Voreinstellung 2 Vertikal"
+        },
+        "icons_preset_1_horizontal_style_2": {
+          "name": "Symbole / Voreinstellung 1 Horizontaler Stil 2"
+        },
+        "icons_preset_1_horizontal_with_background": {
+          "name": "Symbole / Voreinstellung 1 Horizontal mit Hintergrund"
+        },
+        "icons_preset_2_vertical_with_background": {
+          "name": "Symbole / Voreinstellung 2 Vertikal mit Hintergrund"
+        },
+        "icons_preset_3_vertical_bordered": {
+          "name": "Symbole / Voreinstellung 3 Vertikal umrandet"
+        },
+        "icons_preset_4_vertical_partly_backgrounded": {
+          "name": "Symbole / Voreinstellung 4 Vertikal, teilweise mit Hintergrund"
+        },
+        "icons_preset_4_horizontal_partly_backgrounded": {
+          "name": "Symbole / Voreinstellung 4 Horizontal, teilweise mit Hintergrund"
+        },
+        "icons_preset_4_horizontal_partly_backgrounded_tshirts": {
+          "name": "Symbole / Voreinstellung 4 Horizontal, teilweise mit Hintergrund - T-Shirts"
+        }
+      }
+    },
+    "index-image-bg-text": {
+      "name": "Bild in voller Breite mit Text",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        }
+      },
+      "presets": {
+        "text_with_image_preset_cars_in_footer": {
+          "name": "Text mit Bild / voreingestellte Autos in der Fußzeile"
+        },
+        "text_with_image_preset_cars_in_header": {
+          "name": "Text mit Bild / voreingestellte Autos in Kopfzeile"
+        }
+      }
+    },
+    "index-instagram": {
+      "name": "Instagram",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        },
+        "layout": {
+          "options": {
+            "square_grid_3": "Quadratgitter 3"
+          }
+        }
+      },
+      "blocks": {
+        "photo": {
+          "name": "Foto"
+        }
+      },
+      "presets": {
+        "instagram_constructor": {
+          "name": "Instagram / Konstrukteur"
+        },
+        "instagram_preset_1_grid_of_circles": {
+          "name": "Instagram / Preset 1 Kreisraster"
+        },
+        "instagram_preset_2_grid_of_squares": {
+          "name": "Instagram / Preset 2 Raster aus Quadraten"
+        },
+        "instagram_preset_3_grid_of_squares": {
+          "name": "Instagram / Preset 3 Raster aus Quadraten"
+        },
+        "instagram_preset_4_carousel_of_squares": {
+          "name": "Instagram / Preset 4 Karussell aus Quadraten"
+        },
+        "instagram_preset_5_grid_of_squares_mixed": {
+          "name": "Instagram / Voreinstellung 5 Quadrate gemischt"
+        }
+      }
+    },
+    "index-lookbook": {
+      "name": "Lookbook",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "button": "Taste",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        },
+        "per_row": {
+          "options": {
+            "1": "1"
+          }
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Bild",
+          "settings": {
+            "content": {
+              "product_1": "Produkt 1",
+              "product_2": "Produkt 2",
+              "product_3": "Produkt 3",
+              "product_4": "Produkt 4",
+              "product_5": "Produkt 5"
+            }
+          }
+        }
+      },
+      "presets": {
+        "lookbook_constructor": {
+          "name": "Lookbook / Konstruktor"
+        },
+        "lookbook_preset_1_fullwidth_3_x1": {
+          "name": "Lookbook / Preset 1 Volle Breite 3x1"
+        },
+        "lookbook_preset_2_boxed_2_x2": {
+          "name": "Lookbook / Preset 2 Boxed 2x2"
+        },
+        "lookbook_preset_3_boxed_3_x1": {
+          "name": "Lookbook / Preset 3 Boxed 3x1"
+        },
+        "lookbook_preset_4_fullwidth_4_x2_no_space": {
+          "name": "Lookbook / Preset 4 Volle Breite 4x2 ohne Leerzeichen"
+        }
+      }
+    },
+    "index-product-carousel-tabs": {
+      "name": "Produktkarussell mit Registerkarten",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        }
+      },
+      "blocks": {
+        "tab": {
+          "name": "Tab"
+        }
+      },
+      "presets": {
+        "products_carousel_tabbed": {
+          "name": "Produktkarussell mit Registerkarten"
+        }
+      }
+    },
+    "index-product-carousel": {
+      "name": "Produktkarussell",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "banner": "Banner",
+          "background": {
+            "content": "Hintergrund",
+            "info": "deaktiviert den Flüssigkeitsmodus"
+          },
+          "section_width": "ABSCHNITTBREITE",
+          "button": {
+            "content": "Taste",
+            "info": "Nur wenn das Überschriftenlayout auf „Links“ eingestellt ist oder das Banner für Karussell aktiviert ist"
+          },
+          "advanced": "Fortschrittlich",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN",
+          "if_wide_layout_with_banner": "Wenn breites Layout mit Banner"
+        },
+        "compact": {
+          "label": "Kompaktmodus Wenn 1 Folie pro Ansicht"
+        },
+        "reverse": {
+          "label": "Umkehrmodus Wenn 1 Folie pro Ansicht"
+        },
+        "placeholder": {
+          "label": "Platzhalter anzeigen, wenn kein Bild vorhanden ist"
+        },
+        "hide_on_mobile": {
+          "label": "Auf dem Handy ausblenden"
+        },
+        "banner_position": {
+          "label": "Bannerposition",
+          "options": {
+            "flex-row-reverse": "Rechts",
+            "flex-row": "Links"
+          }
+        },
+        "banner_text_decor": {
+          "label": "Bildunterschriften Dekoration",
+          "info": "Wenden Sie einen Strich auf den Titel und einen Schatten auf den Untertitel an"
+        },
+        "image_bg": {
+          "label": "Innerer Blockhintergrund"
+        },
+        "pagination_invert_color": {
+          "label": "Paginierungsfarbe umkehren"
+        }
+      },
+      "presets": {
+        "products_carousel_constructor": {
+          "name": "Produktkarussell / Konstrukteur"
+        },
+        "products_carousel_preset_1_default": {
+          "name": "Produktkarussell / Voreinstellung 1 Standard"
+        },
+        "products_carousel_preset_2_small_banner": {
+          "name": "Produktkarussell / Preset 2 Kleines Banner"
+        },
+        "products_carousel_preset_3_wide_banner": {
+          "name": "Produktkarussell / voreingestellt 3 Breites Banner"
+        },
+        "products_carousel_preset_4_countdown": {
+          "name": "Produktkarussell / Preset 4 Countdown"
+        },
+        "products_carousel_preset_5_compact_heading": {
+          "name": "Produktkarussell / voreingestellt 5 Kompakte Überschrift"
+        },
+        "products_carousel_preset_6_single_product": {
+          "name": "Produktkarussell / Voreinstellung 6 Einzelprodukt"
+        }
+      }
+    },
+    "index-product-grid": {
+      "name": "Produktraster",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "banner": "Banner",
+          "button": "Taste",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        },
+        "layout": {
+          "options": {
+            "fixed_banner_reversed": "Festes Banner – umgekehrt"
+          }
+        },
+        "mini_horizontal_banner_reversed": {
+          "label": "Umgekehrt für „Mini horizontal mit Banner“"
+        }
+      },
+      "presets": {
+        "products_grid_constructor": {
+          "name": "Produktraster / Konstrukteur"
+        },
+        "products_grid_preset_default": {
+          "name": "Produktraster / Voreinstellung Standard"
+        },
+        "products_grid_preset_1_fullwidth_carousel_of_grids": {
+          "name": "Produktraster / Voreinstellung 1 Rasterkarussell in voller Breite"
+        },
+        "products_grid_preset_2_mini": {
+          "name": "Produktraster / Preset 2 Mini"
+        },
+        "products_carousel_preset_6_carousel_2_x1_with_wide_card": {
+          "name": "Produkte Karussell / voreingestellt 6 Karussell 2x1 mit breiter Karte"
+        },
+        "products_grid_preset_3_mini_with_banner": {
+          "name": "Produktraster / Preset 3 Mini mit Banner"
+        },
+        "products_grid_preset_4_default_with_banner": {
+          "name": "Produktraster / Voreinstellung 4 Standard mit Banner"
+        },
+        "products_grid_preset_5_default_with_banner_reversed": {
+          "name": "Produktraster / Voreinstellung 5 Standard mit Banner – Umgekehrt"
+        }
+      }
+    },
+    "index-quote-image": {
+      "name": "Info: Zitat + Bild",
+      "settings": {
+        "content": {
+          "content": "Inhalt",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        }
+      },
+      "presets": {
+        "info_quote_image": {
+          "name": "Info: Zitat + Bild"
+        }
+      }
+    },
+    "index-recently-viewed-items": {
+      "name": "Kürzlich angesehene Artikel",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        }
+      },
+      "presets": {
+        "recently_viewed_items": {
+          "name": "Kürzlich angesehene Artikel"
+        }
+      }
+    },
+    "index-reviews": {
+      "name": "Produktrezensionen",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "button": "Taste",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        },
+        "masonry": {
+          "label": "Mauerwerksgitter",
+          "info": "nicht empfohlen, wenn Ajax-Abschnitte aktiviert sind"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "Rezension"
+        }
+      },
+      "presets": {
+        "product_reviews_constructor": {
+          "name": "Produktbewertungen / Konstrukteur"
+        },
+        "product_reviews_preset_toys": {
+          "name": "Produktbewertungen / voreingestellte Spielzeuge"
+        }
+      }
+    },
+    "index-testimonials": {
+      "name": "Erfahrungsberichte speichern",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "banner": {
+            "content": "Banner",
+            "info": "für Layout Karussell mit Banner"
+          },
+          "button": {
+            "content": "Taste",
+            "info": "für Layout Karussell mit Banner"
+          },
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "Rezension"
+        }
+      },
+      "presets": {
+        "store_testimonials_constructor": {
+          "name": "Speichern Sie Erfahrungsberichte / Konstrukteur"
+        },
+        "store_testimonials_preset_1_carousel": {
+          "name": "Erfahrungsberichte speichern / voreingestellt 1 Karussell"
+        },
+        "store_testimonials_preset_2_carousel_with_banner": {
+          "name": "Erfahrungsberichte speichern / voreingestellt 2 Karussell mit Banner"
+        }
+      }
+    },
+    "index-text-social-media": {
+      "name": "Info: Text + Soziale Medien",
+      "blocks": {
+        "text": {
+          "name": "Text"
+        },
+        "social-media": {
+          "name": "Sozialen Medien",
+          "settings": {
+            "content": {
+              "social_media_icons": {
+                "content": "Symbole für soziale Medien",
+                "info": "Um Ihre Social-Media-Konten anzuzeigen, verknüpfen Sie sie in Ihren Designeinstellungen."
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "social_icons_with_text": {
+          "name": "Soziale Symbole mit Text"
+        }
+      },
+      "settings": {
+        "content": {
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        }
+      }
+    },
+    "index-video": {
+      "name": "Video",
+      "settings": {
+        "content": {
+          "layout_general": "Grundriss allgemein",
+          "content": "Inhalt",
+          "shopify_hosted_video": "VON SHOPIFY GEHOSTETES VIDEO",
+          "or_embed_video_from_url": "ODER VIDEO VON URL EINBETTEN",
+          "shows_when_no_shopify_hosted_video_is_selected": "Wird angezeigt, wenn kein von Shopify gehostetes Video ausgewählt ist.",
+          "button": "Taste",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        }
+      },
+      "presets": {
+        "video_you_tube_player": {
+          "name": "Video YouTube-Player"
+        },
+        "video_vimeo_player": {
+          "name": "Video Vimeo-Player"
+        },
+        "video_self_hosted": {
+          "name": "Video selbst gehostet"
+        }
+      }
+    },
+    "index-welcome": {
+      "name": "Text mit Bild",
+      "settings": {
+        "content": {
+          "layout": "Layout",
+          "content": "Inhalt",
+          "image": "Bild",
+          "background": "Hintergrund",
+          "button": "Taste",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        },
+        "side_spaces": {
+          "label": "Seitenräume",
+          "info": "nur für Layout 'Bild rechts (hat Rückseite)'"
+        },
+        "text_column_max": {
+          "label": "Begrenzen Sie die Breite des Inhalts"
+        },
+        "text_column_max_width": {
+          "label": "Die Breite der Inhaltsspalte",
+          "info": "Die maximale Breite der Inhaltsspalte nur für Desktop und Layout 3,4,5,6"
+        },
+        "image_column_width": {
+          "label": "Die Breite der Bildspalte",
+          "info": "Die Breite der Bildspalte nur für Desktop und Layout 3,4,5"
+        },
+        "color_placeholder": {
+          "label": "Platzhalter-Hintergrundlader",
+          "info": "Legen Sie die Hauptfarbe des Bildes fest (macht das Erscheinungsbild des Bildes optisch weicher)"
+        },
+        "description_aligment": {
+          "label": "Textausrichtung",
+          "info": "funktioniert nicht mit allen Layouts",
+          "options": {
+            "start": "Start",
+            "center": "Center",
+            "end": "Rechts"
+          }
+        },
+        "layout": {
+          "options": {
+            "layout_6": "Text in der Cloud"
+          }
+        },
+        "image_bg": {
+          "label": "Hintergrundbild"
+        }
+      },
+      "presets": {
+        "text_with_image_constructor": {
+          "name": "Text mit Bild / Konstruktor"
+        },
+        "text_with_image_preset_shoes": {
+          "name": "Text mit Bild / voreingestellte Schuhe"
+        },
+        "text_with_image_preset_toys": {
+          "name": "Text mit Bild / voreingestelltes Spielzeug"
+        },
+        "text_with_image_preset_image_on_the_left": {
+          "name": "Text mit Bild / voreingestelltes Bild links"
+        },
+        "text_with_image_preset_pets": {
+          "name": "Text mit Bild / voreingestellte Haustiere"
+        },
+        "text_with_image_preset_image_on_the_right": {
+          "name": "Text mit Bild / voreingestelltes Bild rechts"
+        },
+        "text_with_image_preset_image_on_the_right_no_spaces": {
+          "name": "Text mit Bild/voreingestelltem Bild rechts (keine Leerzeichen)"
+        },
+        "text_inside_the_cloud_preset_sweets": {
+          "name": "Text in der Wolke / voreingestellte Süßigkeiten"
+        }
+      }
+    },
+    "main-404": {
+      "name": "404",
+      "settings": {
+        "content": {
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND"
+        }
+      }
+    },
+    "main-article": {
+      "name": "Hauptblogbeitrag",
+      "blocks": {
+        "featured_image": {
+          "name": "Vorgestelltes Bild"
+        },
+        "title": {
+          "name": "Titel"
+        },
+        "content": {
+          "name": "Inhalt"
+        },
+        "share": {
+          "name": "Teilen",
+          "settings": {
+            "content": {
+              "if_you_include_a_link_in_social_media_posts_the_page_s_featured_image_will_be_sh": "Wenn Sie einen Link in Social-Media-Beiträge einfügen, wird das Beitragsbild der Seite als Vorschaubild angezeigt. [Weitere Informationen](https://help.shopify.com/manual/online-store/images/showing-social-media-thumbnail-images).",
+              "a_store_title_and_description_are_included_with_the_preview_image_learn_more_htt": "Ein Store-Titel und eine Beschreibung sind im Vorschaubild enthalten. [Weitere Informationen](https://help.shopify.com/manual/promoting-marketing/seo/adding-keywords#set-a-title-and-description-for-your-online-store)."
+            }
+          }
+        },
+        "featured_post": {
+          "name": "Ausgewählter Beitrag"
+        }
+      },
+      "settings": {
+        "content": {
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND"
+        }
+      }
+    },
+    "main-blog": {
+      "name": "Hauptblog",
+      "settings": {
+        "content": {
+          "blog_post_card": "Blog-Postkarte",
+          "change_excerpts_by_editing_your_blog_posts_learn_more_https_help_shopify_com_man": "Ändere Auszüge, indem du deine Blogbeiträge bearbeitest. [Weitere Informationen](https://help.shopify.com/manual/online-store/blogs/writing-blogs#display-an-excerpt-from-a-blog-post)",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND"
+        }
+      },
+      "blocks": {
+        "tags": {
+          "name": "Tags-Filter",
+          "settings": {
+            "content": {
+              "tags_filter": {
+                "content": "Tags-Filter",
+                "info": "Zeigt alle Tags aller Artikel eines Blogs"
+              }
+            }
+          }
+        },
+        "featured_posts": {
+          "name": "Beliebte Beiträge"
+        },
+        "featured_products": {
+          "name": "Feature-Produkte"
+        }
+      }
+    },
+    "main-cart-items": {
+      "name": "Artikel",
+      "settings": {
+        "content": {
+          "general": "Allgemein",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND"
+        }
+      },
+      "blocks": {
+        "subtotal": {
+          "name": "Zwischensumme Preis"
+        },
+        "buttons": {
+          "name": "Checkout-Button"
+        }
+      }
+    },
+    "main-collection-product-grid": {
+      "name": "Hauptkollektion",
+      "settings": {
+        "content": {
+          "general": "Allgemein",
+          "products_per_page_option_is_located_in_theme_settings_collection_page": "Die Option „Produkte pro Seite“ befindet sich auf der Seite „Designeinstellungen/Sammlung“.",
+          "layout": "Layout",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND"
+        }
+      }
+    },
+    "main-page": {
+      "name": "Buchseite",
+      "settings": {
+        "content": {
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND"
+        }
+      }
+    },
+    "main-password": {
+      "name": "Passwortseite",
+      "blocks": {
+        "heading": {
+          "name": "Überschrift"
+        },
+        "paragraph": {
+          "name": "Absatz"
+        },
+        "email_form": {
+          "name": "E-Mail-Formular",
+          "settings": {
+            "content": {
+              "each_email_subscription_creates_a_customer_account_learn_more_https_help_shopify": "Jedes E-Mail-Abonnement erstellt ein Kundenkonto. [Weitere Informationen](https://help.shopify.com/en/manual/customers)"
+            }
+          }
+        }
+      }
+    },
+    "main-product": {
+      "name": "Hauptprodukt",
+      "blocks": {
+        "meta": {
+          "name": "Meta",
+          "settings": {
+            "content": {
+              "layout": "Layout",
+              "general": "Allgemein"
+            }
+          }
+        },
+        "meta_extended": {
+          "name": "Meta erweitert",
+          "settings": {
+            "content": {
+              "layout": "Layout",
+              "general": "Allgemein"
+            }
+          }
+        },
+        "divider": {
+          "name": "Linienteiler",
+          "settings": {
+            "content": {
+              "layout": "Layout"
+            }
+          }
+        },
+        "wish_free_ship": {
+          "name": "Wunschliste + Kostenloser Versand",
+          "settings": {
+            "content": {
+              "layout": "Layout",
+              "general": "Allgemein"
+            }
+          }
+        },
+        "short_description": {
+          "name": "kurze Beschreibung",
+          "settings": {
+            "content": {
+              "layout": "Layout"
+            }
+          }
+        },
+        "text": {
+          "name": "Text",
+          "settings": {
+            "content": {
+              "layout": "Layout",
+              "general": "Allgemein"
+            }
+          }
+        },
+        "title": {
+          "name": "Titel",
+          "settings": {
+            "content": {
+              "layout": "Layout"
+            }
+          }
+        },
+        "price": {
+          "name": "Preis",
+          "settings": {
+            "content": {
+              "layout": "Layout"
+            },
+            "product_page_price_tax_included": {
+              "label": "Zeigen Sie die enthaltenen Steuern oder Versandbedingungen an"
+            }
+          }
+        },
+        "variant_picker": {
+          "name": "Variantenauswahl",
+          "settings": {
+            "content": {
+              "layout": "Layout",
+              "general": "Allgemein",
+              "if_selected_button": "-> wenn 'Button' ausgewählt:",
+              "if_checked_use_product_variants_images": "->-> Wenn angehakt 'Bilder Produktvarianten verwenden'"
+            }
+          }
+        },
+        "fbt": {
+          "name": "Häufig gekaufte Artikel",
+          "settings": {
+            "content": {
+              "layout": "Layout",
+              "the_same_as_complementary_products_or_pairs_with_products": "Dasselbe wie „Komplementäre Produkte“ oder „Paare mit Produkten“",
+              "click_save_and_open_frontend_view_of_the_store_to_see_the_widget_is_not_visible_": "!! Klicken Sie auf „Speichern“ und öffnen Sie die Frontend-Ansicht des Shops, um das Widget anzuzeigen (ist im Editormodus nicht sichtbar).",
+              "other_settings_you_can_find_in_theme_settings_frequently_bought_together": "Weitere Einstellungen finden Sie unter Theme-Einstellungen / Häufig zusammen gekauft"
+            }
+          }
+        },
+        "buy_buttons": {
+          "name": "Knöpfe kaufen",
+          "settings": {
+            "content": {
+              "layout": "Layout",
+              "general": "Allgemein",
+              "add_to_cart_button": "Schaltfläche zum Warenkorb hinzufügen"
+            },
+            "wishlist": {
+              "label": "Wunschliste anzeigen"
+            },
+            "add_to_cart_ajax": {
+              "label": "Ajax in den Warenkorb legen",
+              "info": "Deaktivieren Sie das Kontrollkästchen, wenn Sie sofort zur Warenkorbseite wechseln müssen"
+            },
+            "checkout_agreement": {
+              "label": "Ich stimme den Shop-Richtlinien zu"
+            }
+          }
+        },
+        "description": {
+          "name": "Beschreibung",
+          "settings": {
+            "content": {
+              "layout": "Layout",
+              "general": "Allgemein"
+            }
+          }
+        },
+        "share": {
+          "name": "Teilen",
+          "settings": {
+            "content": {
+              "layout": "Layout",
+              "general": "Allgemein",
+              "if_you_include_a_link_in_social_media_posts_the_page_s_featured_image_will_be_sh": "Wenn Sie einen Link in Social-Media-Beiträge einfügen, wird das Beitragsbild der Seite als Vorschaubild angezeigt. [Weitere Informationen](https://help.shopify.com/manual/online-store/images/showing-social-media-thumbnail-images)",
+              "a_store_title_and_description_are_included_with_the_preview_image_learn_more_htt": "Ein Store-Titel und eine Beschreibung sind im Vorschaubild enthalten. [Weitere Informationen](https://help.shopify.com/manual/promoting-marketing/seo/adding-keywords#set-a-title-and-description-for-your-online-store)"
+            }
+          }
+        },
+        "custom_liquid": {
+          "name": "Benutzerdefinierte Flüssigkeit",
+          "settings": {
+            "content": {
+              "layout": "Layout",
+              "general": "Allgemein"
+            }
+          }
+        },
+        "image": {
+          "name": "Garantiert sichere Kasse",
+          "settings": {
+            "content": {
+              "layout": "Layout",
+              "general": "Allgemein"
+            },
+            "payment_image": {
+              "label": "Manuelles Hochladen der Zahlungsliste",
+              "info": "statt automatischer Zahlungen von shopify"
+            }
+          }
+        },
+        "collapsible_tab_apps": {
+          "name": "Ausklappbare Registerkarte für Apps",
+          "settings": {
+            "content": {
+              "layout": "Layout",
+              "general": "Allgemein",
+              "if_you_add_this_tab_then_all_apps_will_be_gathered_in_the_one_tab": "Wenn Sie diese Registerkarte hinzufügen, werden alle Apps auf einer Registerkarte gesammelt"
+            }
+          }
+        },
+        "collapsible_tab": {
+          "name": "Ausklappbare Registerkarte",
+          "settings": {
+            "content": {
+              "layout": "Layout",
+              "general": "Allgemein"
+            }
+          }
+        },
+        "ask_about_the_product": {
+          "name": "Fragen Sie nach dem Produkt",
+          "settings": {
+            "content": {
+              "layout": "Layout",
+              "general": "Allgemein"
+            }
+          }
+        },
+        "popup": {
+          "name": "Aufpoppen",
+          "settings": {
+            "content": {
+              "layout": "Layout",
+              "general": "Allgemein"
+            }
+          }
+        },
+        "rating": {
+          "name": "Produktbewertung",
+          "settings": {
+            "content": {
+              "layout": "Layout",
+              "general": "Allgemein",
+              "to_display_a_rating_add_a_product_rating_app_learn_more_https_help_shopify_com_m": "Um eine Bewertung anzuzeigen, fügen Sie eine Produktbewertungs-App hinzu. [Weitere Informationen](https://help.shopify.com/manual/online-store/themes/theme-structure/page-types#product-rating-block)"
+            }
+          }
+        },
+        "html": {
+          "name": "Benutzerdefiniertes HTML",
+          "settings": {
+            "content": {
+              "general": "Allgemein",
+              "you_can_fill_both_fields_and_html_outputs_one_after_another": "Sie können beide Felder und HTML-Ausgaben nacheinander füllen"
+            }
+          }
+        },
+        "icons": {
+          "name": "Symbolinformationen",
+          "settings": {
+            "content": {
+              "general": "Allgemein",
+              "icon_1": "Symbol 1",
+              "icon_2": "Symbol 2",
+              "icon_3": "Symbol 3",
+              "icon_4": "Symbol 4"
+            },
+            "only_image_1": {
+              "label": "Nur Bild anzeigen"
+            },
+            "only_image_2": {
+              "label": "Nur Bild anzeigen"
+            },
+            "only_image_3": {
+              "label": "Nur Bild anzeigen"
+            },
+            "only_image_4": {
+              "label": "Nur Bild anzeigen"
+            }
+          }
+        }
+      },
+      "settings": {
+        "content": {
+          "general": "Allgemein",
+          "media": {
+            "content": "Medien",
+            "info": "Erfahren Sie mehr über [Medientypen.](https://help.shopify.com/manual/products/product-media)"
+          },
+          "social_media_icons": {
+            "content": "Symbole für soziale Medien",
+            "info": "Um Ihre Social-Media-Konten anzuzeigen, verknüpfen Sie sie in Ihren Designeinstellungen."
+          },
+          "sticky_add_to_cart": "Sticky in den Warenkorb legen",
+          "set_it_up_in_theme_settings_product_page": "Richten Sie es in den Designeinstellungen / auf der Produktseite ein",
+          "availability": "Verfügbarkeit",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND"
+        },
+        "inner_tabs_to_horizontal": {
+          "label": "Verwandeln Sie die zusammenklappbaren Innenlaschen in einen klassischen horizontalen Stil"
+        },
+        "thumbs_cover": {
+          "label": "Daumenabdeckungsmodus"
+        },
+        "color_title": {
+          "label": "Produktname Farbe",
+          "info": "soll die globale Kolorierung ersetzen"
+        },
+        "color_price_regular": {
+          "label": "Farbe zum regulären Preis",
+          "info": "soll die globale Kolorierung ersetzen"
+        },
+        "color_price_old": {
+          "label": "Alte Preisfarbe",
+          "info": "soll die globale Kolorierung ersetzen"
+        }
+      }
+    },
+    "main-search": {
+      "name": "Suchergebnisse",
+      "settings": {
+        "content": {
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND"
+        }
+      }
+    },
+    "megamenu": {
+      "name": "Navigations-Dropdowns",
+      "blocks": {
+        "megamenu": {
+          "name": "Dropdown-Menü für Navigationselemente",
+          "settings": {
+            "content": {
+              "if_selected_boxed": {
+                "content": "-> wenn ausgewählt 'Boxed'",
+                "info": "Box-Layout zeigt 3 Linkspalten + 1 Banner + Markenkarussell"
+              },
+              "banner": "Banner",
+              "brands": "Marken",
+              "if_selected_fullwidth": {
+                "content": "-> wenn 'Volle Breite' ausgewählt ist",
+                "info": "Das Layout in voller Breite zeigt 4 Linkspalten + 2 Banner"
+              },
+              "banner_1": "Banner 1",
+              "banner_2": "Banner 2",
+              "if_selected_only_column_links": {
+                "content": "-> wenn ausgewählt 'Nur Spaltenverknüpfungen'",
+                "info": "Die gesamte Navigation der zweiten und dritten Ebene wird automatisch angezeigt"
+              },
+              "if_selected_popup": {
+                "content": "-> wenn ausgewählt 'Popup'",
+                "info": "Zeigt ausgewählte Navigation als Karte an"
+              },
+              "popup_settings_are_in_the_theme_settings_catalog_popup": "Popup-Einstellungen befinden sich in den Themeneinstellungen / CATALOG POPUP"
+            }
+          }
+        }
+      }
+    },
+    "predictive-search": {
+      "name": "vorausschauende Suche"
+    },
+    "product-recommendations": {
+      "name": "Produktempfehlungen",
+      "settings": {
+        "content": {
+          "general": "Allgemein",
+          "dynamic_recommendations_use_order_and_product_information_to_change_and_improve_": "Dynamische Empfehlungen verwenden Bestell- und Produktinformationen, um sich im Laufe der Zeit zu ändern und zu verbessern. [Weitere Informationen](https://help.shopify.com/themes/development/recommended-products)",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND"
+        }
+      }
+    },
+    "product-related": {
+      "name": "Verwandte Produkte",
+      "settings": {
+        "content": {
+          "general": "Allgemein",
+          "products_limit_and_infinite_mode_you_can_disable_enable_in_theme_settings_produc": "Produktlimit und Endlosmodus können Sie in den Designeinstellungen / auf der Produktseite deaktivieren/aktivieren",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND"
+        }
+      }
+    },
+    "promo-products": {
+      "name": "Produktförderung",
+      "settings": {
+        "content": {
+          "truncate_title": "Titel abschneiden"
+        },
+        "product_title_truncate": {
+          "label": "nach:",
+          "info": "Briefe"
+        }
+      }
+    },
+    "index-negative-space": {
+      "name": "Negativer Platz für die Fußzeile",
+      "settings": {
+        "content": {
+          "the_section_is_needed_in_order_to_glue_the_last_section_and_the_footer_it_is_rec": "Der Abschnitt wird benötigt, um den letzten Abschnitt und die Fußzeile zu kleben. Es wird empfohlen, nur den letzten Abschnitt der Reihe nach zu verwenden.",
+          "section_margin": "ABSCHNITTRAND"
+        },
+        "spacing_sections": {
+          "label": "Vertikaler Raum über dem Abschnitt auf dem Desktop"
+        },
+        "spacing_sections_mobile": {
+          "label": "Vertikaler Raum über dem Abschnitt „Mobile“."
+        },
+        "use_global_desktop_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf dem Desktop",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "use_global_mobile_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf Mobilgeräten",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        }
+      },
+      "presets": {
+        "negative_space_for_footer": {
+          "name": "Negativer Platz für die Fußzeile"
+        },
+        "negative_space": {
+          "name": "Negativer Raum"
+        }
+      }
+    },
+    "index-heading": {
+      "name": "Überschrift H1-H2 für SEO",
+      "settings": {
+        "content": {
+          "text": "Text",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        }
+      },
+      "presets": {
+        "heading_h_1_h_2_for_seo": {
+          "name": "Überschrift H1-H2 für SEO"
+        }
+      }
+    },
+    "index-ticker": {
+      "name": "Ticker",
+      "presets": {
+        "ticker": {
+          "name": "Ticker"
+        },
+        "ticker_double": {
+          "name": "Ticker – Doppelt"
+        },
+        "ticker_large": {
+          "name": "Ticker – Groß"
+        },
+        "ticker_large_countdown": {
+          "name": "Ticker – Groß + Countdown"
+        }
+      },
+      "settings": {
+        "text_2": {
+          "label": "Tickertext 2"
+        },
+        "megaphone": {
+          "label": "Megaphon zeigen"
+        },
+        "under_slider": {
+          "info": "Die Diashow muss in voller Höhe und an erster Stelle in der Reihenfolge sein, der Abschnitt „Symbole“ muss an zweiter Stelle stehen. Nur für einzelne Tickerzeile (nicht doppelt)"
+        },
+        "content": {
+          "section_margin": "ABSCHNITTRAND",
+          "section_general": "ABSCHNITT ALLGEMEIN",
+          "layout": "Layout",
+          "if_large_ticker_text": "WENN GROSSER TICKER-TEXT",
+          "button": {
+            "content": "Taste",
+            "info": "Nur wenn das Überschriftenlayout auf „Links“ eingestellt ist oder das Banner für Karussell aktiviert ist"
+          },
+          "background": "Hintergrund",
+          "section_background": "ABSCHNITT HINTERGRUND"
+        },
+        "layout": {
+          "label": "Designvariante für einzelne Tickertextzeile auswählen",
+          "options": {
+            "default": "Standard",
+            "large": "Groß"
+          }
+        },
+        "color_text": {
+          "label": "Farbe des Tickertextes"
+        },
+        "countdown": {
+          "label": "Countdown anzeigen"
+        },
+        "countdown_text": {
+          "label": "Countdown-Beschreibung"
+        },
+        "color_countdown_text": {
+          "label": "Farbe „Countdown-Beschreibung“."
+        },
+        "image_bg": {
+          "label": "Hintergrund",
+          "info": "leer setzen, wenn Sie „Hintergrundvoreinstellung“ verwenden möchten"
+        },
+        "color_text2": {
+          "label": "Farbe „Tickertext 2“."
+        },
+        "spacing_padding_sections": {
+          "label": "Vertikale Innenpolsterung auf der Tischplatte"
+        },
+        "use_global_desktop_space_padding": {
+          "label": "Verwenden Sie globale Innenpolsterung auf dem Desktop",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "spacing_padding_sections_mobile": {
+          "label": "Vertikale Innenpolsterung am Mobile"
+        },
+        "use_global_mobile_space_padding": {
+          "label": "Verwenden Sie die globale Innenpolsterung auf Mobilgeräten",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        }
+      }
+    },
+    "index-chart-grid": {
+      "name": "Funktionsliste",
+      "settings": {
+        "content": {
+          "section_width": "ABSCHNITTBREITE",
+          "layout": "Layout",
+          "content": "Inhalt",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        },
+        "spacing_sections": {
+          "label": "Vertikaler Raum über dem Abschnitt auf dem Desktop"
+        },
+        "use_global_desktop_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf dem Desktop",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "spacing_sections_mobile": {
+          "label": "Vertikaler Raum über dem Abschnitt „Mobile“."
+        },
+        "use_global_mobile_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf Mobilgeräten",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "spacing_padding_sections": {
+          "label": "Vertikale Innenpolsterung auf der Tischplatte"
+        },
+        "use_global_desktop_space_padding": {
+          "label": "Verwenden Sie globale Innenpolsterung auf dem Desktop",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "spacing_padding_sections_mobile": {
+          "label": "Vertikale Innenpolsterung am Mobile"
+        },
+        "use_global_mobile_space_padding": {
+          "label": "Verwenden Sie die globale Innenpolsterung auf Mobilgeräten",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "heading_alignment": {
+          "label": "Überschriftenausrichtung",
+          "options": {
+            "left": "Links",
+            "center": "Center"
+          }
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "subtitle": {
+          "label": "Untertitel"
+        },
+        "image": {
+          "label": "Bild"
+        },
+        "layout": {
+          "label": "Layout",
+          "options": {
+            "grid": "Netz",
+            "circle": "Kreis",
+            "cards": "Karten"
+          }
+        },
+        "url": {
+          "label": "Bild verlinken"
+        }
+      },
+      "blocks": {
+        "feature": {
+          "name": "Besonderheit",
+          "settings": {
+            "auto_colorization": {
+              "label": "Automatische Einfärbung",
+              "info": "Überprüfen Sie, ob die Farbgebung mit der Farbe der Abzeichen übereinstimmt, oder stellen Sie die Farbe manuell ein"
+            },
+            "bg": {
+              "label": "Hintergrundfarbe"
+            },
+            "color": {
+              "label": "Textfarbe"
+            },
+            "number": {
+              "label": "Nummer"
+            },
+            "title": {
+              "label": "Titel"
+            },
+            "content": {
+              "only_if_grid_layout": "Nur bei Rasterlayout",
+              "only_if_circle_or_cards_layout": "Nur bei Kreis- oder Kartenlayout",
+              "only_if_cards_layout": "Nur bei Kartenlayout"
+            },
+            "bg_alt": {
+              "label": "Hintergrundfarbe füllen",
+              "info": "Standardmäßig erbt die sekundäre Hintergrundfarbe aus den Designeinstellungen/Farben – Allgemein, sekundär"
+            },
+            "description": {
+              "label": "Beschreibung"
+            }
+          }
+        }
+      },
+      "presets": {
+        "features_list_grid": {
+          "name": "Funktionsliste – Raster"
+        },
+        "features_list_circle": {
+          "name": "Funktionsliste – Kreis"
+        },
+        "features_list_cards": {
+          "name": "Funktionsliste – Karten"
+        }
+      }
+    },
+    "index-search": {
+      "name": "Suchen",
+      "settings": {
+        "content": {
+          "section_width": "ABSCHNITTBREITE",
+          "heading": "ÜBERSCHRIFT",
+          "subtitle": "UNTERTITEL",
+          "search": "SUCHEN",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider",
+          "section_general": "ABSCHNITT ALLGEMEIN"
+        },
+        "fluid_bg": {
+          "label": "Flüssiger Hintergrund"
+        },
+        "spacing_sections": {
+          "label": "Vertikaler Raum über dem Abschnitt auf dem Desktop"
+        },
+        "use_global_desktop_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf dem Desktop",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "spacing_sections_mobile": {
+          "label": "Vertikaler Raum über dem Abschnitt „Mobile“."
+        },
+        "use_global_mobile_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf Mobilgeräten",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "spacing_padding_sections": {
+          "label": "Vertikale Innenpolsterung auf der Tischplatte"
+        },
+        "use_global_desktop_space_padding": {
+          "label": "Verwenden Sie globale Innenpolsterung auf dem Desktop",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "spacing_padding_sections_mobile": {
+          "label": "Vertikale Innenpolsterung am Mobile"
+        },
+        "use_global_mobile_space_padding": {
+          "label": "Verwenden Sie die globale Innenpolsterung auf Mobilgeräten",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "global_alignment": {
+          "label": "Horizontale Ausrichtung",
+          "options": {
+            "start": "Links",
+            "end": "Rechts",
+            "center": "Center"
+          }
+        },
+        "bg_color": {
+          "label": "Hintergrundfarbe des inneren Blocks"
+        },
+        "bg_image": {
+          "label": "Hintergrundbild des inneren Blocks"
+        },
+        "invert_color": {
+          "label": "Beschriftungsfarbe umkehren",
+          "info": "Invertieren Sie die Farbe, die Sie in den Designeinstellungen / Allgemein / Farben – Allgemein festlegen können"
+        },
+        "heading": {
+          "label": "Überschriftentext"
+        },
+        "heading_tag": {
+          "label": "Überschriften-Tag",
+          "options": {
+            "h1": "H1",
+            "h2": "H2",
+            "h3": "H3",
+            "h4": "H4",
+            "h5": "H5",
+            "h6": "H6",
+            "p": "P"
+          }
+        },
+        "font_heading_font_size_desktop": {
+          "label": "Schriftgröße der Überschrift auf dem Desktop"
+        },
+        "font_heading_font_size_mobile": {
+          "label": "Schriftgröße der Überschrift mobil"
+        },
+        "font_headings_weight": {
+          "label": "Schriftstärke der Überschrift",
+          "options": {
+            "300": "300",
+            "400": "400",
+            "500": "500",
+            "700": "700"
+          }
+        },
+        "font_headings_color": {
+          "label": "Überschriftenfarbe"
+        },
+        "subtitle": {
+          "label": "Untertiteltext"
+        },
+        "subtitle_tag": {
+          "label": "Untertitel-Tag",
+          "options": {
+            "h1": "H1",
+            "h2": "H2",
+            "h3": "H3",
+            "h4": "H4",
+            "h5": "H5",
+            "h6": "H6",
+            "p": "P"
+          }
+        },
+        "font_subtitle_font_size_desktop": {
+          "label": "Schriftgröße für Untertitel auf dem Desktop"
+        },
+        "font_subtitle_font_size_mobile": {
+          "label": "Untertitel-Schriftgröße für Mobilgeräte"
+        },
+        "font_subtitle_weight": {
+          "label": "Schriftstärke der Untertitel",
+          "options": {
+            "300": "300",
+            "400": "400",
+            "500": "500",
+            "700": "700"
+          }
+        },
+        "font_subtitle_color": {
+          "label": "Untertitelfarbe"
+        },
+        "search_width": {
+          "label": "Sucheingabebreite"
+        },
+        "search_placeholder": {
+          "label": "Platzhaltertext"
+        },
+        "search_text_color": {
+          "label": "Textfarbe"
+        },
+        "search_placeholder_color": {
+          "label": "Platzhalterfarbe"
+        },
+        "search_bg_color": {
+          "label": "Hintergrundfarbe"
+        },
+        "search_border_color": {
+          "label": "Randfarbe"
+        },
+        "search_border_focus_color": {
+          "label": "Randfokusfarbe"
+        },
+        "search_button_color": {
+          "label": "Symbolfarbe"
+        },
+        "search_button_hover_color": {
+          "label": "Farbe des Symbols beim Schweben"
+        }
+      },
+      "presets": {
+        "search_constructor": {
+          "name": "Suche / Konstrukteur"
+        },
+        "search_boxed_background": {
+          "name": "Suche / Eingerahmt + Hintergrund"
+        },
+        "search_fullwidth_with_background": {
+          "name": "Suche / Vollbild mit Hintergrund"
+        },
+        "search_boxed_only_input": {
+          "name": "Suche/Eingabe nur in Boxen"
+        }
+      }
+    },
+    "index-categories-accordion": {
+      "name": "Kategorien Akkordeon",
+      "settings": {
+        "content": {
+          "section_general": "ABSCHNITT ALLGEMEIN",
+          "layout": "Layout",
+          "content": "Inhalt",
+          "autoloader": {
+            "content": "Autoloader",
+            "info": "Sammlungsvorschauen, Titel, URL automatisch statt manuell füllen (durch „Banner hinzufügen“)"
+          },
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND",
+          "section_background": "ABSCHNITT HINTERGRUND",
+          "section_separator": "Abschnittstrenner",
+          "top_separator": "Oberer Trenner",
+          "bottom_separator": "Bodenabscheider"
+        },
+        "inner_space": {
+          "label": "Innenraum"
+        },
+        "title_font_size": {
+          "label": "Schriftgröße des Titels"
+        },
+        "images_auto_height_padding": {
+          "label": "Seitenverhältnis für die Bildhöhe auf dem Desktop"
+        },
+        "images_auto_height_padding_mobile": {
+          "label": "Seitenverhältnis für die Bildhöhe auf Mobilgeräten"
+        },
+        "heading_alignment": {
+          "label": "Überschriftenausrichtung",
+          "options": {
+            "left": "Links",
+            "center": "Center"
+          }
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "autoload": {
+          "label": "Abschnitt aus Sammlungen füllen",
+          "info": "statt manuell 'Banner hinzufügen'"
+        },
+        "collection_list": {
+          "label": "Wählen Sie Sammlungen aus"
+        },
+        "invert_color_autoload": {
+          "label": "Untertitelfarbe für automatisch geladene Sammlungen umkehren",
+          "info": "Invertieren Sie die Farbe, die Sie in den Designeinstellungen / Allgemein / Farben – Allgemein festlegen können"
+        },
+        "spacing_sections": {
+          "label": "Vertikaler Raum über dem Abschnitt auf dem Desktop"
+        },
+        "use_global_desktop_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf dem Desktop",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "spacing_sections_mobile": {
+          "label": "Vertikaler Raum über dem Abschnitt „Mobile“."
+        },
+        "use_global_mobile_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf Mobilgeräten",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "spacing_padding_sections": {
+          "label": "Vertikale Innenpolsterung auf der Tischplatte"
+        },
+        "use_global_desktop_space_padding": {
+          "label": "Verwenden Sie globale Innenpolsterung auf dem Desktop",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "spacing_padding_sections_mobile": {
+          "label": "Vertikale Innenpolsterung am Mobile"
+        },
+        "use_global_mobile_space_padding": {
+          "label": "Verwenden Sie die globale Innenpolsterung auf Mobilgeräten",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        }
+      },
+      "blocks": {
+        "category": {
+          "name": "Kategorie",
+          "settings": {
+            "title": {
+              "label": "Titel"
+            },
+            "invert_color": {
+              "label": "Beschriftungsfarbe umkehren",
+              "info": "Invertieren Sie die Farbe, die Sie in den Designeinstellungen / Allgemein / Farben – Allgemein festlegen können"
+            },
+            "content": {
+              "captions_colorization_instead_of_default_banners_colorization_from_theme_setting": "Einfärbung von Bildunterschriften. Anstelle der Standard-Banner-Färbung über Theme-Einstellungen / Farben – Banner"
+            },
+            "color_title": {
+              "label": "Untertitel"
+            },
+            "image": {
+              "label": "Vorschau",
+              "info": "Die empfohlene Größe für Retina-Displays beträgt 510 x 916 Pixel. ????"
+            },
+            "image_mobile": {
+              "label": "Bild für Handy",
+              "info": "Die empfohlene Größe für Retina-Displays beträgt 510 x 916 Pixel. ?????"
+            },
+            "color_placeholder": {
+              "label": "Platzhalter-Hintergrundlader",
+              "info": "Legen Sie die Hauptfarbe des Bildes fest (macht das Erscheinungsbild des Bildes optisch weicher)"
+            },
+            "url": {
+              "label": "Verknüpfung"
+            }
+          }
+        }
+      },
+      "presets": {
+        "categories_accordion": {
+          "name": "Kategorien Akkordeon"
+        }
+      }
+    },
+    "main-account": {
+      "name": "Hauptaccount",
+      "settings": {
+        "content": {
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND"
+        },
+        "spacing_sections": {
+          "label": "Vertikaler Raum über dem Abschnitt auf dem Desktop"
+        },
+        "use_global_desktop_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf dem Desktop",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "spacing_sections_mobile": {
+          "label": "Vertikaler Raum über dem Abschnitt „Mobile“."
+        },
+        "use_global_mobile_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf Mobilgeräten",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        }
+      }
+    },
+    "main-activate-account": {
+      "name": "Hauptkonto aktivieren",
+      "settings": {
+        "content": {
+          "section_margin": "ABSCHNITTRAND"
+        },
+        "spacing_sections": {
+          "label": "Vertikaler Raum über dem Abschnitt auf dem Desktop"
+        },
+        "use_global_desktop_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf dem Desktop",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "spacing_sections_mobile": {
+          "label": "Vertikaler Raum über dem Abschnitt „Mobile“."
+        },
+        "use_global_mobile_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf Mobilgeräten",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        }
+      }
+    },
+    "main-addresses": {
+      "name": "Hauptadressen",
+      "settings": {
+        "content": {
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND"
+        },
+        "spacing_sections": {
+          "label": "Vertikaler Raum über dem Abschnitt auf dem Desktop"
+        },
+        "use_global_desktop_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf dem Desktop",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "spacing_sections_mobile": {
+          "label": "Vertikaler Raum über dem Abschnitt „Mobile“."
+        },
+        "use_global_mobile_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf Mobilgeräten",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        }
+      }
+    },
+    "main-login": {
+      "name": "Haupt-Login",
+      "settings": {
+        "content": {
+          "section_general": "ABSCHNITT ALLGEMEIN",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND"
+        },
+        "image_login_page": {
+          "label": "Bild",
+          "info": "Die empfohlene Breite beträgt mindestens 495 Pixel (für die Netzhaut ist es besser, die Größe 495 x 2 zu verwenden)"
+        },
+        "spacing_sections": {
+          "label": "Vertikaler Raum über dem Abschnitt auf dem Desktop"
+        },
+        "use_global_desktop_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf dem Desktop",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "spacing_sections_mobile": {
+          "label": "Vertikaler Raum über dem Abschnitt „Mobile“."
+        },
+        "use_global_mobile_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf Mobilgeräten",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        }
+      }
+    },
+    "main-order": {
+      "name": "Hauptauftrag",
+      "settings": {
+        "content": {
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND"
+        },
+        "spacing_sections": {
+          "label": "Vertikaler Raum über dem Abschnitt auf dem Desktop"
+        },
+        "use_global_desktop_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf dem Desktop",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "spacing_sections_mobile": {
+          "label": "Vertikaler Raum über dem Abschnitt „Mobile“."
+        },
+        "use_global_mobile_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf Mobilgeräten",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        }
+      }
+    },
+    "main-register": {
+      "name": "Hauptregister",
+      "settings": {
+        "content": {
+          "section_general": "ABSCHNITT ALLGEMEIN",
+          "section_width": "ABSCHNITTBREITE",
+          "section_margin": "ABSCHNITTRAND"
+        },
+        "image_register_page": {
+          "label": "Bild",
+          "info": "Die empfohlene Breite beträgt mindestens 495 Pixel (für die Netzhaut ist es besser, die Größe 495 x 2 zu verwenden)"
+        },
+        "spacing_sections": {
+          "label": "Vertikaler Raum über dem Abschnitt auf dem Desktop"
+        },
+        "use_global_desktop_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf dem Desktop",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "spacing_sections_mobile": {
+          "label": "Vertikaler Raum über dem Abschnitt „Mobile“."
+        },
+        "use_global_mobile_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf Mobilgeräten",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        }
+      }
+    },
+    "main-reset-password": {
+      "name": "Haupt-Reset-Passwort",
+      "settings": {
+        "content": {
+          "section_margin": "ABSCHNITTRAND"
+        },
+        "spacing_sections": {
+          "label": "Vertikaler Raum über dem Abschnitt auf dem Desktop"
+        },
+        "use_global_desktop_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf dem Desktop",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        },
+        "spacing_sections_mobile": {
+          "label": "Vertikaler Raum über dem Abschnitt „Mobile“."
+        },
+        "use_global_mobile_space": {
+          "label": "Nutzen Sie den globalen Speicherplatz auf Mobilgeräten",
+          "info": "über Theme-Einstellungen / Allgemein / Layout"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,542 @@
+{% comment %}theme-check-disable NestedSnippet{% endcomment %}
+{%- unless settings.catalog_mode -%}
+  {%- liquid
+    assign layout = 'header-cart'
+  -%}
+  {%- if section.settings.cart -%}
+    {% render 'header-cart-icon', tag: tag %}
+    <div id="dropdnMinicartPopup" class="dropdn-modal-minicart">
+        <div class="dropdn-modal-slide border-divided secondary-color dropdn-content minicart-drop p-0">
+          <cart-items class="{% if cart == empty %}is-empty{% endif %}" id="header-cart" data-on-cart-page="{% if request.page_type == 'cart' %}true{% else %}false{% endif %}">
+            <div class="dropdn-content-block pb-0">
+
+            <h3 class="minicart-drop-title cart-toggle-title">
+                {%- unless request.page_type == 'cart' -%}
+                  <span>{{ 'theme.general.shopping_cart' | t }}</span>
+                  <span class="minicart-drop-title-count">{{ cart.item_count }} item{% if cart.item_count != 1 %}s{% endif %}</span>
+                  {%- if settings.header_cart_reserved_for -%}
+                    <div class="cart-reserved-time">
+                      {{ 'theme.general.reserved_for' | t }} <count-down class="cart-reserved-countdown" data-time-reserved='{{ settings.header_cart_reserved_for_time }}'><div><div data-minutes></div></div>m<div style="margin-left:4px"><div data-seconds></div></div>s</count-down>
+                    </div>
+                  {%- endif -%}
+                {%- endunless -%}
+                {%- if settings.shipping_calculator -%}
+                  <span {% unless request.page_type == 'cart' %}class="hidden"{% endunless %}>{{ 'theme.general.get_shipping_estimated' | t }}</span>
+                {%- endif -%}
+              </h3>
+              <div class="js-contents-free-shipping">
+                  {% render 'free-shipping-status' layout: layout %}
+              </div>
+              <div class="mt-2"></div>
+
+
+              <cart-form-element>
+              <div class="loading-overlay hidden"><div data-load="loading"></div></div>
+                {%- if settings.shipping_calculator -%}
+                  <div data-scrollbar class="minicart-drop-content js-dropdn-content-scroll shipping-form-element {% unless request.page_type == 'cart' %}hidden {% endunless %} mt-0">
+                    {% render 'shipping-calculator-form' %}
+                  </div>
+                {%- endif -%}
+                {%- unless request.page_type == 'cart' -%}
+                  <div class="cart-form-element">
+                    <div data-scrollbar  class="minicart-drop-content js-dropdn-content-scroll">
+                      <div class="js-contents-cart-items">
+                        {%- if cart != empty -%}
+                          {%- liquid
+                            assign cart_items = cart.items
+
+                            if settings.header_cart_order_reverted
+                              assign cart_items = cart.items | reverse
+                            endif
+                          -%}
+                          {% render 'header-cart-line-item' for cart_items as item %}
+                          {% render 'cart-upsell' %}
+                        {%- else -%}
+                          <div class="minicart-empty-wrap">
+                            <div class="minicart-empty js-minicart-empty">
+                              <div class="minicart-empty-icon">
+                                {% render 'icon-empty-cart' %}
+                              </div>
+                              <div class="minicart-empty-title h2-style">{{ 'theme-sections.sections.cart.empty' | t }}</div>
+                              <div class="minicart-empty-text">{% if settings.header_cart_collection == blank %}{{ 'theme.general.empty_description' | t }}{% else %}{{ 'theme.general.empty_description_2' | t }} <a href="{{ routes.all_products_collection_url }}">{{ 'theme.general.checkout_our_catalog' | t }}</a>{% endif %}</div>
+                              {%- if settings.header_cart_collection == blank -%}
+                                <div class="mt-3">
+                                  <a href="{{ routes.all_products_collection_url }}" class="btn btn--showmore">{{ 'general.continue_shopping' | t }}</a>
+                                </div>
+                              {%- endif -%}
+                            </div>
+                            {%- if settings.header_cart_collection != blank -%}
+                              <div class="minicart-prd-carousel mt-auto">
+                                <div data-ajax-container>
+                                  {% if request.page_type != 'cart' and request.design_mode %}
+                                    {% render 'async-header-cart-carousel' %}
+                                  {%- endif -%}
+                                </div>
+                              </div>
+                            {%- endif -%}
+                          </div>
+                        {%- endif -%}
+                      </div>
+                    </div>
+
+                    <div class="minicart-drop-fixed {% if settings.header_cart_opened_bottom_mobile %}is-opened{% endif %}"  data-slide>
+                      <form action="{{ routes.cart_url }}" method="post">
+                        <div class="row gx-2 gx-sm-3 gx-md-5 js-hide-empty">
+                          <div class="col">
+                            <a href="#" class="drop-fixed-toggle-wrap" data-slide-toggle><span><i class="icon-wrap">{% render 'icon-arrow-left' %}</i></span></a>
+                            <div class="js-contents-subtotal"  data-slide-visible>
+                              {%- if settings.show_cart_note -%}
+                                <details class="minicart-note-details">
+                                  <summary class="minicart-note-summary">
+                                    <svg class="minicart-note-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6"></path><line x1="8" y1="13" x2="16" y2="13"></line><line x1="8" y1="17" x2="16" y2="17"></line></svg>
+                                    <span>{{ 'theme-sections.sections.cart.note' | t }}</span>
+                                    <svg class="minicart-note-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                                  </summary>
+                                  <div class="form-control-wrap minicart-note-body">
+                                    <cart-note>
+                                      <textarea-autosize data-maxheight="87"><textarea class="form-control js-textarea-autosize" name="note" placeholder="{{ 'theme-sections.sections.cart.note' | t }}">{{ cart.note }}</textarea></textarea-autosize>
+                                    </cart-note>
+                                  </div>
+                                </details>
+                              {%- endif -%}
+                              {%- if cart.cart_level_discount_applications.size > 0 -%}
+                                <ul class="discounts list-unstyled" role="list" aria-label="{{ 'customer.order.discount' | t }}">
+                                  {%- for discount in cart.cart_level_discount_applications -%}
+                                    <li class="discounts__discount discounts__discount--end">
+                                      {%- render 'icon-discount' -%}
+                                      {{ discount.title }}
+                                      (-{{ discount.total_allocated_amount | money }})
+                                    </li>
+                                  {%- endfor -%}
+                                </ul>
+                              {%- endif -%}
+                              <div class="minicart-drop-total js-minicart-drop-total d-flex align-items-center">
+                                <div class="minicart-drop-total-txt">{{ 'theme-sections.sections.cart.subtotal' | t }}</div>
+                                <div class="minicart-drop-total-price">
+                                  {% if settings.currency_code_enabled %}
+                                    {{ cart.total_price | money_with_currency }}
+                                  {% else %}
+                                    {{ cart.total_price | money }}
+                                  {% endif %}
+                                </div>
+                              </div>
+                              {%- liquid
+                                assign cart_total_savings = 0
+                                for line_item in cart.items
+                                  if line_item.variant.price < line_item.variant.compare_at_price
+                                    assign line_savings = line_item.variant.compare_at_price | minus: line_item.variant.price | times: line_item.quantity
+                                    assign cart_total_savings = cart_total_savings | plus: line_savings
+                                  endif
+                                endfor
+                                assign cart_savings_percent = 0
+                                if cart_total_savings > 0
+                                  assign cart_original_total = cart.total_price | plus: cart_total_savings
+                                  assign cart_savings_percent = cart_total_savings | times: 100.0 | divided_by: cart_original_total | round
+                                endif
+                              -%}
+                              {%- if cart_total_savings > 0 -%}
+                                <div class="minicart-drop-savings">
+                                  <span class="minicart-drop-savings-icon">{% render 'icon-discount' %}</span>
+                                  <span>Total savings</span>
+                                  <span class="minicart-drop-savings-amount">{{ cart_total_savings | money }} ({{ cart_savings_percent }}%)</span>
+                                </div>
+                              {%- endif -%}
+                            </div>
+                            <div class="mt-2 mt-md-3"></div>
+                            <div class="minicart-drop-actions">
+                              <div class="js-contents-buttons">
+                                <div class="row gy-2 gx-2">
+                                  {%- if settings.header_cart_checkout_button -%}
+                                  <div class="col-sm position-relative">
+                                    <button type="submit" class="btn btn--md w-100 minicart-checkout-btn {% if settings.checkout_agreement %}shopify-payment-agree disabled{% endif %}" data-button=".shopify-payment-agree" name="checkout"{% if cart == empty %} disabled{% endif %}>
+                                      <svg class="minicart-checkout-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>
+                                      {{ 'theme-sections.sections.cart.checkout' | t }}
+                                    </button>
+                                    {% if settings.checkout_agreement -%}
+                                      <info-popup data-ajax="{{ routes.root_url }}?section_id=async-agreement-info" data-selector="#agreementInfo"><span></span></info-popup>
+                                    {%- endif -%}
+                                    <div class="minicart-checkout-secure">Secure checkout</div>
+                                  </div>
+                                  {%- endif -%}
+                                </div>
+                                {% comment %} <p>Hello</p> {% endcomment %}
+                              <style>
+                                #dropdnMinicartPopup .dropdn-content-block{padding-top:20px}
+                                #dropdnMinicartPopup .minicart-drop-title{
+                                  margin-top:0;
+                                  display: flex;
+                                  align-items: center;
+                                  gap: 10px;
+                                  font-family: var(--heading-font-family, serif);
+                                }
+                                #dropdnMinicartPopup .minicart-drop-title-count{
+                                  display: none;
+                                  align-items: center;
+                                  font-size: 12px;
+                                  font-weight: var(--font-weight-600);
+                                  padding: 4px 10px;
+                                  border-radius: 9999px;
+                                  background-color: rgba(17,24,39,.06);
+                                  color: var(--text-color, #22292f);
+                                }
+                                #dropdnMinicartPopup .minicart-free-shipping-banner{
+                                  display: flex;
+                                  align-items: center;
+                                  gap: 12px;
+                                  padding: 14px;
+                                  margin-bottom: 8px;
+                                  border-radius: 12px;
+                                  background-color: rgba(17,24,39,.04);
+                                }
+                                #dropdnMinicartPopup .minicart-free-shipping-icon{
+                                  display: flex;
+                                  align-items: center;
+                                  justify-content: center;
+                                  flex-shrink: 0;
+                                  width: 40px;
+                                  height: 40px;
+                                  border-radius: 50%;
+                                  background-color: rgba(17,24,39,.06);
+                                }
+                                #dropdnMinicartPopup .minicart-free-shipping-icon svg{width:20px;height:20px}
+                                #dropdnMinicartPopup .minicart-free-shipping-icon svg .cls-1{stroke:var(--button-bg)!important}
+                                #dropdnMinicartPopup .minicart-free-shipping-body{flex:1;min-width:0}
+                                #dropdnMinicartPopup .minicart-free-shipping-track{
+                                  margin-top: 8px;
+                                  height: 6px;
+                                  border-radius: 9999px;
+                                  background-color: rgba(17,24,39,.08);
+                                  overflow: hidden;
+                                }
+                                #dropdnMinicartPopup .minicart-free-shipping-fill{
+                                  height: 100%;
+                                  border-radius: 9999px;
+                                  background-color: var(--button-bg);
+                                  transition: width .3s;
+                                }
+                                #dropdnMinicartPopup .minicart-prd{
+                                  padding: 16px;
+                                  min-height: auto;
+                                  margin: 0;
+                                  background: none;
+                                  border: none;
+                                  border-bottom: 1px solid rgba(17,24,39,.08);
+                                  box-shadow: none;
+                                }
+                                #dropdnMinicartPopup .minicart-prd:first-child{padding-top:4px}
+                                #dropdnMinicartPopup .minicart-prd:last-child{border-bottom:none;padding-bottom:4px}
+                                #dropdnMinicartPopup .minicart-prd:hover{box-shadow:none}
+                                #dropdnMinicartPopup .minicart-prd-image,
+                                #dropdnMinicartPopup .minicart-prd-image a,
+                                #dropdnMinicartPopup .minicart-prd-image .image-container{
+                                  border-radius: 10px!important;
+                                  overflow: hidden!important;
+                                }
+                                #dropdnMinicartPopup .minicart-prd-image img{
+                                  object-fit: contain!important;
+                                  border-radius: 10px!important;
+                                }
+                                #dropdnMinicartPopup .minicart-prd-head-row{
+                                  display: flex;
+                                  align-items: flex-start;
+                                  justify-content: space-between;
+                                  gap: 10px;
+                                }
+                                #dropdnMinicartPopup .minicart-prd-name{
+                                  font-size: 15px;
+                                  line-height: 20px;
+                                  margin-bottom: 6px;
+                                }
+                                #dropdnMinicartPopup .minicart-prd-inline-actions{
+                                  display: flex;
+                                  align-items: center;
+                                  gap: 10px;
+                                  flex-shrink: 0;
+                                  margin-top: 2px;
+                                }
+                                #dropdnMinicartPopup .minicart-prd-inline-actions .icon-wrap{
+                                  display: inline-flex;
+                                  align-items: center;
+                                  justify-content: center;
+                                  width: 20px;
+                                  height: 20px;
+                                  color: var(--text-color-light, #767676);
+                                }
+                                #dropdnMinicartPopup .minicart-prd-inline-actions .icon-wrap svg{width:15px;height:15px}
+                                #dropdnMinicartPopup .minicart-prd-inline-actions .icon-wrap svg path,
+                                #dropdnMinicartPopup .minicart-prd-inline-actions .icon-wrap svg rect,
+                                #dropdnMinicartPopup .minicart-prd-inline-actions .icon-wrap svg polygon{fill:currentColor!important}
+                                #dropdnMinicartPopup .minicart-prd-remove{
+                                  display: inline-flex;
+                                  align-items: center;
+                                  gap: 4px;
+                                  font-size: 13px;
+                                  line-height: 1;
+                                  color: var(--form-error-border-color, #ed2233);
+                                  white-space: nowrap;
+                                }
+                                #dropdnMinicartPopup .minicart-prd-remove svg{width:14px;height:14px}
+                                #dropdnMinicartPopup .minicart-prd-remove svg path{fill:var(--form-error-border-color, #ed2233)!important}
+                                #dropdnMinicartPopup .minicart-prd-info .cart-table-product-option dt,
+                                #dropdnMinicartPopup .minicart-prd-info .cart-table-product-option dd{
+                                  color: var(--text-color-light, #767676);
+                                }
+                                #dropdnMinicartPopup .minicart-prd-info-bottom{
+                                  display: flex!important;
+                                  align-items: flex-end;
+                                  margin-top: 12px;
+                                }
+                                #dropdnMinicartPopup .minicart-prd-price{order:1!important}
+                                #dropdnMinicartPopup .minicart-prd-qty{order:2!important}
+                                #dropdnMinicartPopup .minicart-prd-qty .prd-quantity{
+                                  border: 1px solid rgba(17,24,39,.18);
+                                  border-radius: 9999px;
+                                }
+                                #dropdnMinicartPopup .minicart-prd-qty .prd-quantity input.form-control{
+                                  border: none;
+                                }
+                                #dropdnMinicartPopup .minicart-prd-qty .prd-quantity:focus-within{
+                                  border-color: var(--form-border-color-focus);
+                                }
+                                #dropdnMinicartPopup .minicart-prd-price .prd-price-regular{
+                                  font-size: 16px;
+                                }
+                                #dropdnMinicartPopup .prd-price-old-label{
+                                  color: var(--text-color-light, #767676);
+                                  font-weight: var(--font-weight-400);
+                                  text-decoration: none;
+                                  margin-right: 2px;
+                                }
+                                #dropdnMinicartPopup .minicart-prd-savings{
+                                  margin-top: 4px;
+                                  font-size: 12px;
+                                  font-weight: var(--font-weight-600);
+                                  color: var(--modal-success-icon-color, #0cae61);
+                                }
+                                #dropdnMinicartPopup .cart-item__success{
+                                  background-color: rgba(12,174,97,.08);
+                                  border-radius: 8px;
+                                  padding: 6px 10px;
+                                }
+                                #dropdnMinicartPopup .cart-item__error{
+                                  background-color: rgba(237,34,51,.08);
+                                  border-radius: 8px;
+                                  padding: 6px 10px;
+                                }
+                                #dropdnMinicartPopup .minicart-drop-savings{
+                                  display: flex;
+                                  align-items: center;
+                                  gap: 6px;
+                                  margin-top: 8px;
+                                  font-size: 13px;
+                                }
+                                #dropdnMinicartPopup .minicart-drop-savings-icon{
+                                  display: inline-flex;
+                                  width: 15px;
+                                  height: 15px;
+                                  color: var(--button-bg);
+                                }
+                                #dropdnMinicartPopup .minicart-drop-savings-icon svg{width:100%;height:100%}
+                                #dropdnMinicartPopup .minicart-drop-savings-icon svg path{fill:currentColor!important}
+                                #dropdnMinicartPopup .minicart-drop-savings-amount{
+                                  margin-left: auto;
+                                  font-weight: var(--font-weight-600);
+                                  color: var(--modal-success-icon-color, #0cae61);
+                                }
+                                #dropdnMinicartPopup .minicart-checkout-btn{
+                                  display: inline-flex;
+                                  align-items: center;
+                                  justify-content: center;
+                                  gap: 8px;
+                                  height: 48px;
+                                }
+                                #dropdnMinicartPopup .minicart-checkout-lock{width:16px;height:16px;flex-shrink:0}
+                                #dropdnMinicartPopup .minicart-checkout-secure{
+                                  margin-top: 6px;
+                                  text-align: center;
+                                  font-size: 12px;
+                                  color: var(--text-color-light, #767676);
+                                }
+                                #dropdnMinicartPopup .drop-fixed-toggle-wrap{display:none}
+                                @media (max-width:767px){
+                                  #dropdnMinicartPopup .minicart-drop-fixed[data-slide],
+                                  #dropdnMinicartPopup .minicart-drop-fixed[data-slide].is-opened{
+                                    height:auto!important;
+                                  }
+                                }
+                                #dropdnMinicartPopup .js-contents-subtotal{padding-left:0!important}
+                                #dropdnMinicartPopup .minicart-note-details{
+                                  border-bottom: 1px solid rgba(17,24,39,.08);
+                                  margin-bottom: 14px;
+                                  padding-bottom: 14px;
+                                }
+                                #dropdnMinicartPopup .minicart-note-summary{
+                                  display: flex;
+                                  align-items: center;
+                                  gap: 10px;
+                                  cursor: pointer;
+                                  list-style: none;
+                                  color: var(--text-color, #22292f);
+                                }
+                                #dropdnMinicartPopup .minicart-note-summary::-webkit-details-marker{display:none}
+                                #dropdnMinicartPopup .minicart-note-icon{
+                                  width: 18px;
+                                  height: 18px;
+                                  flex-shrink: 0;
+                                  color: var(--text-color-light, #767676);
+                                }
+                                #dropdnMinicartPopup .minicart-note-chevron{
+                                  width: 16px;
+                                  height: 16px;
+                                  margin-left: auto;
+                                  flex-shrink: 0;
+                                  transition: transform .2s;
+                                }
+                                #dropdnMinicartPopup .minicart-note-details[open] .minicart-note-chevron{transform:rotate(90deg)}
+                                #dropdnMinicartPopup .minicart-note-body{margin-top: 10px}
+                                #dropdnMinicartPopup .minicart-drop-total{
+                                  justify-content: space-between;
+                                }
+                                #dropdnMinicartPopup .minicart-drop-total-txt{
+                                  text-transform: none;
+                                  font-size: 15px;
+                                  font-weight: var(--font-weight-600);
+                                  flex: 1!important;
+                                  text-align: left!important;
+                                }
+                                #dropdnMinicartPopup .minicart-drop-total-price{
+                                  font-size: 15px;
+                                  font-weight: var(--font-weight-600);
+                                }
+                                @media (max-width:767px){
+                                  #dropdnMinicartPopup,
+                                  #dropdnMinicartPopup .minicart-drop:not(.bought-with){
+                                    width: 100%!important;
+                                    max-width: 100%!important;
+                                  }
+                                }
+                                html.fancybox-active [class*="whatsapp" i],
+                                html.fancybox-active [id*="whatsapp" i],
+                                html.fancybox-active a[href*="wa.me" i],
+                                html.fancybox-active a[href*="whatsapp.com" i],
+                                body:has(#dropdnMinicartPopup.is-opened) .whatsapp-icon-mobile,
+                                body:has(#dropdnMinicartPopup.is-opened) [class*="whatsapp" i],
+                                body:has(#dropdnMinicartPopup.is-opened) [id*="whatsapp" i],
+                                body:has(#dropdnMinicartPopup.is-opened) a[href*="wa.me" i],
+                                body:has(#dropdnMinicartPopup.is-opened) a[href*="whatsapp.com" i]{
+                                  display: none!important;
+                                }
+                                #dropdnMinicartPopup .minicart-drop-content:not(.shipping-form-element){
+                                  {% comment %} height: auto;
+                                  max-height: 50vh; {% endcomment %}
+                                  height: 100%;
+                                  max-height: 100%;
+                                }
+                                .cro-badge-row {
+                                  display: flex;
+                                  align-items: center;
+                                  justify-content: center; /* Centers the badges */
+                                  gap: 15px; /* Space between the two badges */
+                                  margin-top: 12px;
+                                  padding-bottom: 5px;
+                                  font-size: 15px; /* Adjust size as needed */
+                                  line-height: 1.2;
+                                  color: #333; /* Text color */
+                                }
+                                .cro-badge-item {
+                                  display: flex;
+                                  align-items: center;
+                                  gap: 6px; /* Space between icon and text */
+                                }
+                                .cro-badge-icon {
+                                  width: 18px;
+                                  height: 18px;
+                                  display: block;
+                                  flex-shrink: 0;
+                                }
+                              </style>
+                              <div class="cro-badge-row">
+                                <div class="cro-badge-item">
+                                  <svg class="cro-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="1" y="3" width="15" height="13"></rect>
+                                    <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                                    <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                                    <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                                  </svg>
+                                  <span>Shipped in 2 days</span>
+                                </div>
+                                <div class="cro-badge-item">
+                                  <svg class="cro-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                                    <path d="M21.5 5.5L21.5 12.5"></path>
+                                    <path d="M21.5 5.5L16 11"></path>
+                                    <path d="M16 5.5L21.5 5.5"></path>
+                                  </svg>
+                                  <span>Easy exchange in 7 days</span>
+                                </div>
+                              </div>
+                              </div>{% comment %} Pavan Code {% endcomment %}
+                              {%- if additional_checkout_buttons and settings.header_cart_checkout_button -%}
+                                <div class="cart__dynamic-checkout-buttons position-relative additional-checkout-buttons {% if settings.checkout_agreement %}shopify-payment-agree disabled{% endif %}">
+                                  {{ content_for_additional_checkout_buttons }}
+                                </div>
+                              {%- endif -%}
+
+                              <div class="row align-items-center mt-1">
+                                {%- if settings.checkout_agreement and settings.header_cart_checkout_button -%}
+                                  <div class="col-auto">
+                                    <div class="prd-block-agreement custom-form" data-agree>
+                                      <input id="agreementCheckboxMinicart" class="js-agreement-checkbox" data-button=".shopify-payment-agree" name="agreementCheckboxProductPage" type="checkbox" {% if settings.checkout_agreement_check_by_default %}checked{% endif %}>
+                                      <label for="agreementCheckboxMinicart"><info-popup data-ajax="{{ routes.root_url }}?section_id=async-agreement-info" data-selector="#agreementInfo"><a href="#" class="modal-info-link">{{ 'theme.general.agree_to_the_terms' | t }}</a></info-popup></label>
+                                    </div>
+                                  </div>
+                                {%- endif -%}
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </form>
+                    </div>
+                  </div>
+                {%- endunless -%}
+              </cart-form-element>
+            </div>
+            {%- unless request.page_type == 'cart' -%}
+              <p class="visually-hidden" id="cart-live-region-text" aria-live="polite" role="status"></p>
+              <p class="visually-hidden" id="shopping-cart-line-item-status" aria-live="polite" aria-hidden="true" role="status">{{ 'accessibility.loading' | t }}</p>
+            {%- endunless -%}
+          </cart-items>
+          <button type="button" data-fancybox-close class="fancybox-button fancybox-close-small"><svg xmlns="http://www.w3.org/2000/svg" version="1" viewBox="0 0 24 24"><path d="M13 12l5-5-1-1-5 5-5-5-1 1 5 5-5 5 1 1 5-5 5 5 1-1z"></path></svg></button>
+        </div>
+
+        <div class="dropdn-modal-slide border-divided dropdn-content minicart-drop bought-with p-0">
+          <div class="dropdn-content-block">
+            <div data-render="fbt_cart"></div>
+          </div>
+          <button type="button" class="fancybox-button fancybox-close-small js-bought-with-close"><svg xmlns="http://www.w3.org/2000/svg" version="1" viewBox="0 0 24 24"><path d="M13 12l5-5-1-1-5 5-5-5-1 1 5 5-5 5 1 1 5-5 5 5 1-1z"></path></svg></button>
+        </div>
+      </div>
+
+    {%- if sticky == false -%}
+      <script>
+        document.addEventListener('DOMContentLoaded', function () {
+          function isIE() {
+            const ua = window.navigator.userAgent;
+            const msie = ua.indexOf('MSIE ');
+            const trident = ua.indexOf('Trident/');
+            return (msie > 0 || trident > 0);
+          }
+
+          if (!isIE()) return;
+          const cartSubmitInput = document.createElement('input');
+          cartSubmitInput.setAttribute('name', 'checkout');
+          cartSubmitInput.setAttribute('type', 'hidden');
+          document.querySelector('#cart').appendChild(cartSubmitInput);
+          document.querySelector('#checkout').addEventListener('click', function (event) {
+            document.querySelector('#cart').submit();
+          });
+        });
+      </script>
+    {%- endif -%}
+  {%- endif -%}
+{%- endunless -%}

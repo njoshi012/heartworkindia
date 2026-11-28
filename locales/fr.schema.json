@@ -1,0 +1,3381 @@
+{
+  "settings_schema": {
+    "theme_verification": {
+      "name": "VÉRIFICATION DU THÈME",
+      "settings": {
+        "content": {
+          "info": "Info"
+        }
+      }
+    },
+    "general": {
+      "name": "Général",
+      "settings": {
+        "content": {
+          "documentation_https_big_skins_com_lumia_documentation_online": "[Documentation](https://big-skins.com/lumia/documentation/online/)",
+          "layout": "Mise en page",
+          "products_image_aspect_ratio": "Rapport d'aspect de l'image des produits",
+          "if_custom_width_height": {
+            "content": "Si largeur personnalisée : hauteur",
+            "info": "Nous calculons automatiquement le format d'image en fonction de la largeur et de la hauteur de l'image"
+          },
+          "global_settings": "Paramètres globaux",
+          "sections": "Sections"
+        }
+      }
+    },
+    "brands_for_header_navigation": {
+      "name": "Marques pour la navigation d'en-tête",
+      "settings": {
+        "content": {
+          "brand_1": "Marque 1",
+          "brand_2": "Marque 2",
+          "brand_3": "Marque 3",
+          "brand_4": "Marque 4",
+          "brand_5": "Marque 5",
+          "brand_6": "Marque 6",
+          "brand_7": "Marque 7",
+          "brand_8": "Marque 8",
+          "brand_9": "Marque 9",
+          "brand_10": "Marque 10",
+          "brand_11": "Marque 11",
+          "brand_12": "Marque 12",
+          "brand_13": "Marque 13",
+          "brand_14": "Marque 14",
+          "brand_15": "Marque 15",
+          "brand_16": "Marque 16",
+          "brand_17": "Marque 17",
+          "brand_18": "Marque 18",
+          "brand_19": "Marque 19",
+          "brand_20": "Marque 20"
+        }
+      }
+    },
+    "breadcrumbs": {
+      "name": "Chapelure",
+      "settings": {
+        "content": {
+          "hide_breadcrumbs_for_content_types": "Masquer le fil d'Ariane pour les types de contenu :",
+          "prev_next_products_on_the_product_page": {
+            "content": "Précédent Suivant produits sur la page produit",
+            "info": "fonctionne uniquement sur la page produit"
+          }
+        }
+      }
+    },
+    "catalog_popup": {
+      "name": "Fenêtre contextuelle du catalogue",
+      "settings": {
+        "content": {
+          "select_navigation_for_catalog_popup_in_theme_settings_subcollections_parent_chil": "!!! Sélectionnez la navigation pour la fenêtre contextuelle du catalogue dans Paramètres du thème / Sous-collections / Collections parent-enfant (premier sélecteur de navigation)"
+        }
+      }
+    },
+    "collection_page": {
+      "name": "Page de collecte",
+      "settings": {
+        "content": {
+          "color_pics": {
+            "content": "Photos couleur",
+            "info": "Remplace le style de filtre de liste par des images."
+          },
+          "sizes": "Tailles",
+          "top_content_filter": "Filtre de contenu supérieur",
+          "filters": "Filtres",
+          "categories": "Catégories"
+        }
+      }
+    },
+    "colors_general_primary": {
+      "name": "Couleurs - Général Primaire",
+      "settings": {
+        "content": {
+          "global": "Mondial",
+          "other": "Autre"
+        }
+      }
+    },
+    "colors_general_secondary": {
+      "name": "Couleurs - Secondaire général",
+      "settings": {
+        "content": {
+          "global": {
+            "content": "Mondial",
+            "info": "Par défaut, hérite de 'Couleurs - General Primary' sauf 'Primary background color'"
+          }
+        }
+      }
+    },
+    "colors_ards": {
+      "name": "Couleurs - Cartes",
+      "settings": {
+        "content": {
+          "stars": "Étoiles",
+          "icons": {
+            "content": "Icônes",
+            "info": "liste de souhaits, vue rapide"
+          },
+          "product_card_only": "Fiche produit uniquement"
+        }
+      }
+    },
+    "colors_header": {
+      "name": "Couleurs - En-tête",
+      "settings": {
+        "content": {
+          "search_input": {
+            "content": "Entrée de recherche",
+            "info": "pour en-tête 5,6"
+          },
+          "top_part_colorization_header_5_6": "Colorisation de la partie supérieure (en-tête-5,6)",
+          "bottom_part_colorization_header_2_3_4_with_subcollections": "Colorisation de la partie inférieure (en-tête-2,3,4, avec sous-collections)",
+          "global_all_parts_of_header": {
+            "content": "Global toutes les parties de l'en-tête",
+            "info": "Parties du haut, du milieu (principale), du bas et des sous-collections"
+          },
+          "middle_main_part_colorization": "Colorisation de la partie médiane (principale)",
+          "subcollections_part_colorization": {
+            "content": "Colorisation des sous-collections",
+            "info": "visible sur la page des collections uniquement"
+          }
+        }
+      }
+    },
+    "colors_header_transparent": {
+      "name": "Couleurs - En-tête Transparent",
+      "settings": {
+        "content": {
+          "search_input": {
+            "content": "Entrée de recherche",
+            "info": "pour en-tête 5,6"
+          },
+          "top_part_colorization_header_5_6": "Colorisation de la partie supérieure (en-tête-5,6)",
+          "bottom_part_colorization_header_2_3_4_with_subcollections": "Colorisation de la partie inférieure (en-tête-2,3,4, avec sous-collections)",
+          "global_all_parts_of_header": {
+            "content": "Global toutes les parties de l'en-tête",
+            "info": "Parties du haut, du milieu (principale), du bas et des sous-collections"
+          },
+          "middle_main_part_colorization": "Colorisation de la partie médiane (principale)"
+        }
+      }
+    },
+    "colors_footer": {
+      "name": "Couleurs - Pied de page",
+      "settings": {
+        "content": {
+          "top_part_colorization": "Colorisation de la partie supérieure",
+          "bottom_part_colorization": "Colorisation de la partie inférieure",
+          "global_all_parts_of_footer": {
+            "content": "Global toutes les parties du pied de page",
+            "info": "Parties supérieure, principale et inférieure"
+          },
+          "middle_main_part_colorization": "Colorisation de la partie médiane (principale)"
+        }
+      }
+    },
+    "colors_buttons": {
+      "name": "Couleurs - Boutons",
+      "settings": {
+        "content": {
+          "buy_now": {
+            "content": "Acheter maintenant",
+            "info": "sur la page produit"
+          },
+          "global": "Mondial",
+          "primary_blue_by_default": "Primaire (bleu par défaut)",
+          "secondary_black_by_default": "Secondaire (noir par défaut)",
+          "third_grey_by_default": "Troisième (gris par défaut)",
+          "fourth_white_by_default": "Quatrième (blanc par défaut)",
+          "fifth_custom": "Cinquième (personnalisé)"
+        }
+      }
+    },
+    "colors_badges": {
+      "name": "Couleurs - Insignes",
+      "settings": {
+        "content": {
+          "bagde_1_soldout_product_navigation": "Bagde 1 (produit épuisé, navigation)",
+          "bagde_2_subscription_product_navigation": "Bagde 2 (produit d'abonnement, navigation)",
+          "bagde_3_sale_product_navigation": "Bagde 3 (vente produit, navigation)",
+          "bagde_4_new_product_navigation": "Bagde 4 (nouveau produit, navigation)",
+          "bagde_5_navigation": "Bagde 5 (navigation)",
+          "bagde_6_navigation": "Bagde 6 (navigation)",
+          "g_lobal_badges_colorization": "Colorisation globale des badges",
+          "bagde_ticker_sale": "Bagde Ticker (vente)"
+        }
+      }
+    },
+    "colors_banners": {
+      "name": "Couleurs - Bannières"
+    },
+    "colors_interface_elements": {
+      "name": "Couleurs - Éléments d'interface",
+      "settings": {
+        "content": {
+          "scroll": "Faire défiler",
+          "input_alt": {
+            "content": "Alt d'entrée",
+            "info": "partager, s'abonner, filtrer les faq"
+          },
+          "lookbook": "Lookbook",
+          "faq_section": "Foire aux questions",
+          "slideshow": "Diaporama",
+          "categories_navigation": "Navigation par catégories",
+          "loader": "Chargeur",
+          "product_page_availability": "Disponibilité de la page produit",
+          "product_inventory": "Inventaire des produits"
+        }
+      }
+    },
+    "interface_elements": {
+      "name": "Éléments d'interface",
+      "settings": {
+        "content": {
+          "input_alt": {
+            "content": "Alt d'entrée",
+            "info": "partager, s'abonner, filtrer les faq"
+          }
+        }
+      }
+    },
+    "currency_format": {
+      "name": "Format de devise",
+      "settings": {
+        "content": {
+          "currency_codes": "Codes devises",
+          "cart_and_checkout_prices_always_show_currency_codes_example_1_00_usd": "Les prix du panier et de la caisse affichent toujours les codes de devise. Exemple : 1,00 USD."
+        }
+      }
+    },
+    "favicon": {
+      "name": "Icône de favori"
+    },
+    "free_shipping": {
+      "name": "Livraison gratuite",
+      "settings": {
+        "content": {
+          "free_shipping_supports_all_store_currencies": "La livraison gratuite prend en charge toutes les devises du magasin",
+          "for_single_currency_store": {
+            "content": "Pour un magasin à devise unique",
+            "info": "Remplissez-le si votre boutique vend dans une seule devise"
+          },
+          "for_multi_currency_store": {
+            "content": "Pour magasin multi-devises",
+            "info": "Remplissez-le uniquement si votre boutique vend dans plusieurs devises"
+          }
+        }
+      }
+    },
+    "header_navigation": {
+      "name": "Entête de navigation",
+      "settings": {
+        "content": {
+          "documentation_https_big_skins_com_lumia_documentation_online_setup_navigation": "[Documentation](https://big-skins.com/lumia/documentation/online/#SetupNavigation)",
+          "additional_navigation_only_for_mobile": "Navigation supplémentaire uniquement pour mobile"
+        }
+      }
+    },
+    "layout": {
+      "name": "Disposition",
+      "settings": {
+        "content": {
+          "sections_margin": "Marge des sections",
+          "sections_padding": {
+            "content": "Rembourrage des sections",
+            "info": "Utile uniquement si l'arrière-plan secondaire a été activé pour la section actuelle"
+          }
+        }
+      }
+    },
+    "login_popup_page": {
+      "name": "Popup / page de connexion",
+      "settings": {
+        "content": {
+          "login_popup": "Fenêtre contextuelle de connexion"
+        }
+      }
+    },
+    "newsletter_popup": {
+      "name": "Infolettre contextuelle"
+    },
+    "page_speed_insight": {
+      "name": "Aperçu de la vitesse des pages",
+      "settings": {
+        "content": {
+          "we_recommend_set_closed_filter_by_default_sidebar_filter_in_theme_settings_colle": "Nous vous recommandons de définir le filtre de la barre latérale \"Filtre fermé par défaut\" dans la page Paramètres du thème / Collection."
+        }
+      }
+    },
+    "pagination": {
+      "name": "Pagination",
+      "settings": {
+        "content": {
+          "collection_page": "Page de collecte",
+          "search_page": "Page de recherche",
+          "blog_page": "Blogue"
+        }
+      }
+    },
+    "product_badges": {
+      "name": "Insignes de produit",
+      "settings": {
+        "content": {
+          "badges": {
+            "content": "Insignes",
+            "info": "dans la fiche produit, sur la page produit, dans la vue rapide"
+          }
+        }
+      }
+    },
+    "product_card": {
+      "name": "Fiche produit",
+      "settings": {
+        "content": {
+          "image": "Image",
+          "short_description": {
+            "content": "Brève description",
+            "info": "visible sur les grilles avec vue liste"
+          },
+          "truncate_title": "Tronquer le titre",
+          "variant_picker": "Sélecteur de variante",
+          "if_selected_button": "-> si sélectionné 'Bouton' :",
+          "if_checked_use_product_variants_images": "->-> Si coché 'Utiliser les images des variantes du produit'",
+          "other": "Autre",
+          "add_to_cart": "Ajouter au panier"
+        },
+        "product_direct": {
+          "label": "Définir le bouton « Afficher le produit » au lieu de « Ajouter au panier »",
+          "info": "si vous avez besoin d'aller au produit au lieu de l'ajouter au panier"
+        }
+      }
+    },
+    "save_subscribe": {
+      "name": "Sauvegardez et abonnez-vous"
+    },
+    "search_behavior": {
+      "name": "Comportement de recherche",
+      "settings": {
+        "content": {
+          "product_suggestions": "Suggestions de produits"
+        }
+      }
+    },
+    "shipping_rates_calculator": {
+      "name": "Calculatrice des tarifs d'expédition",
+      "settings": {
+        "content": {
+          "if_your_customer_is_logged_in_the_country_in_his_default_shipping_address_will_b": "Si votre client est connecté, le pays de son adresse de livraison par défaut sera sélectionné. Si vous n'êtes pas sûr de l'orthographe à utiliser ici, reportez-vous à la première page de paiement.",
+          "dynamic_shipping_information": "Informations d'expédition dynamiques",
+          "static_shipping_information": {
+            "content": "Informations d'expédition statiques",
+            "info": "Utile pour les pays qui ne prennent pas en charge l'expédition des fournisseurs Shopify ou si vous devez afficher uniquement les informations statiques des fournisseurs d'expédition"
+          },
+          "suppliers_for_static_shipping_info": "Fournisseurs d'informations d'expédition statiques",
+          "supplier_1": "Fournisseur 1",
+          "supplier_2": "Fournisseur 2",
+          "supplier_3": "Fournisseur 3"
+        }
+      }
+    },
+    "social_media": {
+      "name": "Des médias sociaux",
+      "settings": {
+        "content": {
+          "social_accounts": "Comptes sociaux",
+          "facebook": "Facebook",
+          "pinterest": "Pinterest",
+          "instagram": "Instagram",
+          "tiktok": "TIC Tac",
+          "tumblr": "Tumblr",
+          "snapchat": "Snapchat",
+          "youtube": "Youtube",
+          "vimeo": "Viméo",
+          "discord": "Discorde",
+          "wechat": "Wechat",
+          "whatsapp": "WhatsApp",
+          "google_map": "Google Map",
+          "x_twitter": "X (Twitter)"
+        }
+      }
+    },
+    "store_policies": {
+      "name": "Politiques du magasin",
+      "settings": {
+        "content": {
+          "on_checkout": {
+            "content": "À la caisse",
+            "info": "Vous pouvez définir ces politiques dans les [Paramètres juridiques](https://www.shopify.com/admin/settings/legal) de votre boutique dans votre interface administrateur Shopify."
+          }
+        }
+      }
+    },
+    "typography": {
+      "name": "Typographie",
+      "settings": {
+        "content": {
+          "body": "Corps",
+          "headings": "Rubriques",
+          "each_font_family_needs_to_be_calibrated_differently": "chaque famille de polices doit être calibrée différemment",
+          "general_font_weight_calibration": "Calibrage général du poids de la police",
+          "banners_font_weight_calibration": "Étalonnage du poids de la police des bannières",
+          "font_size_sections": "Taille de la police Sections",
+          "font_size_header": "Taille de la police En-tête",
+          "decorations": "Décorations"
+        }
+      }
+    },
+    "subcollections": {
+      "name": "Sous-collections",
+      "settings": {
+        "content": {
+          "select_one_or_more_navigations_that_finally_will_be_concated_into_one": "Sélectionnez une ou plusieurs navigations qui seront finalement concaténées en une seule",
+          "small_collection_previews_in_navigations": "Petits aperçus de collection dans les navigations",
+          "you_can_enable_disable_small_previews_in_different_places": "Vous pouvez activer / désactiver les petits aperçus à différents endroits",
+          "subcollections_in_header": ">> Sous-collections dans l'en-tête",
+          "subcollections_in_header_only_on_collections_all_page": ">> Sous-collections dans l'en-tête uniquement sur la page /collections/all",
+          "subcollections_in_catalog_popup_from_header_navigation": ">> Sous-collections dans la fenêtre contextuelle du catalogue à partir de la navigation d'en-tête",
+          "subcollections_in_categories_dropdown_header_2": ">> Liste déroulante des sous-collections dans les catégories (en-tête 2)"
+        }
+      }
+    },
+    "colors_general_third": {
+      "name": "Couleurs - Troisième général",
+      "settings": {
+        "content": {
+          "global": {
+            "content": "Mondial",
+            "info": "Par défaut, hérite de 'Couleurs - Secondaire général' sauf 'Couleur de fond secondaire'"
+          }
+        }
+      }
+    },
+    "colors_announcement_bar": {
+      "name": "Couleurs - Barre d'annonce",
+      "settings": {
+        "content": {
+          "announcement_bar": "Barre d'annonce"
+        }
+      }
+    },
+    "colors_minicart": {
+      "name": "Couleurs - Minicart"
+    },
+    "system": {
+      "name": "Système"
+    },
+    "product_page": {
+      "name": "Fiche produit",
+      "settings": {
+        "content": {
+          "product_media_gallery": "Galerie média des produits",
+          "related_products": "Produits connexes",
+          "sticky_add_to_cart": "Collant ajouter au panier",
+          "variant_picker_for_bottom_sticky": "Sélecteur de variante pour le bas collant",
+          "if_selected_button": "-> si sélectionné 'Bouton' :",
+          "if_checked_use_product_variants_images": "->-> Si coché 'Utiliser les images des variantes du produit'",
+          "content_for_products_without_variants": "Contenu pour les produits sans variantes",
+          "icon_1": "Icône 1",
+          "icon_2": "Icône 2",
+          "icon_3": "Icône 3"
+        }
+      }
+    },
+    "multilanguages": {
+      "name": "Multi langues",
+      "settings": {
+        "content": {
+          "product_options": "Choix du produit"
+        }
+      }
+    },
+    "order_note": {
+      "name": "Bon de commande"
+    },
+    "dark_light_toggler": {
+      "name": "Bascule lumière sombre",
+      "settings": {
+        "content": {
+          "here_https_big_skins_com_lumia_documentation_online_colorization_steps_to_apply_": "[Ici](https://big-skins.com/lumia/documentation/online/colorization/#steps-to-apply-preset-theme-style) est décrit comment appliquer [style de thème sombre](https:// big-skins.com/lumia/documentation/online/colorization/#global-color-dark) au thème.",
+          "important_fill_dark_light_mode_settings_in_both_light_and_dark_themes_it_is_nece": "!IMPORTANT! Remplissez les paramètres du mode Dark Light dans les thèmes Light et Dark. Il est nécessaire que les thèmes sombres et clairs soient liés les uns aux autres."
+        }
+      }
+    },
+    "custom_css_lumia_theme": {
+      "name": "CSS personnalisé (thème Lumia)"
+    },
+    "other": {
+      "name": "Autre",
+      "settings": {
+        "content": {
+          "quick_shop_popup": "Popup rapide de la boutique"
+        }
+      }
+    },
+    "pickup": {
+      "name": "Ramasser"
+    },
+    "colors_ticker_section": {
+      "name": "Couleurs - Section téléscripteur",
+      "settings": {
+        "content": {
+          "ticker_1": "Ticker 1",
+          "ticker_2": "Ticker 2",
+          "ticker_large": "Ticker grand"
+        }
+      }
+    },
+    "frequently_bought_together": {
+      "name": "Produits fréquemment achetés ensemble",
+      "settings": {
+        "content": {
+          "complementary_recommendations_can_be_manually_set_up_recommended_products_for_ea": "Des recommandations complémentaires peuvent être configurées manuellement. Les produits recommandés pour chaque intention peuvent être configurés à l'aide de l'[application Shopify Search & Discovery](https://apps.shopify.com/search-and-discovery?shpxid=3da80ec0-4662-4103-85B3-1E002866A225)."
+        }
+      }
+    },
+    "quick_view_product": {
+      "name": "Aperçu rapide du produit"
+    },
+    "quick_view_collection": {
+      "name": "Vue rapide Collection"
+    },
+    "header_cart": {
+      "name": "Chariot d'en-tête"
+    },
+    "header": {
+      "name": "Entête",
+      "settings": {
+        "content": {
+          "language_selector": {
+            "content": "Sélecteur de langue",
+            "info": "Pour ajouter une langue, accédez à vos [paramètres de langue.](/admin/settings/languages)"
+          },
+          "country_region_selector": {
+            "content": "Sélecteur de pays/région",
+            "info": "Pour ajouter un pays/une région, accédez à vos [paramètres de paiement.](/admin/settings/payments)"
+          },
+          "sticky_header": "En-tête collant"
+        }
+      }
+    },
+    "header_get_help_dropdown": {
+      "name": "En-tête Obtenir de l'aide"
+    },
+    "product_inventory": {
+      "name": "Inventaire des produits",
+      "settings": {
+        "content": {
+          "quantity_field": "Champ de quantité"
+        }
+      }
+    },
+    "mobile_bottom_navigation": {
+      "name": "Navigation inférieure mobile",
+      "settings": {
+        "content": {
+          "moving_icons_from_the_bottom_menu_to_the_header_the_header_becomes_more_crowded_": "Déplacer les icônes du menu inférieur vers l'en-tête : l'en-tête devient plus encombré et il y a peu d'espace"
+        }
+      }
+    },
+    "payment_logos": {
+      "name": "Logos de paiement",
+      "settings": {
+        "content": {
+          "by_default_all_enabled_shopify_payments_are_shown_by_default_but_here_you_can_ex": "Par défaut, tous les paiements Shopify activés sont affichés par défaut, mais ici vous pouvez étendre la liste manuellement"
+        }
+      }
+    },
+    "colors_mobile_bottom_navigation": {
+      "name": "Couleurs – Navigation inférieure mobile"
+    },
+    "changelog": {
+      "name": "JOURNAL DES CHANGEMENTS",
+      "settings": {
+        "content": {
+          "updates_history_https_big_skins_com_frontend_lumia_shopify_changelog": "[HISTOIRE DES MISES À JOUR](https://big-skins.com/frontend/lumia-shopify-changelog/)",
+          "if_you_need_update_your_current_theme_version_to_the_latest_read_documentation_h": "Si vous avez besoin de mettre à jour votre version de thème actuelle vers la dernière lecture [documentation comment mettre à jour le thème] (https://big-skins.com/lumia/documentation/online/updates/)",
+          "or_order_us_to_update_the_theme_and_we_will_do_everything_for_you_not_a_free_sol": "Ou commandez-nous de mettre à jour le thème et nous ferons tout pour vous (ce n'est pas une solution gratuite). Il suffit de [créer un ticket](https://big-skins.com/help/)."
+        }
+      }
+    },
+    "product_swatches_global": {
+      "name": "Échantillons de produits – mondial",
+      "settings": {
+        "content": {
+          "dimensions": "Dimensions",
+          "typography": "Typographie",
+          "other": "Autre",
+          "inventory_status": {
+            "content": "Statut de l'inventaire",
+            "info": "Afficher l'état de l'inventaire sur les échantillons (si la taille des options < 3)"
+          }
+        }
+      }
+    },
+    "product_swatches_product_page": {
+      "name": "Échantillons de produits - page produit",
+      "settings": {
+        "content": {
+          "product_page_quick_view_quick_shop": "page produit, aperçu rapide, boutique rapide",
+          "inherits_product_swatches_global_but_you_can_rewrite_settings": "Hérite de « Échantillons de produits – globaux », mais vous pouvez réécrire les paramètres.",
+          "dimensions": "Dimensions",
+          "typography": "Typographie",
+          "other": "Autre"
+        }
+      }
+    },
+    "colors_product_swatches": {
+      "name": "Couleurs - Échantillons de produits",
+      "settings": {
+        "content": {
+          "product_cards_product_page_languages_dropdown": "Fiches produits, page produit, liste déroulante des langues",
+          "passive_state": "État passif",
+          "selected_state": "État sélectionné",
+          "hover_state": "État de survol",
+          "unavailable_state": "État indisponible",
+          "border": "Frontière"
+        }
+      }
+    },
+    "separators": {
+      "name": "Séparateurs",
+      "settings": {
+        "content": {
+          "global": "Mondial",
+          "header": "Entête",
+          "footer": "Bas de page",
+          "sections": "Sections"
+        }
+      }
+    },
+    "skins_installation": {
+      "name": "INSTALLATION DES PEAUX"
+    },
+    "store_effects": {
+      "name": "Effets de magasin",
+      "settings": {
+        "content": {
+          "scrolling_images_effect": "Effet de défilement des images",
+          "the_recommended_images_size_is_400_x400_px": "La taille des images recommandée est de 400x400px"
+        }
+      }
+    }
+  },
+  "sections": {
+    "announcement-bar": {
+      "name": "Annonces",
+      "blocks": {
+        "link": {
+          "name": "Texte avec lien"
+        },
+        "discount": {
+          "name": "Texte avec remise"
+        }
+      },
+      "settings": {
+        "height_desktop": {
+          "label": "Hauteur sur le bureau"
+        },
+        "height_mobile": {
+          "label": "Hauteur sur mobile"
+        },
+        "font_size_desktop": {
+          "label": "Taille de la police sur le bureau"
+        },
+        "font_size_mobile": {
+          "label": "Taille de la police sur mobile"
+        },
+        "content": {
+          "colorization": {
+            "content": "Colorisation",
+            "info": "défini dans Paramètres du thème / Couleurs - Barre d'annonce"
+          }
+        }
+      }
+    },
+    "apps": {
+      "name": "applications",
+      "settings": {
+        "content": {
+          "layout": "Disposition"
+        }
+      },
+      "presets": {
+        "apps": {
+          "name": "applications"
+        }
+      }
+    },
+    "collection-product-cards-only": {
+      "name": "Fiches produit uniquement"
+    },
+    "custom-liquid": {
+      "name": "Liquide personnalisé",
+      "settings": {
+        "content": {
+          "general": "Général",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION"
+        }
+      },
+      "presets": {
+        "custom_liquid": {
+          "name": "Liquide personnalisé"
+        }
+      }
+    },
+    "footer": {
+      "name": "Bas de page",
+      "settings": {
+        "content": {
+          "logo": "Logo",
+          "email_signup": {
+            "content": "Inscription par courrier électronique",
+            "info": "Abonnés ajoutés automatiquement à votre liste de clients « marketing accepté ». [En savoir plus](https://help.shopify.com/manual/customers/manage-customers)"
+          },
+          "separator": "Séparateur"
+        }
+      },
+      "blocks": {
+        "logo_text_socials": {
+          "name": "Logo + Texte + Réseaux sociaux",
+          "settings": {
+            "content": {
+              "social_media_icons": {
+                "content": "Icônes de médias sociaux",
+                "info": "Pour afficher vos comptes de médias sociaux, liez-les dans les paramètres de votre thème."
+              }
+            }
+          }
+        },
+        "contacts": {
+          "name": "Contacts",
+          "settings": {
+            "column_opened": {
+              "label": "Ouvert par défaut sur mobile"
+            }
+          }
+        },
+        "link_list": {
+          "name": "Menu",
+          "settings": {
+            "column_opened": {
+              "label": "Ouvert par défaut sur mobile"
+            }
+          }
+        },
+        "text": {
+          "name": "Texte",
+          "settings": {
+            "column_opened": {
+              "label": "Ouvert par défaut sur mobile"
+            }
+          }
+        },
+        "subscribe": {
+          "name": "S'abonner"
+        },
+        "image": {
+          "name": "Image"
+        }
+      }
+    },
+    "header-cart": {
+      "name": "en-tête-cart"
+    },
+    "header": {
+      "name": "Entête",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "logo": "Logo",
+          "logo_for_transparent_header": {
+            "content": "Logo pour en-tête transparent",
+            "info": "Par défaut le même que le logo précédent non transparent. Utile pour configurer si l'en-tête transparent doit avoir un logo plus clair que le noir habituel."
+          },
+          "logo_for_sticky_header": "Logo pour en-tête collant",
+          "other_settings": "Autres réglages",
+          "header_layout_2": {
+            "content": "Mise en page d'en-tête 2",
+            "info": "paramètres pour la mise en page d'en-tête uniquement 2"
+          },
+          "separator": "Séparateur"
+        },
+        "header_mobile_search_open": {
+          "label": "La recherche mobile est ouverte"
+        },
+        "header_border_on_home_page_disabled_select": {
+          "label": "Désactiver la bordure inférieure sur la page d'accueil",
+          "options": {
+            "0": "Non",
+            "1": "Oui"
+          }
+        },
+        "header_sticky_compact": {
+          "label": "En-tête collant encadré",
+          "options": {
+            "0": "Non",
+            "1": "Oui"
+          }
+        }
+      }
+    },
+    "index-banner-grid": {
+      "name": "Grille de bannières",
+      "settings": {
+        "content": {
+          "layout_general": "Disposition générale",
+          "layout_for_desktop": "Disposition pour le bureau",
+          "layout_for_mobile": "Mise en page pour mobile",
+          "heading": "Titre",
+          "content": "Contenu",
+          "advanced": "Avancé",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        },
+        "lazyload": {
+          "label": "Images à chargement paresseux"
+        },
+        "placeholder": {
+          "label": "Afficher l'espace réservé si l'image est absente"
+        },
+        "boxed": {
+          "label": "Disposition en boîte pour les légendes"
+        },
+        "layout": {
+          "options": {
+            "mosaic-2": "Mosaïque 2 (4 bannières min)",
+            "mosaic-3": "Mosaïque 3 (3 bannières min)",
+            "mosaic-4": "Mosaïque 4 (6 bannières min)",
+            "slideshow_modern": "Diaporama moderne",
+            "mosaic-5": "Mosaïque 5 (7 bannières min)"
+          }
+        },
+        "style": {
+          "options": {
+            "style-14": "Style 14",
+            "style-15": "Style 15"
+          },
+          "info": "Si le texte est très petit ou vice versa grand, vous devez définir « l'échelle de taille de police ». IMPORTANT! Si vous définissez le diaporama, seuls les styles 1 à 8 sont disponibles pour la disposition des bannières « Diaporama »."
+        }
+      },
+      "blocks": {
+        "banner": {
+          "name": "Bannière",
+          "settings": {
+            "content": {
+              "content": "Contenu",
+              "button": "Bouton",
+              "captions_box_desktop": {
+                "content": "Boîte de sous-titres Bureau",
+                "info": "pour une configuration avancée"
+              },
+              "captions_box_mobile": {
+                "content": "Boîte à sous-titres Mobile",
+                "info": "pour une configuration avancée"
+              }
+            },
+            "video_loop": {
+              "label": "Boucle vidéo"
+            },
+            "custom_caption_colorization": {
+              "label": "Utiliser la colorisation des légendes personnalisées",
+              "info": "Au lieu de la colorisation des bannières par défaut depuis Paramètres du thème / Couleurs - Bannières"
+            },
+            "color_title": {
+              "label": "Titre"
+            },
+            "color_subtitle": {
+              "label": "Sous-titre"
+            },
+            "color_description": {
+              "label": "Description"
+            },
+            "video": {
+              "label": "Vidéo"
+            },
+            "color_caption_bg": {
+              "label": "Arrière-plan de la légende (si activé)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "banners_constructor": {
+          "name": "Bannières / Constructeur"
+        },
+        "banners_preset_1_cars_ex_boxed_2_x2": {
+          "name": "Bannières / préréglage 1 (Voitures ex. en boîte 2x2)"
+        },
+        "banners_preset_2_fashion_ex_fullwidth_2_x1": {
+          "name": "Bannières / préréglage 2 (Fashion ex. fullwidth 2x1)"
+        },
+        "banners_preset_3_fashion_ex_fullwidth_3_x1_with_white_box": {
+          "name": "Bannières / préréglage 3 (Fashion ex. fullwidth 3x1 with white box)"
+        },
+        "banners_preset_4_fashion_ex_fullwidth_4_x1_with_short_white_box": {
+          "name": "Bannières / préréglage 4 (Fashion ex. fullwidth 4x1 with short white box)"
+        },
+        "banners_preset_5_fashion_ex_fullwidth_2_x1_with_white_box": {
+          "name": "Bannières / préréglage 5 (Fashion ex. fullwidth 2x1 with white box)"
+        },
+        "banners_preset_6_shoes_ex_fullwidth_2_x1": {
+          "name": "Bannières / préréglage 6 (chaussures ex. pleine largeur 2x1)"
+        },
+        "banners_preset_7_toys_ex_fullwidth_2_x1_1_x1": {
+          "name": "Bannières / préréglage 7 (Jouets ex. pleine largeur 2x1+1x1)"
+        },
+        "banners_preset_8_toys_ex_fullwidth_2_x1": {
+          "name": "Bannières / préréglage 8 (jouets ex. pleine largeur 2x1)"
+        },
+        "banners_preset_9_bags_ex_fullwidth_mosaic_2_2": {
+          "name": "Bannières / préréglage 9 (sacs ex. mosaïque pleine largeur 2+2)"
+        },
+        "banners_preset_11_pets_ex_4_x1": {
+          "name": "Bannières / préréglage 11 (Animaux ex. 4x1)"
+        },
+        "banners_preset_12_nutrition_ex_fullwidth_3_x1": {
+          "name": "Bannières / préréglage 12 (Nutrition ex. pleine largeur 3x1)"
+        },
+        "slideshow_constructor": {
+          "name": "Diaporama / constructeur"
+        },
+        "banners_preset_10_electronics_ex_mosaic_4_x1": {
+          "name": "Bannières / preset 10 (Électronique ex. mosaïque 4x1)"
+        },
+        "banners_preset_13_fishing_ex_boxed_mosaic_3_x1_25_50_25": {
+          "name": "Bannières / preset 13 (Pêche ex. mosaïque en boîte 3x1 25%/50%/25%)"
+        },
+        "banners_preset_14_tshirts_ex_mosaic_2_2_2": {
+          "name": "Bannières / preset 14 (Tshirts ex. mosaïque 2+2+2)"
+        },
+        "banners_preset_15_cosmetics_ex_mosaic_2_3_2": {
+          "name": "Bannières / preset 15 (Cosmétiques ex. mosaïque 2+3+2)"
+        },
+        "banners_preset_16_games_ex_4_in_row": {
+          "name": "Bannières / préréglage 16 (Jeux ex. 4 en rangée)"
+        },
+        "slideshow_preset_10_modern_games_ex": {
+          "name": "Diaporama / preset 10 Moderne (Jeux ex.)"
+        },
+        "slideshow_preset_1_classic_style_1": {
+          "name": "Diaporama / préréglage 1 Style classique 1"
+        },
+        "slideshow_preset_2_classic_style_2": {
+          "name": "Diaporama / préréglage 2 Style classique 2"
+        },
+        "slideshow_preset_3_fullheight_style_1": {
+          "name": "Diaporama / préréglage 3 Style pleine hauteur 1"
+        },
+        "slideshow_preset_4_fullheight_style_2": {
+          "name": "Diaporama / préréglage 4 Style pleine hauteur 2"
+        },
+        "slideshow_preset_5_boxed_style_1": {
+          "name": "Diaporama / préréglage 5 Style encadré 1"
+        },
+        "slideshow_preset_6_ellipse": {
+          "name": "Diaporama / préréglage 6 Ellipse"
+        },
+        "slideshow_preset_7_ellipse_fullheight_style_3": {
+          "name": "Diaporama / préréglage 7 Style Ellipse pleine hauteur 3"
+        },
+        "slideshow_preset_8_fullheight_style_4": {
+          "name": "Diaporama / préréglage 8 Style pleine hauteur 4"
+        },
+        "slideshow_preset_9_fullheight_style_5": {
+          "name": "Diaporama / préréglage 9 Style pleine hauteur 5"
+        },
+        "slideshow_preset_11_boxed_sweets_ex": {
+          "name": "Diaporama / préréglage 11 Coffret (Bonbons ex.)"
+        }
+      }
+    },
+    "index-blog-posts": {
+      "name": "Billets de blog",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        },
+        "layout": {
+          "options": {
+            "accordion": "Accordéon"
+          }
+        },
+        "inner_space": {
+          "label": "Espace intérieur",
+          "info": "Uniquement pour la conception accordéon."
+        }
+      },
+      "presets": {
+        "blog_posts_constructor": {
+          "name": "Articles de blog / constructeur"
+        },
+        "blog_posts_preset_1_default": {
+          "name": "Articles de blog / préréglage 1 Par défaut"
+        },
+        "blog_posts_preset_2_modern": {
+          "name": "Articles de blog / préréglage 2 Moderne"
+        },
+        "blog_posts_preset_3_compact": {
+          "name": "Articles de blog / préréglage 3 Compact"
+        },
+        "blog_posts_preset_4_accordion": {
+          "name": "Articles de blog / preset 4 Accordéon"
+        }
+      }
+    },
+    "index-brands-carousel": {
+      "name": "Marques",
+      "settings": {
+        "content": {
+          "layout": "Mise en page",
+          "content": "Contenu",
+          "button": "Bouton",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        },
+        "brands_auto_limit": {
+          "label": "Limite pour les marques automobiles"
+        },
+        "slides_per_column": {
+          "label": "Diapositives par colonne sur le bureau",
+          "info": "Uniquement s'il est affiché sous forme de carrousel"
+        },
+        "slides_per_column_mobile": {
+          "label": "Diapositives par colonne sur mobile",
+          "info": "Uniquement s'il est affiché sous forme de carrousel"
+        },
+        "layout": {
+          "label": "Montrer comme",
+          "options": {
+            "grid_carousel": "Carrousel de grilles",
+            "grid": "Grille"
+          }
+        },
+        "style": {
+          "label": "Sélectionnez la variante de conception des marques"
+        },
+        "images_auto_height_padding": {
+          "label": "Rapport hauteur/largeur pour la hauteur automatique"
+        }
+      },
+      "blocks": {
+        "brand": {
+          "name": "marque"
+        }
+      },
+      "presets": {
+        "brands_constructor": {
+          "name": "Marques / constructeur"
+        },
+        "brands_preset_default": {
+          "name": "Marques / préréglage Par défaut"
+        },
+        "brands_preset_1_4_x3_grid_carousel": {
+          "name": "Marques / preset 1 (grille-carrousel 4x3)"
+        },
+        "brands_preset_2_6_x1_carousel_of_circles": {
+          "name": "Marques / preset 2 (carrousel 6x1 de cercles)"
+        },
+        "brands_preset_3_6_x1_carousel_of_rectangles": {
+          "name": "Marques / preset 3 (carrousel 6x1 de rectangles)"
+        },
+        "brands_preset_4_6_x1_carousel_of_bordered_circles": {
+          "name": "Marques / preset 4 (carrousel 6x1 de cercles bordés)"
+        },
+        "brands_preset_5_6_x1_large_ex_fish_skin": {
+          "name": "Marques / preset 5 (6x1 large - ex. peau de poisson)"
+        }
+      }
+    },
+    "index-categories-styled": {
+      "name": "Catégories stylisées",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "button": "Bouton",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        }
+      },
+      "blocks": {
+        "category": {
+          "name": "Catégorie"
+        }
+      },
+      "presets": {
+        "categories_styled": {
+          "name": "Catégories stylisées"
+        }
+      }
+    },
+    "index-categories-with-subcategories-banners": {
+      "name": "Arborescence des catégories + curseur",
+      "settings": {
+        "content": {
+          "content": "Contenu",
+          "be_sure_that_you_created_navigation_catalog_with_all_1_st_level_and_2_nd_level_c": "Assurez-vous que vous avez créé Navigation->Catalogue avec toutes les collections de 1er et 2ème niveau",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        }
+      },
+      "blocks": {
+        "banner": {
+          "name": "Bannière"
+        }
+      },
+      "presets": {
+        "categories_tree_slider": {
+          "name": "Arborescence des catégories + curseur"
+        }
+      }
+    },
+    "index-categories-with-subcategories": {
+      "name": "Catégories élargies",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "be_sure_that_you_created_navigation_catalog_with_all_1_st_level_and_2_nd_level_c": "Assurez-vous que vous avez créé Navigation->Catalogue avec toutes les collections de 1er et 2ème niveau",
+          "button": "Bouton",
+          "widget_outputs_by_default_outputs_all_subcategories_from_selected_navigation_but": "Les sorties de widget génèrent par défaut toutes les sous-catégories de la navigation sélectionnée, mais vous ne pouvez sortir manuellement que les catégories spécifiées en ajoutant des blocs de section",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        }
+      },
+      "blocks": {
+        "category": {
+          "name": "Catégorie"
+        }
+      },
+      "presets": {
+        "categories_expanded": {
+          "name": "Catégories élargies"
+        }
+      }
+    },
+    "index-categories": {
+      "name": "Catégories",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "button": "Bouton",
+          "section_width": "LARGEUR DE SECTION",
+          "autoloader": {
+            "content": "Chargeur automatique",
+            "info": "remplir les aperçus de la collection, le titre et l'URL automatiquement au lieu de manuellement (en 'Ajouter une bannière')"
+          },
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        },
+        "autoload": {
+          "label": "Remplir la section des collections",
+          "info": "au lieu de \"Ajouter une bannière\" manuelle"
+        },
+        "collection_list": {
+          "label": "Sélectionnez les collections"
+        },
+        "style": {
+          "options": {
+            "tiny": "Minuscule"
+          }
+        },
+        "heading": {
+          "label": "Titre"
+        },
+        "layout": {
+          "options": {
+            "title_middle_shaped": "Titre intérieur (en forme)"
+          }
+        }
+      },
+      "blocks": {
+        "category": {
+          "name": "Catégorie",
+          "settings": {
+            "content": {
+              "informative_layout": "Mise en page informative",
+              "captions_colorization_instead_of_default_banners_colorization_from_theme_setting": "Colorisation des légendes. Au lieu de la colorisation des bannières par défaut depuis Paramètres du thème / Couleurs - Bannières"
+            },
+            "title": {
+              "label": "Titre"
+            },
+            "color_title": {
+              "label": "Légende"
+            },
+            "color_subtitle": {
+              "label": "Sous-titre"
+            }
+          }
+        }
+      },
+      "presets": {
+        "categories_constructor": {
+          "name": "Catégories / constructeur"
+        },
+        "categories_preset_default": {
+          "name": "Catégories / préréglage Par défaut"
+        },
+        "categories_preset_informative": {
+          "name": "Catégories / Preset Informatif"
+        },
+        "categories_preset_big": {
+          "name": "Catégories / Preset Big"
+        },
+        "categories_preset_title_inner": {
+          "name": "Catégories / preset Titre intérieur"
+        },
+        "categories_preset_title_inner_rectangular": {
+          "name": "Catégories / preset Titre intérieur (rectangulaire)"
+        },
+        "categories_preset_title_inner_rectangular_fluid": {
+          "name": "Catégories / préréglage Titre intérieur (rectangulaire) fluide"
+        },
+        "categories_preset_title_under_circle_4_in_row": {
+          "name": "Catégories / Titre prédéfini sous (cercle, 4 en ligne)"
+        },
+        "categories_preset_title_under_circle_6_in_row": {
+          "name": "Catégories / Titre prédéfini sous (cercle, 6 en ligne)"
+        },
+        "categories_preset_title_under_rectangular_4_in_row": {
+          "name": "Catégories / Titre prédéfini sous (rectangulaire, 4 en ligne)"
+        },
+        "categories_preset_title_under_rectangular_6_in_row": {
+          "name": "Catégories / Titre prédéfini sous (rectangulaire, 6 en ligne)"
+        },
+        "categories_preset_default_carousel": {
+          "name": "Catégories / Preset Par défaut / Carrousel"
+        },
+        "categories_preset_informative_carousel": {
+          "name": "Catégories / Preset Informatif / Carrousel"
+        },
+        "categories_preset_big_carousel": {
+          "name": "Catégories / Preset Big / Carrousel"
+        },
+        "categories_preset_title_under_circle_4_in_row_carousel": {
+          "name": "Catégories / Titre prédéfini sous (cercle, 4 en ligne) / Carrousel"
+        },
+        "categories_preset_title_under_circle_6_in_row_carousel": {
+          "name": "Catégories / Titre prédéfini sous (cercle, 6 en ligne) / Carrousel"
+        },
+        "categories_preset_title_under_rectangular_4_in_row_carousel": {
+          "name": "Catégories / Titre prédéfini sous (rectangulaire, 4 en ligne) / Carrousel"
+        },
+        "categories_preset_title_under_rectangular_6_in_row_carousel": {
+          "name": "Catégories / Titre prédéfini sous (rectangulaire, 6 en ligne) / Carrousel"
+        },
+        "categories_preset_title_inner_carousel": {
+          "name": "Catégories / Titre intérieur prédéfini / Carrousel"
+        },
+        "categories_preset_title_inner_rectangular_carousel": {
+          "name": "Catégories / preset Titre intérieur (rectangulaire) / Carrousel"
+        },
+        "categories_preset_title_inner_rectangular_fluid_carousel": {
+          "name": "Catégories / préréglage Titre intérieur (rectangulaire) fluide / Carrousel"
+        },
+        "categories_preset_title_under_circle_8_in_row": {
+          "name": "Catégories / titre prédéfini sous (cercle, 8 en rangée)"
+        },
+        "categories_preset_title_inner_shaped": {
+          "name": "Catégories / préréglage Titre intérieur (en forme)"
+        },
+        "categories_preset_title_inner_shaped_carousel": {
+          "name": "Catégories / Titre prédéfini intérieur (en forme) / Carrousel"
+        }
+      }
+    },
+    "index-chart": {
+      "name": "Graphiques d'informations",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        }
+      },
+      "blocks": {
+        "chart": {
+          "name": "Graphique"
+        },
+        "chart-custom": {
+          "name": "Graphique personnalisé"
+        }
+      },
+      "presets": {
+        "info_charts": {
+          "name": "Infos : Graphiques"
+        }
+      }
+    },
+    "index-contact": {
+      "name": "Contact",
+      "blocks": {
+        "form": {
+          "name": "Formulaire"
+        },
+        "map": {
+          "name": "Carte",
+          "settings": {
+            "content": {
+              "social_media_icons": {
+                "content": "Icônes de médias sociaux",
+                "info": "Pour afficher vos comptes de médias sociaux, liez-les dans les paramètres de votre thème."
+              },
+              "map": "Carte"
+            }
+          }
+        },
+        "info": {
+          "name": "Info"
+        }
+      },
+      "presets": {
+        "contact_form_constructor": {
+          "name": "Formulaire de contact / constructeur"
+        },
+        "contact_form_preset_1_feedback_form_map": {
+          "name": "Formulaire de contact / préréglage 1 Formulaire de commentaires + Carte"
+        },
+        "contact_form_preset_2_map_feedback_form": {
+          "name": "Formulaire de contact / carte prédéfinie 2 + formulaire de commentaires"
+        },
+        "contact_form_preset_3_only_feedback_form": {
+          "name": "Formulaire de contact / préréglage 3 uniquement Formulaire de commentaires"
+        },
+        "contact_form_preset_4_only_map": {
+          "name": "Formulaire de contact / preset 4 Only Map"
+        }
+      },
+      "settings": {
+        "content": {
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        }
+      }
+    },
+    "index-faq": {
+      "name": "FAQ",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION"
+        },
+        "collapsible_tabs": {
+          "label": "Réponses pliables"
+        },
+        "collapsible_tabs_style": {
+          "label": "Style de réponses pliables",
+          "options": {
+            "default": "Défaut",
+            "bg": "Arrière-plan"
+          }
+        }
+      },
+      "blocks": {
+        "qa": {
+          "name": "Question Réponse"
+        }
+      },
+      "presets": {
+        "faq_constructor": {
+          "name": "FAQ / constructeur"
+        },
+        "faq_preset_1_classic_tabbed": {
+          "name": "Faq / préréglage 1 onglet Classique"
+        },
+        "faq_preset_2_full_list": {
+          "name": "Faq / preset 2 Liste complète"
+        },
+        "faq_preset_3_alternate": {
+          "name": "Faq / Preset 3 Alternative"
+        },
+        "faq_preset_4_modern_tabbed": {
+          "name": "Faq / préréglage 4 onglet Moderne"
+        },
+        "faq_preset_5_modern_full_list": {
+          "name": "Faq / preset 5 Liste complète moderne"
+        },
+        "faq_preset_2_full_list_collapsible": {
+          "name": "Faq / preset 2 Liste complète - Pliable"
+        },
+        "faq_preset_6_tabbed_list_collapsible_style_2": {
+          "name": "Faq / Preset 6 Liste à onglets - Style pliable 2"
+        }
+      }
+    },
+    "index-featured-product": {
+      "name": "Produit unique",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "captions_colorization_instead_of_default_banners_colorization_from_theme_setting": "Colorisation des légendes. Au lieu de la colorisation des bannières par défaut depuis Paramètres du thème / Couleurs - Bannières",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        },
+        "color_title": {
+          "label": "Titre du produit"
+        },
+        "color_subtitle": {
+          "label": "Sous-titre du produit"
+        },
+        "color_stars": {
+          "label": "Étoiles du produit"
+        },
+        "image_aspect_ratio": {
+          "label": "Format d'image du média"
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Image"
+        }
+      },
+      "presets": {
+        "product_single_constructor": {
+          "name": "Produit unique / constructeur"
+        },
+        "product_single_preset_1_central_image_toys_ex": {
+          "name": "Produit unique / préréglé 1 image centrale (jouets ex.)"
+        },
+        "product_single_preset_1_central_image_reversed_toys_ex": {
+          "name": "Produit unique / preset 1 Image centrale inversée (Toys ex.)"
+        },
+        "product_single_preset_2_side_image_bags_ex": {
+          "name": "Produit unique / préréglé 2 Image latérale (sacs ex.)"
+        },
+        "product_single_preset_2_side_image_reversed_bags_ex": {
+          "name": "Produit unique / préréglé 2 Image latérale inversée (Sacs ex.)"
+        }
+      }
+    },
+    "index-gallery": {
+      "name": "Galerie",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        },
+        "ticker_mode": {
+          "label": "Mode téléscripteur",
+          "info": "Ne s'allumera que s'il y a plus de 5 photos"
+        },
+        "images_auto_height": {
+          "label": "Hauteur automatique des images",
+          "info": "Utile si les images ont des dimensions différentes."
+        },
+        "images_auto_height_padding": {
+          "label": "Rapport hauteur/largeur pour la hauteur des images"
+        },
+        "ticker_mode_size": {
+          "label": "Taille de l'image du téléscripteur",
+          "options": {
+            "sm": "Petit",
+            "md": "Milieu",
+            "lg": "Grand"
+          }
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Image"
+        }
+      },
+      "presets": {
+        "gallery": {
+          "name": "Galerie"
+        },
+        "gallery_ticker": {
+          "name": "Galerie - Ticker"
+        },
+        "gallery_ticker_small": {
+          "name": "Galerie - Ticker - Petit"
+        }
+      }
+    },
+    "index-icons": {
+      "name": "Icônes",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        },
+        "heading_alignment": {
+          "label": "Alignement de cap",
+          "options": {
+            "left": "Gauche",
+            "center": "Centre"
+          }
+        },
+        "heading": {
+          "label": "Titre"
+        },
+        "subtitle": {
+          "label": "Sous-titre"
+        },
+        "per_view": {
+          "label": "Icônes par ligne sur le bureau",
+          "info": "Les colonnes spécifiées par ligne peuvent différer de l'ensemble par ligne, car cette section utilise une grille intelligente pour une disposition optimale des colonnes en lignes et pour une meilleure vue.",
+          "options": {
+            "2": "2",
+            "3": "3",
+            "4": "4",
+            "5": "5"
+          }
+        },
+        "per_view_mobile": {
+          "label": "Icônes par ligne sur mobile",
+          "options": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      },
+      "blocks": {
+        "icon": {
+          "name": "icône",
+          "settings": {
+            "only_image": {
+              "label": "Afficher uniquement l'image"
+            }
+          }
+        }
+      },
+      "presets": {
+        "icons_constructor": {
+          "name": "Icônes / constructeur"
+        },
+        "icons_preset_1_horizontal": {
+          "name": "Icônes / préréglage 1 Horizontal"
+        },
+        "icons_preset_2_vertical": {
+          "name": "Icônes / preset 2 Vertical"
+        },
+        "icons_preset_1_horizontal_style_2": {
+          "name": "Icônes / préréglage 1 Style horizontal 2"
+        },
+        "icons_preset_1_horizontal_with_background": {
+          "name": "Icônes / preset 1 Horizontal avec arrière-plan"
+        },
+        "icons_preset_2_vertical_with_background": {
+          "name": "Icônes / preset 2 Vertical avec arrière-plan"
+        },
+        "icons_preset_3_vertical_bordered": {
+          "name": "Icônes / préréglage 3 Bordure verticale"
+        },
+        "icons_preset_4_vertical_partly_backgrounded": {
+          "name": "Icônes / préréglage 4 Vertical partiellement arrière-plan"
+        },
+        "icons_preset_4_horizontal_partly_backgrounded": {
+          "name": "Icônes / préréglage 4 Horizontal partiellement avec arrière-plan"
+        },
+        "icons_preset_4_horizontal_partly_backgrounded_tshirts": {
+          "name": "Icônes / préréglage 4 Horizontal partiellement sur fond - T-shirts"
+        }
+      }
+    },
+    "index-image-bg-text": {
+      "name": "Image pleine largeur avec texte",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_general": "SECTION GÉNÉRALE"
+        }
+      },
+      "presets": {
+        "text_with_image_preset_cars_in_footer": {
+          "name": "Texte avec image / voitures prédéfinies dans le pied de page"
+        },
+        "text_with_image_preset_cars_in_header": {
+          "name": "Texte avec image / voitures prédéfinies dans l'en-tête"
+        }
+      }
+    },
+    "index-instagram": {
+      "name": "Instagram",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        },
+        "layout": {
+          "options": {
+            "square_grid_3": "Grille de carrés 3"
+          }
+        }
+      },
+      "blocks": {
+        "photo": {
+          "name": "photo"
+        }
+      },
+      "presets": {
+        "instagram_constructor": {
+          "name": "Instagram / constructeur"
+        },
+        "instagram_preset_1_grid_of_circles": {
+          "name": "Instagram / preset 1 Grille de cercles"
+        },
+        "instagram_preset_2_grid_of_squares": {
+          "name": "Instagram / preset 2 Grille de carrés"
+        },
+        "instagram_preset_3_grid_of_squares": {
+          "name": "Instagram / preset 3 Grille de carrés"
+        },
+        "instagram_preset_4_carousel_of_squares": {
+          "name": "Instagram / preset 4 Carrousel de carrés"
+        },
+        "instagram_preset_5_grid_of_squares_mixed": {
+          "name": "Instagram / preset 5 Grille de carrés Mixte"
+        }
+      }
+    },
+    "index-lookbook": {
+      "name": "Lookbook",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "button": "Bouton",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        },
+        "per_row": {
+          "options": {
+            "1": "1"
+          }
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "image",
+          "settings": {
+            "content": {
+              "product_1": "Produit 1",
+              "product_2": "Produit 2",
+              "product_3": "Produit 3",
+              "product_4": "Produit 4",
+              "product_5": "Produit 5"
+            }
+          }
+        }
+      },
+      "presets": {
+        "lookbook_constructor": {
+          "name": "Lookbook / constructeur"
+        },
+        "lookbook_preset_1_fullwidth_3_x1": {
+          "name": "Lookbook / préréglage 1 Pleine largeur 3x1"
+        },
+        "lookbook_preset_2_boxed_2_x2": {
+          "name": "Lookbook / preset 2 Coffret 2x2"
+        },
+        "lookbook_preset_3_boxed_3_x1": {
+          "name": "Lookbook / preset 3 Boxed 3x1"
+        },
+        "lookbook_preset_4_fullwidth_4_x2_no_space": {
+          "name": "Lookbook / preset 4 Fullwidth 4x2 sans espace"
+        }
+      }
+    },
+    "index-product-carousel-tabs": {
+      "name": "Carrousel de produits à onglets",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        }
+      },
+      "blocks": {
+        "tab": {
+          "name": "languette"
+        }
+      },
+      "presets": {
+        "products_carousel_tabbed": {
+          "name": "Carrousel de produits à onglets"
+        }
+      }
+    },
+    "index-product-carousel": {
+      "name": "Carrousel de produits",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "banner": "Bannière",
+          "background": {
+            "content": "Arrière plan",
+            "info": "désactive le mode fluide"
+          },
+          "section_width": "LARGEUR DE SECTION",
+          "button": {
+            "content": "Bouton",
+            "info": "uniquement si la mise en page de l'en-tête est définie sur \"Gauche\" ou si la bannière du carrousel est cochée"
+          },
+          "advanced": "Avancé",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE",
+          "if_wide_layout_with_banner": "Si mise en page large avec bannière"
+        },
+        "compact": {
+          "label": "Mode compact Si 1 diapositive par vue"
+        },
+        "reverse": {
+          "label": "Mode inversé Si 1 diapositive par vue"
+        },
+        "placeholder": {
+          "label": "Afficher l'espace réservé si l'image est absente"
+        },
+        "hide_on_mobile": {
+          "label": "Masquer sur mobile"
+        },
+        "banner_position": {
+          "label": "Position de la bannière",
+          "options": {
+            "flex-row-reverse": "Droite",
+            "flex-row": "Gauche"
+          }
+        },
+        "banner_text_decor": {
+          "label": "Décoration des légendes",
+          "info": "Appliquer un trait au titre et une ombre au sous-titre"
+        },
+        "image_bg": {
+          "label": "Fond de bloc intérieur"
+        },
+        "pagination_invert_color": {
+          "label": "Inverser la couleur de la pagination"
+        }
+      },
+      "presets": {
+        "products_carousel_constructor": {
+          "name": "Carrousel de produits / constructeur"
+        },
+        "products_carousel_preset_1_default": {
+          "name": "Carrousel de produits / Preset 1 Par défaut"
+        },
+        "products_carousel_preset_2_small_banner": {
+          "name": "Carrousel de produits / preset 2 Petite bannière"
+        },
+        "products_carousel_preset_3_wide_banner": {
+          "name": "Carrousel de produits / Preset 3 Bannière large"
+        },
+        "products_carousel_preset_4_countdown": {
+          "name": "Carrousel de produits / preset 4 Compte à rebours"
+        },
+        "products_carousel_preset_5_compact_heading": {
+          "name": "Carrousel de produits / preset 5 Rubrique compacte"
+        },
+        "products_carousel_preset_6_single_product": {
+          "name": "Carrousel de produits / preset 6 Produit unique"
+        }
+      }
+    },
+    "index-product-grid": {
+      "name": "Grille des produits",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "banner": "Bannière",
+          "button": "Bouton",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        },
+        "layout": {
+          "options": {
+            "fixed_banner_reversed": "Bannière fixe - inversée"
+          }
+        },
+        "mini_horizontal_banner_reversed": {
+          "label": "Inversé pour « Mini horizontal avec bannière »"
+        }
+      },
+      "presets": {
+        "products_grid_constructor": {
+          "name": "Grille produits / constructeur"
+        },
+        "products_grid_preset_default": {
+          "name": "Grille de produits / préréglage Par défaut"
+        },
+        "products_grid_preset_1_fullwidth_carousel_of_grids": {
+          "name": "Produits grille / preset 1 Carrousel pleine largeur de grilles"
+        },
+        "products_grid_preset_2_mini": {
+          "name": "Grille de produits / preset 2 Mini"
+        },
+        "products_carousel_preset_6_carousel_2_x1_with_wide_card": {
+          "name": "Carrousel de produits / preset 6 Carrousel 2x1 avec carte large"
+        },
+        "products_grid_preset_3_mini_with_banner": {
+          "name": "Grille de produits / preset 3 Mini avec bandeau"
+        },
+        "products_grid_preset_4_default_with_banner": {
+          "name": "Grille produits / preset 4 Par défaut avec bandeau"
+        },
+        "products_grid_preset_5_default_with_banner_reversed": {
+          "name": "Grille de produits / preset 5 Par défaut avec bandeau - Inversé"
+        }
+      }
+    },
+    "index-quote-image": {
+      "name": "Info : Citation + Image",
+      "settings": {
+        "content": {
+          "content": "Contenu",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        }
+      },
+      "presets": {
+        "info_quote_image": {
+          "name": "Info : Citation + Image"
+        }
+      }
+    },
+    "index-recently-viewed-items": {
+      "name": "Articles consultés récemment",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        }
+      },
+      "presets": {
+        "recently_viewed_items": {
+          "name": "Articles consultés récemment"
+        }
+      }
+    },
+    "index-reviews": {
+      "name": "Avis sur les produits",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "button": "Bouton",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        },
+        "masonry": {
+          "label": "Grille de maçonnerie",
+          "info": "non recommandé si les sections ajax sont activées"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "examen"
+        }
+      },
+      "presets": {
+        "product_reviews_constructor": {
+          "name": "Avis produits / constructeur"
+        },
+        "product_reviews_preset_toys": {
+          "name": "Avis sur les produits / jouets prédéfinis"
+        }
+      }
+    },
+    "index-testimonials": {
+      "name": "Témoignages de magasins",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "banner": {
+            "content": "Bannière",
+            "info": "pour la mise en page Carrousel avec bannière"
+          },
+          "button": {
+            "content": "Bouton",
+            "info": "pour la mise en page Carrousel avec bannière"
+          },
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "examen"
+        }
+      },
+      "presets": {
+        "store_testimonials_constructor": {
+          "name": "Témoignages magasin / constructeur"
+        },
+        "store_testimonials_preset_1_carousel": {
+          "name": "Témoignages de magasin / préréglage 1 Carrousel"
+        },
+        "store_testimonials_preset_2_carousel_with_banner": {
+          "name": "Témoignages de magasin / preset 2 Carrousel avec bannière"
+        }
+      }
+    },
+    "index-text-social-media": {
+      "name": "Infos : SMS + Réseaux sociaux",
+      "blocks": {
+        "text": {
+          "name": "Texte"
+        },
+        "social-media": {
+          "name": "Des médias sociaux",
+          "settings": {
+            "content": {
+              "social_media_icons": {
+                "content": "Icônes de médias sociaux",
+                "info": "Pour afficher vos comptes de médias sociaux, liez-les dans les paramètres de votre thème."
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "social_icons_with_text": {
+          "name": "Icônes sociales avec texte"
+        }
+      },
+      "settings": {
+        "content": {
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        }
+      }
+    },
+    "index-video": {
+      "name": "Vidéo",
+      "settings": {
+        "content": {
+          "layout_general": "Disposition générale",
+          "content": "Contenu",
+          "shopify_hosted_video": "VIDÉO HÉBERGÉE PAR SHOPIFY",
+          "or_embed_video_from_url": "OU INTÉGRER LA VIDÉO À PARTIR DE L'URL",
+          "shows_when_no_shopify_hosted_video_is_selected": "S'affiche lorsqu'aucune vidéo hébergée par Shopify n'est sélectionnée.",
+          "button": "Bouton",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        }
+      },
+      "presets": {
+        "video_you_tube_player": {
+          "name": "Lecteur vidéo YouTube"
+        },
+        "video_vimeo_player": {
+          "name": "Lecteur vidéo Vimeo"
+        },
+        "video_self_hosted": {
+          "name": "Vidéo auto-hébergée"
+        }
+      }
+    },
+    "index-welcome": {
+      "name": "Texte avec image",
+      "settings": {
+        "content": {
+          "layout": "Disposition",
+          "content": "Contenu",
+          "image": "Image",
+          "background": "Arrière plan",
+          "button": "Bouton",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        },
+        "side_spaces": {
+          "label": "Espaces latéraux",
+          "info": "uniquement pour la mise en page \"Image à droite (avec revers)\""
+        },
+        "text_column_max": {
+          "label": "Limiter la largeur du contenu"
+        },
+        "text_column_max_width": {
+          "label": "La largeur de la colonne de contenu",
+          "info": "La largeur MAX de la colonne de contenu pour le bureau et la mise en page 3,4,5,6 uniquement"
+        },
+        "image_column_width": {
+          "label": "La largeur de la colonne d'image",
+          "info": "La largeur de la colonne d'image pour Desktop et Layout 3,4,5 uniquement"
+        },
+        "color_placeholder": {
+          "label": "Chargeur d'arrière-plan d'espace réservé",
+          "info": "Définir la couleur principale de l'image (adoucit visuellement l'apparence de l'image)"
+        },
+        "description_aligment": {
+          "label": "Alignement du texte",
+          "info": "ne fonctionne pas avec toutes les mises en page",
+          "options": {
+            "start": "Commencer",
+            "center": "Centre",
+            "end": "Droite"
+          }
+        },
+        "layout": {
+          "options": {
+            "layout_6": "Texte dans le cloud"
+          }
+        },
+        "image_bg": {
+          "label": "Image de fond"
+        }
+      },
+      "presets": {
+        "text_with_image_constructor": {
+          "name": "Texte avec image / constructeur"
+        },
+        "text_with_image_preset_shoes": {
+          "name": "Texte avec image / chaussures prédéfinies"
+        },
+        "text_with_image_preset_toys": {
+          "name": "Texte avec image / jouets prédéfinis"
+        },
+        "text_with_image_preset_image_on_the_left": {
+          "name": "Texte avec image / image prédéfinie à gauche"
+        },
+        "text_with_image_preset_pets": {
+          "name": "Texte avec image / animaux prédéfinis"
+        },
+        "text_with_image_preset_image_on_the_right": {
+          "name": "Texte avec image / image prédéfinie à droite"
+        },
+        "text_with_image_preset_image_on_the_right_no_spaces": {
+          "name": "Texte avec image / image prédéfinie à droite (sans espaces)"
+        },
+        "text_inside_the_cloud_preset_sweets": {
+          "name": "Texte dans le cloud / Bonbons prédéfinis"
+        }
+      }
+    },
+    "main-404": {
+      "name": "404",
+      "settings": {
+        "content": {
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION"
+        }
+      }
+    },
+    "main-article": {
+      "name": "Article principal du blog",
+      "blocks": {
+        "featured_image": {
+          "name": "L'image sélectionnée"
+        },
+        "title": {
+          "name": "Titre"
+        },
+        "content": {
+          "name": "Contenu"
+        },
+        "share": {
+          "name": "Partager",
+          "settings": {
+            "content": {
+              "if_you_include_a_link_in_social_media_posts_the_page_s_featured_image_will_be_sh": "Si vous incluez un lien dans les publications sur les réseaux sociaux, l'image sélectionnée de la page sera affichée comme image d'aperçu. [En savoir plus](https://help.shopify.com/manual/online-store/images/showing-social-media-thumbnail-images).",
+              "a_store_title_and_description_are_included_with_the_preview_image_learn_more_htt": "Un titre et une description du magasin sont inclus avec l'image d'aperçu. [En savoir plus](https://help.shopify.com/manual/promoting-marketing/seo/adding-keywords#set-a-title-and-description-for-your-online-store)."
+            }
+          }
+        },
+        "featured_post": {
+          "name": "Après sélectionnée"
+        }
+      },
+      "settings": {
+        "content": {
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION"
+        }
+      }
+    },
+    "main-blog": {
+      "name": "Blogue principal",
+      "settings": {
+        "content": {
+          "blog_post_card": "Carte postale de blog",
+          "change_excerpts_by_editing_your_blog_posts_learn_more_https_help_shopify_com_man": "Modifiez les extraits en modifiant les articles de votre blog. [En savoir plus](https://help.shopify.com/manual/online-store/blogs/writing-blogs#display-an-excerpt-from-a-blog-post)",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION"
+        }
+      },
+      "blocks": {
+        "tags": {
+          "name": "Filtrer les balises",
+          "settings": {
+            "content": {
+              "tags_filter": {
+                "content": "Filtrer les balises",
+                "info": "Affiche toutes les balises de tous les articles d'un blog"
+              }
+            }
+          }
+        },
+        "featured_posts": {
+          "name": "Postes en vedette"
+        },
+        "featured_products": {
+          "name": "Produits phares"
+        }
+      }
+    },
+    "main-cart-items": {
+      "name": "Articles",
+      "settings": {
+        "content": {
+          "general": "Général",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION"
+        }
+      },
+      "blocks": {
+        "subtotal": {
+          "name": "Prix du sous-total"
+        },
+        "buttons": {
+          "name": "Bouton de paiement"
+        }
+      }
+    },
+    "main-collection-product-grid": {
+      "name": "Collection principale",
+      "settings": {
+        "content": {
+          "general": "Général",
+          "products_per_page_option_is_located_in_theme_settings_collection_page": "L'option Produits par page se trouve dans la page Paramètres du thème / Collection",
+          "layout": "Mise en page",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION"
+        }
+      }
+    },
+    "main-page": {
+      "name": "Page",
+      "settings": {
+        "content": {
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION"
+        }
+      }
+    },
+    "main-password": {
+      "name": "Mot de passe",
+      "blocks": {
+        "heading": {
+          "name": "Titre"
+        },
+        "paragraph": {
+          "name": "Paragraphe"
+        },
+        "email_form": {
+          "name": "Formulaire de courrier électronique",
+          "settings": {
+            "content": {
+              "each_email_subscription_creates_a_customer_account_learn_more_https_help_shopify": "Chaque abonnement par e-mail crée un compte client. [En savoir plus](https://help.shopify.com/en/manual/customers)"
+            }
+          }
+        }
+      }
+    },
+    "main-product": {
+      "name": "Produit principal",
+      "blocks": {
+        "meta": {
+          "name": "Méta",
+          "settings": {
+            "content": {
+              "layout": "Disposition",
+              "general": "Général"
+            }
+          }
+        },
+        "meta_extended": {
+          "name": "Méta étendu",
+          "settings": {
+            "content": {
+              "layout": "Disposition",
+              "general": "Général"
+            }
+          }
+        },
+        "divider": {
+          "name": "Séparateur de ligne",
+          "settings": {
+            "content": {
+              "layout": "Disposition"
+            }
+          }
+        },
+        "wish_free_ship": {
+          "name": "Liste de souhaits + Livraison gratuite",
+          "settings": {
+            "content": {
+              "layout": "Disposition",
+              "general": "Général"
+            }
+          }
+        },
+        "short_description": {
+          "name": "brève description",
+          "settings": {
+            "content": {
+              "layout": "Disposition"
+            }
+          }
+        },
+        "text": {
+          "name": "Texte",
+          "settings": {
+            "content": {
+              "layout": "Disposition",
+              "general": "Général"
+            }
+          }
+        },
+        "title": {
+          "name": "Titre",
+          "settings": {
+            "content": {
+              "layout": "Disposition"
+            }
+          }
+        },
+        "price": {
+          "name": "Prix",
+          "settings": {
+            "content": {
+              "layout": "Disposition"
+            },
+            "product_page_price_tax_included": {
+              "label": "Afficher les taxes incluses ou la politique d'expédition"
+            }
+          }
+        },
+        "variant_picker": {
+          "name": "Sélecteur de variante",
+          "settings": {
+            "content": {
+              "layout": "Disposition",
+              "general": "Général",
+              "if_selected_button": "-> si sélectionné 'Bouton' :",
+              "if_checked_use_product_variants_images": "->-> Si coché 'Utiliser les images des variantes du produit'"
+            }
+          }
+        },
+        "fbt": {
+          "name": "Articles fréquemment achetés",
+          "settings": {
+            "content": {
+              "layout": "Disposition",
+              "the_same_as_complementary_products_or_pairs_with_products": "Identique aux « Produits complémentaires » ou aux « Paire avec des produits »",
+              "click_save_and_open_frontend_view_of_the_store_to_see_the_widget_is_not_visible_": "!! Cliquez sur Enregistrer et ouvrez la vue frontale de la boutique pour voir le widget (n'est pas visible en mode éditeur).",
+              "other_settings_you_can_find_in_theme_settings_frequently_bought_together": "Autres paramètres que vous pouvez trouver dans Paramètres du thème / Fréquemment achetés ensemble"
+            }
+          }
+        },
+        "buy_buttons": {
+          "name": "Acheter des boutons",
+          "settings": {
+            "content": {
+              "layout": "Disposition",
+              "general": "Général",
+              "add_to_cart_button": "Bouton Ajouter au panier"
+            },
+            "wishlist": {
+              "label": "Afficher la liste de souhaits"
+            },
+            "add_to_cart_ajax": {
+              "label": "Ajax ajouter au panier",
+              "info": "décochez si vous devez accéder immédiatement à la page du panier"
+            },
+            "checkout_agreement": {
+              "label": "J'accepte les politiques du magasin"
+            }
+          }
+        },
+        "description": {
+          "name": "La description",
+          "settings": {
+            "content": {
+              "layout": "Disposition",
+              "general": "Général"
+            }
+          }
+        },
+        "share": {
+          "name": "Partager",
+          "settings": {
+            "content": {
+              "layout": "Disposition",
+              "general": "Général",
+              "if_you_include_a_link_in_social_media_posts_the_page_s_featured_image_will_be_sh": "Si vous incluez un lien dans les publications sur les réseaux sociaux, l'image sélectionnée de la page sera affichée comme image d'aperçu. [En savoir plus](https://help.shopify.com/manual/online-store/images/showing-social-media-thumbnail-images)",
+              "a_store_title_and_description_are_included_with_the_preview_image_learn_more_htt": "Un titre et une description du magasin sont inclus avec l'image d'aperçu. [En savoir plus](https://help.shopify.com/manual/promoting-marketing/seo/adding-keywords#set-a-title-and-description-for-your-online-store)"
+            }
+          }
+        },
+        "custom_liquid": {
+          "name": "Liquide personnalisé",
+          "settings": {
+            "content": {
+              "layout": "Disposition",
+              "general": "Général"
+            }
+          }
+        },
+        "image": {
+          "name": "Paiement sécurisé garanti",
+          "settings": {
+            "content": {
+              "layout": "Disposition",
+              "general": "Général"
+            },
+            "payment_image": {
+              "label": "Téléchargement manuel de la liste des paiements",
+              "info": "au lieu des paiements automatiques de Shopify"
+            }
+          }
+        },
+        "collapsible_tab_apps": {
+          "name": "Onglet réductible pour les applications",
+          "settings": {
+            "content": {
+              "layout": "Disposition",
+              "general": "Général",
+              "if_you_add_this_tab_then_all_apps_will_be_gathered_in_the_one_tab": "Si vous ajoutez cet onglet, toutes les applications seront rassemblées dans un seul onglet"
+            }
+          }
+        },
+        "collapsible_tab": {
+          "name": "Onglet pliable",
+          "settings": {
+            "content": {
+              "layout": "Disposition",
+              "general": "Général"
+            }
+          }
+        },
+        "ask_about_the_product": {
+          "name": "Renseignez-vous sur le produit",
+          "settings": {
+            "content": {
+              "layout": "Disposition",
+              "general": "Général"
+            }
+          }
+        },
+        "popup": {
+          "name": "Apparaitre",
+          "settings": {
+            "content": {
+              "layout": "Disposition",
+              "general": "Général"
+            }
+          }
+        },
+        "rating": {
+          "name": "Évaluation du produit",
+          "settings": {
+            "content": {
+              "layout": "Disposition",
+              "general": "Général",
+              "to_display_a_rating_add_a_product_rating_app_learn_more_https_help_shopify_com_m": "Pour afficher une note, ajoutez une application de note de produit. [En savoir plus](https://help.shopify.com/manual/online-store/themes/theme-structure/page-types#product-rating-block)"
+            }
+          }
+        },
+        "html": {
+          "name": "HTML personnalisé",
+          "settings": {
+            "content": {
+              "general": "Général",
+              "you_can_fill_both_fields_and_html_outputs_one_after_another": "Vous pouvez remplir les champs et les sorties html l'un après l'autre"
+            }
+          }
+        },
+        "icons": {
+          "name": "Informations sur les icônes",
+          "settings": {
+            "content": {
+              "general": "Général",
+              "icon_1": "Icône 1",
+              "icon_2": "Icône 2",
+              "icon_3": "Icône 3",
+              "icon_4": "Icône 4"
+            },
+            "only_image_1": {
+              "label": "Afficher uniquement l'image"
+            },
+            "only_image_2": {
+              "label": "Afficher uniquement l'image"
+            },
+            "only_image_3": {
+              "label": "Afficher uniquement l'image"
+            },
+            "only_image_4": {
+              "label": "Afficher uniquement l'image"
+            }
+          }
+        }
+      },
+      "settings": {
+        "content": {
+          "general": "Général",
+          "media": {
+            "content": "Médias",
+            "info": "En savoir plus sur les [types de supports.](https://help.shopify.com/manual/products/product-media)"
+          },
+          "social_media_icons": {
+            "content": "Icônes de médias sociaux",
+            "info": "Pour afficher vos comptes de médias sociaux, liez-les dans les paramètres de votre thème."
+          },
+          "sticky_add_to_cart": "Collant ajouter au panier",
+          "set_it_up_in_theme_settings_product_page": "Configurez-le dans les paramètres du thème / la page produit",
+          "availability": "Disponibilité",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION"
+        },
+        "inner_tabs_to_horizontal": {
+          "label": "Transformez les onglets intérieurs collabables en un style horizontal classique"
+        },
+        "thumbs_cover": {
+          "label": "Mode couverture des pouces"
+        },
+        "color_title": {
+          "label": "Couleur du nom du produit",
+          "info": "prêt à remplacer la colorisation globale"
+        },
+        "color_price_regular": {
+          "label": "Couleur à prix régulier",
+          "info": "prêt à remplacer la colorisation globale"
+        },
+        "color_price_old": {
+          "label": "Couleur de l'ancien prix",
+          "info": "prêt à remplacer la colorisation globale"
+        }
+      }
+    },
+    "main-search": {
+      "name": "Résultats de recherche",
+      "settings": {
+        "content": {
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION"
+        }
+      }
+    },
+    "megamenu": {
+      "name": "Menus déroulants de navigation",
+      "blocks": {
+        "megamenu": {
+          "name": "Liste déroulante des éléments de navigation",
+          "settings": {
+            "content": {
+              "if_selected_boxed": {
+                "content": "-> si sélectionné 'En boîte'",
+                "info": "La mise en page en boîte montre 3 colonnes de liens + 1 bannière + carrousel de marques"
+              },
+              "banner": "Bannière",
+              "brands": "Marques",
+              "if_selected_fullwidth": {
+                "content": "-> si sélectionné 'Pleine largeur'",
+                "info": "La mise en page pleine largeur affiche 4 colonnes de liens + 2 bannières"
+              },
+              "banner_1": "Bannière 1",
+              "banner_2": "Bannière 2",
+              "if_selected_only_column_links": {
+                "content": "-> si sélectionné 'Liens de colonne uniquement'",
+                "info": "toute la navigation des deuxième et troisième niveaux s'affiche automatiquement"
+              },
+              "if_selected_popup": {
+                "content": "-> si sélectionné 'Popup'",
+                "info": "Affiche la navigation sélectionnée sous forme de carte"
+              },
+              "popup_settings_are_in_the_theme_settings_catalog_popup": "Les paramètres de popup sont dans les paramètres du thème / CATALOG POPUP"
+            }
+          }
+        }
+      }
+    },
+    "predictive-search": {
+      "name": "recherche prédictive"
+    },
+    "product-recommendations": {
+      "name": "Recommandations de produits",
+      "settings": {
+        "content": {
+          "general": "Général",
+          "dynamic_recommendations_use_order_and_product_information_to_change_and_improve_": "Les recommandations dynamiques utilisent les informations sur les commandes et les produits pour changer et s'améliorer au fil du temps. [En savoir plus](https://help.shopify.com/themes/development/recommended-products)",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION"
+        }
+      }
+    },
+    "product-related": {
+      "name": "Produits connexes",
+      "settings": {
+        "content": {
+          "general": "Général",
+          "products_limit_and_infinite_mode_you_can_disable_enable_in_theme_settings_produc": "Limite de produits et mode infini que vous pouvez désactiver/activer dans les paramètres du thème/page produit",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION"
+        }
+      }
+    },
+    "promo-products": {
+      "name": "Produits promotionnels",
+      "settings": {
+        "content": {
+          "truncate_title": "Tronquer le titre"
+        },
+        "product_title_truncate": {
+          "label": "après:",
+          "info": "des lettres"
+        }
+      }
+    },
+    "index-negative-space": {
+      "name": "Espace négatif pour le pied de page",
+      "settings": {
+        "content": {
+          "the_section_is_needed_in_order_to_glue_the_last_section_and_the_footer_it_is_rec": "La section est nécessaire pour coller la dernière section et le pied de page. Il est recommandé d'utiliser uniquement la dernière section dans l'ordre.",
+          "section_margin": "MARGE DE SECTION"
+        },
+        "spacing_sections": {
+          "label": "Espace vertical au-dessus de la section sur le bureau"
+        },
+        "spacing_sections_mobile": {
+          "label": "Espace vertical au dessus de la section sur Mobile"
+        },
+        "use_global_desktop_space": {
+          "label": "Utiliser l'espace global sur le bureau",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "use_global_mobile_space": {
+          "label": "Utiliser l'espace mondial sur mobile",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        }
+      },
+      "presets": {
+        "negative_space_for_footer": {
+          "name": "Espace négatif pour le pied de page"
+        },
+        "negative_space": {
+          "name": "Espace négatif"
+        }
+      }
+    },
+    "index-heading": {
+      "name": "Rubrique H1-H2 pour le référencement",
+      "settings": {
+        "content": {
+          "text": "Texte",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_general": "SECTION GÉNÉRALE"
+        }
+      },
+      "presets": {
+        "heading_h_1_h_2_for_seo": {
+          "name": "Rubrique H1-H2 pour le référencement"
+        }
+      }
+    },
+    "index-ticker": {
+      "name": "Téléscripteur",
+      "presets": {
+        "ticker": {
+          "name": "Téléscripteur"
+        },
+        "ticker_double": {
+          "name": "Téléscripteur - Double"
+        },
+        "ticker_large": {
+          "name": "Ticker - Grand"
+        },
+        "ticker_large_countdown": {
+          "name": "Ticker - Grand + Compte à rebours"
+        }
+      },
+      "settings": {
+        "text_2": {
+          "label": "Texte téléscripteur 2"
+        },
+        "megaphone": {
+          "label": "Afficher le mégaphone"
+        },
+        "under_slider": {
+          "info": "Le diaporama doit être en pleine hauteur et en premier dans l'ordre, la section Icônes doit être la deuxième dans l'ordre. Uniquement pour une ligne de téléscripteur simple (pas double)"
+        },
+        "content": {
+          "section_margin": "MARGE DE SECTION",
+          "section_general": "SECTION GÉNÉRALE",
+          "layout": "Mise en page",
+          "if_large_ticker_text": "SI TEXTE DE TICKER EN GROS",
+          "button": {
+            "content": "Bouton",
+            "info": "uniquement si la disposition du titre est définie sur \"Gauche\" ou si la bannière du carrousel est cochée"
+          },
+          "background": "Arrière-plan",
+          "section_background": "CONTEXTE DE LA SECTION"
+        },
+        "layout": {
+          "label": "Sélectionnez une variante de conception pour une seule ligne de texte de ticker",
+          "options": {
+            "default": "Défaut",
+            "large": "Grand"
+          }
+        },
+        "color_text": {
+          "label": "Couleur du « texte du ticker »"
+        },
+        "countdown": {
+          "label": "Afficher le compte à rebours"
+        },
+        "countdown_text": {
+          "label": "Description du compte à rebours"
+        },
+        "color_countdown_text": {
+          "label": "Couleur « Description du compte à rebours »"
+        },
+        "image_bg": {
+          "label": "Arrière-plan",
+          "info": "définir vide si vous souhaitez utiliser « Préréglage d'arrière-plan »"
+        },
+        "color_text2": {
+          "label": "Couleur du « Texte du ticker 2 »"
+        },
+        "spacing_padding_sections": {
+          "label": "Rembourrage intérieur vertical sur le bureau"
+        },
+        "use_global_desktop_space_padding": {
+          "label": "Utiliser le remplissage interne global sur le bureau",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "spacing_padding_sections_mobile": {
+          "label": "Rembourrage intérieur vertical sur mobile"
+        },
+        "use_global_mobile_space_padding": {
+          "label": "Utiliser le remplissage interne global sur mobile",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        }
+      }
+    },
+    "index-chart-grid": {
+      "name": "Liste des fonctionnalités",
+      "settings": {
+        "content": {
+          "section_width": "LARGEUR DE SECTION",
+          "layout": "Mise en page",
+          "content": "Contenu",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        },
+        "spacing_sections": {
+          "label": "Espace vertical au-dessus de la section sur le bureau"
+        },
+        "use_global_desktop_space": {
+          "label": "Utiliser l'espace global sur le bureau",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "spacing_sections_mobile": {
+          "label": "Espace vertical au dessus de la section sur Mobile"
+        },
+        "use_global_mobile_space": {
+          "label": "Utiliser l'espace mondial sur mobile",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "spacing_padding_sections": {
+          "label": "Rembourrage intérieur vertical sur le bureau"
+        },
+        "use_global_desktop_space_padding": {
+          "label": "Utiliser le remplissage interne global sur le bureau",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "spacing_padding_sections_mobile": {
+          "label": "Rembourrage intérieur vertical sur mobile"
+        },
+        "use_global_mobile_space_padding": {
+          "label": "Utiliser le remplissage interne global sur mobile",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "heading_alignment": {
+          "label": "Alignement de cap",
+          "options": {
+            "left": "Gauche",
+            "center": "Centre"
+          }
+        },
+        "heading": {
+          "label": "Titre"
+        },
+        "subtitle": {
+          "label": "Sous-titre"
+        },
+        "image": {
+          "label": "Image"
+        },
+        "layout": {
+          "label": "Mise en page",
+          "options": {
+            "grid": "Grille",
+            "circle": "Cercle",
+            "cards": "Cartes"
+          }
+        },
+        "url": {
+          "label": "Image du lien"
+        }
+      },
+      "blocks": {
+        "feature": {
+          "name": "Fonctionnalité",
+          "settings": {
+            "auto_colorization": {
+              "label": "Colorisation automatique",
+              "info": "vérifiez-le pour que la colorisation soit la même que celle des badges de couleur, ou définissez manuellement la couleur"
+            },
+            "bg": {
+              "label": "Couleur de l'arrière plan"
+            },
+            "color": {
+              "label": "Couleur du texte"
+            },
+            "number": {
+              "label": "Nombre"
+            },
+            "title": {
+              "label": "Titre"
+            },
+            "content": {
+              "only_if_grid_layout": "Uniquement si disposition en grille",
+              "only_if_circle_or_cards_layout": "Uniquement si disposition Cercle ou Cartes",
+              "only_if_cards_layout": "Seulement si disposition des cartes"
+            },
+            "bg_alt": {
+              "label": "Remplir la couleur d'arrière-plan",
+              "info": "par défaut, hérite de la couleur d'arrière-plan secondaire des paramètres du thème / Couleurs - Secondaire général"
+            },
+            "description": {
+              "label": "Description"
+            }
+          }
+        }
+      },
+      "presets": {
+        "features_list_grid": {
+          "name": "Liste des fonctionnalités - Grille"
+        },
+        "features_list_circle": {
+          "name": "Liste des fonctionnalités - Cercle"
+        },
+        "features_list_cards": {
+          "name": "Liste des fonctionnalités - Cartes"
+        }
+      }
+    },
+    "index-search": {
+      "name": "Recherche",
+      "settings": {
+        "content": {
+          "section_width": "LARGEUR DE SECTION",
+          "heading": "TITRE",
+          "subtitle": "SOUS-TITRE",
+          "search": "RECHERCHE",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur",
+          "section_general": "SECTION GÉNÉRALE"
+        },
+        "fluid_bg": {
+          "label": "Fond fluide"
+        },
+        "spacing_sections": {
+          "label": "Espace vertical au-dessus de la section sur le bureau"
+        },
+        "use_global_desktop_space": {
+          "label": "Utiliser l'espace global sur le bureau",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "spacing_sections_mobile": {
+          "label": "Espace vertical au dessus de la section sur Mobile"
+        },
+        "use_global_mobile_space": {
+          "label": "Utiliser l'espace mondial sur mobile",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "spacing_padding_sections": {
+          "label": "Rembourrage intérieur vertical sur le bureau"
+        },
+        "use_global_desktop_space_padding": {
+          "label": "Utiliser le remplissage interne global sur le bureau",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "spacing_padding_sections_mobile": {
+          "label": "Rembourrage intérieur vertical sur mobile"
+        },
+        "use_global_mobile_space_padding": {
+          "label": "Utiliser le remplissage interne global sur mobile",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "global_alignment": {
+          "label": "Alignement horizontal",
+          "options": {
+            "start": "Gauche",
+            "end": "Droite",
+            "center": "Centre"
+          }
+        },
+        "bg_color": {
+          "label": "Couleur de fond du bloc intérieur"
+        },
+        "bg_image": {
+          "label": "Image d’arrière-plan du bloc intérieur"
+        },
+        "invert_color": {
+          "label": "Inverser la couleur des sous-titres",
+          "info": "Inverser la couleur que vous pouvez définir dans Paramètres du thème / Général / Couleurs - Général"
+        },
+        "heading": {
+          "label": "Texte du titre"
+        },
+        "heading_tag": {
+          "label": "Balise de titre",
+          "options": {
+            "h1": "H1",
+            "h2": "H2",
+            "h3": "H3",
+            "h4": "H4",
+            "h5": "H5",
+            "h6": "H6",
+            "p": "p"
+          }
+        },
+        "font_heading_font_size_desktop": {
+          "label": "Taille de la police du titre sur le bureau"
+        },
+        "font_heading_font_size_mobile": {
+          "label": "Taille de police du titre mobile"
+        },
+        "font_headings_weight": {
+          "label": "Épaisseur de la police du titre",
+          "options": {
+            "300": "300",
+            "400": "400",
+            "500": "500",
+            "700": "700"
+          }
+        },
+        "font_headings_color": {
+          "label": "Couleur du titre"
+        },
+        "subtitle": {
+          "label": "Texte du sous-titre"
+        },
+        "subtitle_tag": {
+          "label": "Balise de sous-titre",
+          "options": {
+            "h1": "H1",
+            "h2": "H2",
+            "h3": "H3",
+            "h4": "H4",
+            "h5": "H5",
+            "h6": "H6",
+            "p": "p"
+          }
+        },
+        "font_subtitle_font_size_desktop": {
+          "label": "Taille de la police des sous-titres sur le bureau"
+        },
+        "font_subtitle_font_size_mobile": {
+          "label": "Taille de police des sous-titres pour mobile"
+        },
+        "font_subtitle_weight": {
+          "label": "Poids de la police des sous-titres",
+          "options": {
+            "300": "300",
+            "400": "400",
+            "500": "500",
+            "700": "700"
+          }
+        },
+        "font_subtitle_color": {
+          "label": "Couleur des sous-titres"
+        },
+        "search_width": {
+          "label": "Largeur de saisie de recherche"
+        },
+        "search_placeholder": {
+          "label": "Texte d'espace réservé"
+        },
+        "search_text_color": {
+          "label": "Couleur du texte"
+        },
+        "search_placeholder_color": {
+          "label": "Couleur de l'espace réservé"
+        },
+        "search_bg_color": {
+          "label": "Couleur de l'arrière plan"
+        },
+        "search_border_color": {
+          "label": "Couleur de la bordure"
+        },
+        "search_border_focus_color": {
+          "label": "Couleur de mise au point de la bordure"
+        },
+        "search_button_color": {
+          "label": "Couleur de l'icône"
+        },
+        "search_button_hover_color": {
+          "label": "Couleur de survol de l’icône"
+        }
+      },
+      "presets": {
+        "search_constructor": {
+          "name": "Recherche / constructeur"
+        },
+        "search_boxed_background": {
+          "name": "Recherche / Encadré + arrière-plan"
+        },
+        "search_fullwidth_with_background": {
+          "name": "Recherche / Pleine largeur avec arrière-plan"
+        },
+        "search_boxed_only_input": {
+          "name": "Recherche / Saisie encadrée uniquement"
+        }
+      }
+    },
+    "index-categories-accordion": {
+      "name": "Catégories Accordéon",
+      "settings": {
+        "content": {
+          "section_general": "SECTION GÉNÉRALE",
+          "layout": "Mise en page",
+          "content": "Contenu",
+          "autoloader": {
+            "content": "Chargeur automatique",
+            "info": "remplir les aperçus de la collection, le titre et l'URL automatiquement au lieu de manuellement (en 'Ajouter une bannière')"
+          },
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION",
+          "section_background": "CONTEXTE DE LA SECTION",
+          "section_separator": "SÉPARATEUR DE SECTIONS",
+          "top_separator": "Séparateur supérieur",
+          "bottom_separator": "Séparateur inférieur"
+        },
+        "inner_space": {
+          "label": "Espace intérieur"
+        },
+        "title_font_size": {
+          "label": "Taille de la police du titre"
+        },
+        "images_auto_height_padding": {
+          "label": "Rapport hauteur/largeur pour la hauteur des images sur le bureau"
+        },
+        "images_auto_height_padding_mobile": {
+          "label": "Rapport hauteur/largeur pour la hauteur des images sur mobile"
+        },
+        "heading_alignment": {
+          "label": "Alignement de cap",
+          "options": {
+            "left": "Gauche",
+            "center": "Centre"
+          }
+        },
+        "heading": {
+          "label": "Titre"
+        },
+        "autoload": {
+          "label": "Remplir la section des collections",
+          "info": "au lieu de \"Ajouter une bannière\" manuelle"
+        },
+        "collection_list": {
+          "label": "Sélectionnez les collections"
+        },
+        "invert_color_autoload": {
+          "label": "Inverser la couleur des sous-titres pour les collections chargées automatiquement",
+          "info": "Inverser la couleur que vous pouvez définir dans Paramètres du thème / Général / Couleurs - Général"
+        },
+        "spacing_sections": {
+          "label": "Espace vertical au-dessus de la section sur le bureau"
+        },
+        "use_global_desktop_space": {
+          "label": "Utiliser l'espace global sur le bureau",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "spacing_sections_mobile": {
+          "label": "Espace vertical au dessus de la section sur Mobile"
+        },
+        "use_global_mobile_space": {
+          "label": "Utiliser l'espace mondial sur mobile",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "spacing_padding_sections": {
+          "label": "Rembourrage intérieur vertical sur le bureau"
+        },
+        "use_global_desktop_space_padding": {
+          "label": "Utiliser le remplissage interne global sur le bureau",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "spacing_padding_sections_mobile": {
+          "label": "Rembourrage intérieur vertical sur mobile"
+        },
+        "use_global_mobile_space_padding": {
+          "label": "Utiliser le remplissage interne global sur mobile",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        }
+      },
+      "blocks": {
+        "category": {
+          "name": "Catégorie",
+          "settings": {
+            "title": {
+              "label": "Titre"
+            },
+            "invert_color": {
+              "label": "Inverser la couleur des sous-titres",
+              "info": "Inverser la couleur que vous pouvez définir dans Paramètres du thème / Général / Couleurs - Général"
+            },
+            "content": {
+              "captions_colorization_instead_of_default_banners_colorization_from_theme_setting": "Colorisation des légendes. Au lieu de la colorisation des bannières par défaut depuis Paramètres du thème / Couleurs - Bannières"
+            },
+            "color_title": {
+              "label": "Légende"
+            },
+            "image": {
+              "label": "Aperçu",
+              "info": "la taille recommandée pour les écrans Retina est de 510x916px ????"
+            },
+            "image_mobile": {
+              "label": "Image pour mobile",
+              "info": "la taille recommandée pour les écrans Retina est de 510x916px ?????"
+            },
+            "color_placeholder": {
+              "label": "Chargeur d'arrière-plan d'espace réservé",
+              "info": "Définir la couleur principale de l'image (adoucit visuellement l'apparence de l'image)"
+            },
+            "url": {
+              "label": "Lien"
+            }
+          }
+        }
+      },
+      "presets": {
+        "categories_accordion": {
+          "name": "Catégories Accordéon"
+        }
+      }
+    },
+    "main-account": {
+      "name": "Compte principal",
+      "settings": {
+        "content": {
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION"
+        },
+        "spacing_sections": {
+          "label": "Espace vertical au-dessus de la section sur le bureau"
+        },
+        "use_global_desktop_space": {
+          "label": "Utiliser l'espace global sur le bureau",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "spacing_sections_mobile": {
+          "label": "Espace vertical au dessus de la section sur Mobile"
+        },
+        "use_global_mobile_space": {
+          "label": "Utiliser l'espace mondial sur mobile",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        }
+      }
+    },
+    "main-activate-account": {
+      "name": "Compte principal d'activation",
+      "settings": {
+        "content": {
+          "section_margin": "MARGE DE SECTION"
+        },
+        "spacing_sections": {
+          "label": "Espace vertical au-dessus de la section sur le bureau"
+        },
+        "use_global_desktop_space": {
+          "label": "Utiliser l'espace global sur le bureau",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "spacing_sections_mobile": {
+          "label": "Espace vertical au dessus de la section sur Mobile"
+        },
+        "use_global_mobile_space": {
+          "label": "Utiliser l'espace mondial sur mobile",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        }
+      }
+    },
+    "main-addresses": {
+      "name": "Principales adresses",
+      "settings": {
+        "content": {
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION"
+        },
+        "spacing_sections": {
+          "label": "Espace vertical au-dessus de la section sur le bureau"
+        },
+        "use_global_desktop_space": {
+          "label": "Utiliser l'espace global sur le bureau",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "spacing_sections_mobile": {
+          "label": "Espace vertical au dessus de la section sur Mobile"
+        },
+        "use_global_mobile_space": {
+          "label": "Utiliser l'espace mondial sur mobile",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        }
+      }
+    },
+    "main-login": {
+      "name": "Connexion principale",
+      "settings": {
+        "content": {
+          "section_general": "SECTION GÉNÉRALE",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION"
+        },
+        "image_login_page": {
+          "label": "Image",
+          "info": "la largeur recommandée est d'au moins 495 px (pour la rétine, il est préférable d'utiliser la taille 495 x 2)"
+        },
+        "spacing_sections": {
+          "label": "Espace vertical au-dessus de la section sur le bureau"
+        },
+        "use_global_desktop_space": {
+          "label": "Utiliser l'espace global sur le bureau",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "spacing_sections_mobile": {
+          "label": "Espace vertical au dessus de la section sur Mobile"
+        },
+        "use_global_mobile_space": {
+          "label": "Utiliser l'espace mondial sur mobile",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        }
+      }
+    },
+    "main-order": {
+      "name": "Commande principale",
+      "settings": {
+        "content": {
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION"
+        },
+        "spacing_sections": {
+          "label": "Espace vertical au-dessus de la section sur le bureau"
+        },
+        "use_global_desktop_space": {
+          "label": "Utiliser l'espace global sur le bureau",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "spacing_sections_mobile": {
+          "label": "Espace vertical au dessus de la section sur Mobile"
+        },
+        "use_global_mobile_space": {
+          "label": "Utiliser l'espace mondial sur mobile",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        }
+      }
+    },
+    "main-register": {
+      "name": "Registre principal",
+      "settings": {
+        "content": {
+          "section_general": "SECTION GÉNÉRALE",
+          "section_width": "LARGEUR DE SECTION",
+          "section_margin": "MARGE DE SECTION"
+        },
+        "image_register_page": {
+          "label": "Image",
+          "info": "la largeur recommandée est d'au moins 495 px (pour la rétine, il est préférable d'utiliser la taille 495 x 2)"
+        },
+        "spacing_sections": {
+          "label": "Espace vertical au-dessus de la section sur le bureau"
+        },
+        "use_global_desktop_space": {
+          "label": "Utiliser l'espace global sur le bureau",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "spacing_sections_mobile": {
+          "label": "Espace vertical au dessus de la section sur Mobile"
+        },
+        "use_global_mobile_space": {
+          "label": "Utiliser l'espace mondial sur mobile",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        }
+      }
+    },
+    "main-reset-password": {
+      "name": "Mot de passe de réinitialisation principal",
+      "settings": {
+        "content": {
+          "section_margin": "MARGE DE SECTION"
+        },
+        "spacing_sections": {
+          "label": "Espace vertical au-dessus de la section sur le bureau"
+        },
+        "use_global_desktop_space": {
+          "label": "Utiliser l'espace global sur le bureau",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        },
+        "spacing_sections_mobile": {
+          "label": "Espace vertical au dessus de la section sur Mobile"
+        },
+        "use_global_mobile_space": {
+          "label": "Utiliser l'espace mondial sur mobile",
+          "info": "depuis Paramètres du thème / Général / Mise en page"
+        }
+      }
+    }
+  }
+}

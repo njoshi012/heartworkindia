@@ -1,0 +1,3381 @@
+{
+  "settings_schema": {
+    "theme_verification": {
+      "name": "การตรวจสอบธีม",
+      "settings": {
+        "content": {
+          "info": "ข้อมูล"
+        }
+      }
+    },
+    "general": {
+      "name": "ทั่วไป",
+      "settings": {
+        "content": {
+          "documentation_https_big_skins_com_lumia_documentation_online": "[เอกสารประกอบ](https://big-skins.com/lumia/documentation/online/)",
+          "layout": "เค้าโครง",
+          "products_image_aspect_ratio": "อัตราส่วนภาพผลิตภัณฑ์",
+          "if_custom_width_height": {
+            "content": "ถ้ากำหนดเอง width:height",
+            "info": "เราคำนวณอัตราส่วนภาพโดยอัตโนมัติตามความกว้างและความสูงของภาพ"
+          },
+          "global_settings": "การตั้งค่าส่วนกลาง",
+          "sections": "ส่วนต่างๆ"
+        }
+      }
+    },
+    "brands_for_header_navigation": {
+      "name": "แบรนด์สำหรับการนำทางส่วนหัว",
+      "settings": {
+        "content": {
+          "brand_1": "แบรนด์ 1",
+          "brand_2": "แบรนด์2",
+          "brand_3": "แบรนด์3",
+          "brand_4": "แบรนด์4",
+          "brand_5": "ยี่ห้อ 5",
+          "brand_6": "ยี่ห้อ 6",
+          "brand_7": "แบรนด์7",
+          "brand_8": "แบรนด์8",
+          "brand_9": "ยี่ห้อ 9",
+          "brand_10": "แบรนด์ 10",
+          "brand_11": "ยี่ห้อ 11",
+          "brand_12": "ยี่ห้อ 12",
+          "brand_13": "ยี่ห้อ 13",
+          "brand_14": "ยี่ห้อ 14",
+          "brand_15": "ยี่ห้อ 15",
+          "brand_16": "ยี่ห้อ 16",
+          "brand_17": "ยี่ห้อ 17",
+          "brand_18": "ยี่ห้อ 18",
+          "brand_19": "ยี่ห้อ 19",
+          "brand_20": "ยี่ห้อ 20"
+        }
+      }
+    },
+    "breadcrumbs": {
+      "name": "เกล็ดขนมปัง",
+      "settings": {
+        "content": {
+          "hide_breadcrumbs_for_content_types": "ซ่อนเบรดครัมบ์สำหรับประเภทเนื้อหา:",
+          "prev_next_products_on_the_product_page": {
+            "content": "ก่อนหน้า ถัดไป สินค้าในหน้าผลิตภัณฑ์",
+            "info": "ใช้ได้เฉพาะในหน้าสินค้า"
+          }
+        }
+      }
+    },
+    "catalog_popup": {
+      "name": "ป๊อปอัปแคตตาล็อก",
+      "settings": {
+        "content": {
+          "select_navigation_for_catalog_popup_in_theme_settings_subcollections_parent_chil": "!!! เลือกการนำทางสำหรับป๊อปอัปแค็ตตาล็อกในการตั้งค่าธีม / คอลเลกชันย่อย / คอลเลกชันหลัก-รอง (ตัวเลือกการนำทางแรก)"
+        }
+      }
+    },
+    "collection_page": {
+      "name": "หน้าคอลเลกชัน",
+      "settings": {
+        "content": {
+          "color_pics": {
+            "content": "ภาพสี",
+            "info": "แทนที่สไตล์ตัวกรองรายการด้วยรูปภาพ"
+          },
+          "sizes": "ขนาด",
+          "top_content_filter": "ตัวกรองเนื้อหายอดนิยม",
+          "filters": "ตัวกรอง",
+          "categories": "หมวดหมู่"
+        }
+      }
+    },
+    "colors_general_primary": {
+      "name": "สี - ประถมศึกษาทั่วไป",
+      "settings": {
+        "content": {
+          "global": "ทั่วโลก",
+          "other": "อื่น"
+        }
+      }
+    },
+    "colors_general_secondary": {
+      "name": "สี - มัธยมศึกษาทั่วไป",
+      "settings": {
+        "content": {
+          "global": {
+            "content": "ทั่วโลก",
+            "info": "โดยค่าเริ่มต้นจะสืบทอด 'สี - หลักทั่วไป' ยกเว้น 'สีพื้นหลังหลัก'"
+          }
+        }
+      }
+    },
+    "colors_ards": {
+      "name": "สี - การ์ด",
+      "settings": {
+        "content": {
+          "stars": "ดาว",
+          "icons": {
+            "content": "ไอคอน",
+            "info": "สิ่งที่อยากได้, มุมมองด่วน"
+          },
+          "product_card_only": "บัตรสินค้าเท่านั้น"
+        }
+      }
+    },
+    "colors_header": {
+      "name": "สี - ส่วนหัว",
+      "settings": {
+        "content": {
+          "search_input": {
+            "content": "ค้นหาอินพุต",
+            "info": "สำหรับส่วนหัว 5,6"
+          },
+          "top_part_colorization_header_5_6": "การทำสีส่วนบน (ส่วนหัว-5,6)",
+          "bottom_part_colorization_header_2_3_4_with_subcollections": "การทำสีส่วนล่าง (ส่วนหัว-2,3,4 พร้อมคอลเลกชั่นย่อย)",
+          "global_all_parts_of_header": {
+            "content": "ส่วนกลางทุกส่วนของส่วนหัว",
+            "info": "ส่วนบน กลาง (หลัก) ส่วนล่าง และส่วนคอลเลกชันย่อย"
+          },
+          "middle_main_part_colorization": "การทำสีส่วนตรงกลาง (หลัก)",
+          "subcollections_part_colorization": {
+            "content": "คอลเล็กชั่นย่อยการทำให้สีชิ้นส่วน",
+            "info": "ปรากฏบนหน้าคอลเลกชันเท่านั้น"
+          }
+        }
+      }
+    },
+    "colors_header_transparent": {
+      "name": "สี - ส่วนหัวโปร่งใส",
+      "settings": {
+        "content": {
+          "search_input": {
+            "content": "ค้นหาอินพุต",
+            "info": "สำหรับส่วนหัว 5,6"
+          },
+          "top_part_colorization_header_5_6": "การทำสีส่วนบน (ส่วนหัว-5,6)",
+          "bottom_part_colorization_header_2_3_4_with_subcollections": "การทำสีส่วนล่าง (ส่วนหัว-2,3,4 พร้อมคอลเลกชั่นย่อย)",
+          "global_all_parts_of_header": {
+            "content": "ส่วนกลางทุกส่วนของส่วนหัว",
+            "info": "ส่วนบน กลาง (หลัก) ส่วนล่าง และส่วนคอลเลกชันย่อย"
+          },
+          "middle_main_part_colorization": "การทำสีส่วนตรงกลาง (หลัก)"
+        }
+      }
+    },
+    "colors_footer": {
+      "name": "สี - ส่วนท้าย",
+      "settings": {
+        "content": {
+          "top_part_colorization": "การทำสีส่วนบน",
+          "bottom_part_colorization": "การทำให้สีส่วนล่าง",
+          "global_all_parts_of_footer": {
+            "content": "ส่วนกลางทุกส่วนของส่วนท้าย",
+            "info": "ส่วนบน ส่วนล่าง"
+          },
+          "middle_main_part_colorization": "การทำสีส่วนตรงกลาง (หลัก)"
+        }
+      }
+    },
+    "colors_buttons": {
+      "name": "สี - ปุ่ม",
+      "settings": {
+        "content": {
+          "buy_now": {
+            "content": "ซื้อเลย",
+            "info": "บนหน้าสินค้า"
+          },
+          "global": "ทั่วโลก",
+          "primary_blue_by_default": "หลัก (สีน้ำเงินโดยค่าเริ่มต้น)",
+          "secondary_black_by_default": "รอง (สีดำโดยค่าเริ่มต้น)",
+          "third_grey_by_default": "ที่สาม (สีเทาโดยค่าเริ่มต้น)",
+          "fourth_white_by_default": "ที่สี่ (สีขาวโดยค่าเริ่มต้น)",
+          "fifth_custom": "ที่ห้า (กำหนดเอง)"
+        }
+      }
+    },
+    "colors_badges": {
+      "name": "สี - ป้าย",
+      "settings": {
+        "content": {
+          "bagde_1_soldout_product_navigation": "Bagde 1 (สินค้าหมด, ระบบนำทาง)",
+          "bagde_2_subscription_product_navigation": "Bagde 2 (ผลิตภัณฑ์สมัครสมาชิก, การนำทาง)",
+          "bagde_3_sale_product_navigation": "Bagde 3 (สินค้าลดราคา, ระบบนำทาง)",
+          "bagde_4_new_product_navigation": "Bagde 4 (สินค้าใหม่ ระบบนำทาง)",
+          "bagde_5_navigation": "Bagde 5 (การนำทาง)",
+          "bagde_6_navigation": "Bagde 6 (การนำทาง)",
+          "g_lobal_badges_colorization": "การปรับสีของป้ายทั่วโลก",
+          "bagde_ticker_sale": "กระเป๋า Ticker (ขาย)"
+        }
+      }
+    },
+    "colors_banners": {
+      "name": "สี - แบนเนอร์"
+    },
+    "colors_interface_elements": {
+      "name": "สี - องค์ประกอบอินเทอร์เฟซ",
+      "settings": {
+        "content": {
+          "scroll": "เลื่อน",
+          "input_alt": {
+            "content": "อินพุต alt",
+            "info": "แชร์, สมัครสมาชิก, ตัวกรองคำถามที่พบบ่อย"
+          },
+          "lookbook": "มองหนังสือ",
+          "faq_section": "ส่วนคำถามที่พบบ่อย",
+          "slideshow": "สไลด์โชว์",
+          "categories_navigation": "หมวดหมู่ การนำทาง",
+          "loader": "รถตัก",
+          "product_page_availability": "ความพร้อมใช้งานของหน้าผลิตภัณฑ์",
+          "product_inventory": "สินค้าคงคลัง"
+        }
+      }
+    },
+    "interface_elements": {
+      "name": "องค์ประกอบอินเทอร์เฟซ",
+      "settings": {
+        "content": {
+          "input_alt": {
+            "content": "อินพุต alt",
+            "info": "แชร์, สมัครสมาชิก, ตัวกรองคำถามที่พบบ่อย"
+          }
+        }
+      }
+    },
+    "currency_format": {
+      "name": "รูปแบบสกุลเงิน",
+      "settings": {
+        "content": {
+          "currency_codes": "รหัสสกุลเงิน",
+          "cart_and_checkout_prices_always_show_currency_codes_example_1_00_usd": "ราคารถเข็นและเช็คเอาต์จะแสดงรหัสสกุลเงินเสมอ ตัวอย่าง: $1.00 USD"
+        }
+      }
+    },
+    "favicon": {
+      "name": "Favicon"
+    },
+    "free_shipping": {
+      "name": "จัดส่งฟรี",
+      "settings": {
+        "content": {
+          "free_shipping_supports_all_store_currencies": "การจัดส่งฟรีรองรับทุกสกุลเงินของร้านค้า",
+          "for_single_currency_store": {
+            "content": "สำหรับร้านเงินเดียว",
+            "info": "กรอกข้อมูลหากร้านค้าของคุณขายในสกุลเงินเดียว"
+          },
+          "for_multi_currency_store": {
+            "content": "สำหรับร้านค้าหลายสกุลเงิน",
+            "info": "กรอกเฉพาะเมื่อร้านค้าของคุณขายมากกว่าหนึ่งสกุลเงิน"
+          }
+        }
+      }
+    },
+    "header_navigation": {
+      "name": "การนำทางส่วนหัว",
+      "settings": {
+        "content": {
+          "documentation_https_big_skins_com_lumia_documentation_online_setup_navigation": "[เอกสารประกอบ](https://big-skins.com/lumia/documentation/online/#SetupNavigation)",
+          "additional_navigation_only_for_mobile": "การนำทางเพิ่มเติมสำหรับมือถือเท่านั้น"
+        }
+      }
+    },
+    "layout": {
+      "name": "เค้าโครง",
+      "settings": {
+        "content": {
+          "sections_margin": "ระยะขอบ",
+          "sections_padding": {
+            "content": "ช่องว่างภายในส่วน",
+            "info": "มีประโยชน์ก็ต่อเมื่อเปิดใช้งานพื้นหลังรองสำหรับส่วนปัจจุบัน"
+          }
+        }
+      }
+    },
+    "login_popup_page": {
+      "name": "เข้าสู่ระบบป๊อปอัป / หน้า",
+      "settings": {
+        "content": {
+          "login_popup": "เข้าสู่ระบบป๊อปอัป"
+        }
+      }
+    },
+    "newsletter_popup": {
+      "name": "จดหมายข่าวป๊อปอัพ"
+    },
+    "page_speed_insight": {
+      "name": "Page Speed Insight",
+      "settings": {
+        "content": {
+          "we_recommend_set_closed_filter_by_default_sidebar_filter_in_theme_settings_colle": "เราขอแนะนำให้ตั้งค่าตัวกรองแถบด้านข้าง 'ปิดตัวกรองตามค่าเริ่มต้น' ในหน้าการตั้งค่าธีม / คอลเลกชัน"
+        }
+      }
+    },
+    "pagination": {
+      "name": "การแบ่งหน้า",
+      "settings": {
+        "content": {
+          "collection_page": "หน้าคอลเลกชัน",
+          "search_page": "หน้าค้นหา",
+          "blog_page": "หน้าบล็อก"
+        }
+      }
+    },
+    "product_badges": {
+      "name": "ป้ายสินค้า",
+      "settings": {
+        "content": {
+          "badges": {
+            "content": "ป้าย",
+            "info": "ในบัตรผลิตภัณฑ์ บนหน้าผลิตภัณฑ์ ในมุมมองด่วน"
+          }
+        }
+      }
+    },
+    "product_card": {
+      "name": "บัตรผลิตภัณฑ์",
+      "settings": {
+        "content": {
+          "image": "ภาพ",
+          "short_description": {
+            "content": "คำอธิบายสั้น",
+            "info": "มองเห็นได้บนกริดพร้อมมุมมองรายการ"
+          },
+          "truncate_title": "ตัดชื่อ",
+          "variant_picker": "ตัวเลือกตัวเลือก",
+          "if_selected_button": "-> หากเลือก 'ปุ่ม':",
+          "if_checked_use_product_variants_images": "->-> หากเลือก 'ใช้รูปภาพตัวเลือกสินค้า'",
+          "other": "อื่น",
+          "add_to_cart": "เพิ่มลงในรถเข็น"
+        },
+        "product_direct": {
+          "label": "ตั้งค่าปุ่ม 'ดูสินค้า' แทน 'เพิ่มลงตะกร้า'",
+          "info": "หากคุณต้องการไปที่ผลิตภัณฑ์แทนที่จะเพิ่มลงตะกร้า"
+        }
+      }
+    },
+    "save_subscribe": {
+      "name": "บันทึกและสมัครสมาชิก"
+    },
+    "search_behavior": {
+      "name": "พฤติกรรมการค้นหา",
+      "settings": {
+        "content": {
+          "product_suggestions": "สินค้าแนะนำ"
+        }
+      }
+    },
+    "shipping_rates_calculator": {
+      "name": "เครื่องคำนวณอัตราค่าจัดส่ง",
+      "settings": {
+        "content": {
+          "if_your_customer_is_logged_in_the_country_in_his_default_shipping_address_will_b": "หากลูกค้าของคุณเข้าสู่ระบบ ระบบจะเลือกประเทศในที่อยู่จัดส่งเริ่มต้นของเขา หากคุณไม่แน่ใจเกี่ยวกับการสะกดคำที่จะใช้ที่นี่ โปรดดูที่หน้าการชำระเงินหน้าแรก",
+          "dynamic_shipping_information": "ข้อมูลการจัดส่งแบบไดนามิก",
+          "static_shipping_information": {
+            "content": "ข้อมูลการจัดส่งแบบคงที่",
+            "info": "มีประโยชน์สำหรับประเทศที่ไม่รองรับการจัดส่งจากซัพพลายเออร์ของ Shopify หรือหากคุณต้องการแสดงเฉพาะข้อมูลซัพพลายเออร์การจัดส่งแบบคงที่"
+          },
+          "suppliers_for_static_shipping_info": "ซัพพลายเออร์สำหรับข้อมูลการจัดส่งแบบคงที่",
+          "supplier_1": "ซัพพลายเออร์ 1",
+          "supplier_2": "ซัพพลายเออร์ 2",
+          "supplier_3": "ซัพพลายเออร์ 3"
+        }
+      }
+    },
+    "social_media": {
+      "name": "สื่อสังคม",
+      "settings": {
+        "content": {
+          "social_accounts": "บัญชีโซเชียล",
+          "facebook": "เฟสบุ๊ค",
+          "pinterest": "พินเทอเรสต์",
+          "instagram": "อินสตาแกรม",
+          "tiktok": "ติ๊กต๊อก",
+          "tumblr": "ทัมเบลอร์",
+          "snapchat": "สแน็ปแชท",
+          "youtube": "ยูทูบ",
+          "vimeo": "วิมีโอ",
+          "discord": "ความไม่ลงรอยกัน",
+          "wechat": "วีแชท",
+          "whatsapp": "วอทส์แอพ",
+          "google_map": "แผนที่ของกูเกิล",
+          "x_twitter": "เอ็กซ์ (ทวิตเตอร์)"
+        }
+      }
+    },
+    "store_policies": {
+      "name": "นโยบายร้าน",
+      "settings": {
+        "content": {
+          "on_checkout": {
+            "content": "เมื่อชำระเงิน",
+            "info": "คุณสามารถกำหนดนโยบายเหล่านี้ได้ใน[การตั้งค่าทางกฎหมาย](https://www.shopify.com/admin/settings/legal) ของร้านค้าของคุณใน Shopify admin"
+          }
+        }
+      }
+    },
+    "typography": {
+      "name": "วิชาการพิมพ์",
+      "settings": {
+        "content": {
+          "body": "ร่างกาย",
+          "headings": "หัวเรื่อง",
+          "each_font_family_needs_to_be_calibrated_differently": "แต่ละตระกูลฟอนต์ต้องได้รับการปรับเทียบต่างกัน",
+          "general_font_weight_calibration": "การสอบเทียบน้ำหนักแบบอักษรทั่วไป",
+          "banners_font_weight_calibration": "การสอบเทียบน้ำหนักแบบอักษรแบนเนอร์",
+          "font_size_sections": "ขนาดตัวอักษร ส่วน",
+          "font_size_header": "ขนาดตัวอักษร ส่วนหัว",
+          "decorations": "ของตกแต่ง"
+        }
+      }
+    },
+    "subcollections": {
+      "name": "คอลเลกชั่นย่อย",
+      "settings": {
+        "content": {
+          "select_one_or_more_navigations_that_finally_will_be_concated_into_one": "เลือกการนำทางอย่างน้อยหนึ่งรายการที่จะรวมเป็นหนึ่งเดียวในที่สุด",
+          "small_collection_previews_in_navigations": "ตัวอย่างคอลเลกชันขนาดเล็กในการนำทาง",
+          "you_can_enable_disable_small_previews_in_different_places": "คุณสามารถเปิด/ปิดการแสดงตัวอย่างขนาดเล็กในที่ต่างๆ",
+          "subcollections_in_header": ">> คอลเลกชันย่อยในส่วนหัว",
+          "subcollections_in_header_only_on_collections_all_page": ">> คอลเลกชันย่อยในส่วนหัวเท่านั้นใน /collections/ทุกหน้า",
+          "subcollections_in_catalog_popup_from_header_navigation": ">> คอลเลกชันย่อยในป๊อปอัปแคตตาล็อกจากการนำทางส่วนหัว",
+          "subcollections_in_categories_dropdown_header_2": ">> คอลเลกชันย่อยในหมวดหมู่แบบเลื่อนลง (ส่วนหัว 2)"
+        }
+      }
+    },
+    "colors_general_third": {
+      "name": "สี - ทั่วไป Third",
+      "settings": {
+        "content": {
+          "global": {
+            "content": "ทั่วโลก",
+            "info": "โดยค่าเริ่มต้นจะสืบทอด 'สี - รองทั่วไป' ยกเว้น 'สีพื้นหลังรอง'"
+          }
+        }
+      }
+    },
+    "colors_announcement_bar": {
+      "name": "สี - แถบประกาศ",
+      "settings": {
+        "content": {
+          "announcement_bar": "แถบประกาศ"
+        }
+      }
+    },
+    "colors_minicart": {
+      "name": "สี - มินิคาร์ท"
+    },
+    "system": {
+      "name": "ระบบ"
+    },
+    "product_page": {
+      "name": "หน้าสินค้า",
+      "settings": {
+        "content": {
+          "product_media_gallery": "แกลเลอรีสื่อผลิตภัณฑ์",
+          "related_products": "สินค้าที่เกี่ยวข้อง",
+          "sticky_add_to_cart": "ปักหมุดใส่ตะกร้า",
+          "variant_picker_for_bottom_sticky": "ตัวเลือกตัวแปรสำหรับติดหนึบด้านล่าง",
+          "if_selected_button": "-> หากเลือก 'ปุ่ม':",
+          "if_checked_use_product_variants_images": "->-> หากเลือก 'ใช้ภาพตัวเลือกสินค้า'",
+          "content_for_products_without_variants": "เนื้อหาสำหรับสินค้าที่ไม่มีรายละเอียดปลีกย่อย",
+          "icon_1": "ไอคอน 1",
+          "icon_2": "ไอคอน 2",
+          "icon_3": "ไอคอน 3"
+        }
+      }
+    },
+    "multilanguages": {
+      "name": "หลายภาษา",
+      "settings": {
+        "content": {
+          "product_options": "ตัวเลือกสินค้า"
+        }
+      }
+    },
+    "order_note": {
+      "name": "หมายเหตุการสั่งซื้อ"
+    },
+    "dark_light_toggler": {
+      "name": "ตัวสลับแสงมืด",
+      "settings": {
+        "content": {
+          "here_https_big_skins_com_lumia_documentation_online_colorization_steps_to_apply_": "[ที่นี่](https://big-skins.com/lumia/documentation/online/colorization/#steps-to-apply-preset-theme-style) อธิบายวิธีใช้ [สไตล์ธีมมืด](https:// big-skins.com/lumia/documentation/online/colorization/#global-color-dark) เป็นธีม",
+          "important_fill_dark_light_mode_settings_in_both_light_and_dark_themes_it_is_nece": "!สำคัญ! เติมการตั้งค่า Dark Light Mode ทั้งในธีม Light และ Dark ธีมสีเข้มและสีอ่อนจำเป็นต้องเชื่อมโยงถึงกัน"
+        }
+      }
+    },
+    "custom_css_lumia_theme": {
+      "name": "CSS แบบกำหนดเอง (ธีม Lumia)"
+    },
+    "other": {
+      "name": "อื่น",
+      "settings": {
+        "content": {
+          "quick_shop_popup": "ป๊อปอัปร้านค้าด่วน"
+        }
+      }
+    },
+    "pickup": {
+      "name": "หยิบ"
+    },
+    "colors_ticker_section": {
+      "name": "สี - ส่วน Ticker",
+      "settings": {
+        "content": {
+          "ticker_1": "ทิกเกอร์ 1",
+          "ticker_2": "ทิกเกอร์ 2",
+          "ticker_large": "ทิกเกอร์ ใหญ่"
+        }
+      }
+    },
+    "frequently_bought_together": {
+      "name": "ซื้อกันบ่อย",
+      "settings": {
+        "content": {
+          "complementary_recommendations_can_be_manually_set_up_recommended_products_for_ea": "คำแนะนำเสริมสามารถตั้งค่าได้ด้วยตนเอง ผลิตภัณฑ์ที่แนะนำสำหรับแต่ละ Intent สามารถกำหนดค่าได้โดยใช้ [แอป Shopify Search & Discovery](https://apps.shopify.com/search-and-discovery?shpxid=3da80ec0-4662-4103-85B3-1E002866A225)"
+        }
+      }
+    },
+    "quick_view_product": {
+      "name": "ดูสินค้าด่วน"
+    },
+    "quick_view_collection": {
+      "name": "คอลเลกชันดูด่วน"
+    },
+    "header_cart": {
+      "name": "รถเข็นส่วนหัว"
+    },
+    "header": {
+      "name": "หัวข้อ",
+      "settings": {
+        "content": {
+          "language_selector": {
+            "content": "ตัวเลือกภาษา",
+            "info": "หากต้องการเพิ่มภาษา ให้ไปที่ [การตั้งค่าภาษา](/admin/settings/languages)"
+          },
+          "country_region_selector": {
+            "content": "ตัวเลือกประเทศ/ภูมิภาค",
+            "info": "หากต้องการเพิ่มประเทศ/ภูมิภาค ให้ไปที่ [การตั้งค่าการชำระเงิน](/admin/settings/payments)"
+          },
+          "sticky_header": "ส่วนหัวเหนียว"
+        }
+      }
+    },
+    "header_get_help_dropdown": {
+      "name": "หัวข้อรับความช่วยเหลือแบบเลื่อนลง"
+    },
+    "product_inventory": {
+      "name": "สินค้าคงคลัง",
+      "settings": {
+        "content": {
+          "quantity_field": "ฟิลด์ปริมาณ"
+        }
+      }
+    },
+    "mobile_bottom_navigation": {
+      "name": "การนำทางด้านล่างบนมือถือ",
+      "settings": {
+        "content": {
+          "moving_icons_from_the_bottom_menu_to_the_header_the_header_becomes_more_crowded_": "การย้ายไอคอนจากเมนูด้านล่างไปยังส่วนหัว - ส่วนหัวจะหนาแน่นมากขึ้นและมีพื้นที่น้อย"
+        }
+      }
+    },
+    "payment_logos": {
+      "name": "โลโก้การชำระเงิน",
+      "settings": {
+        "content": {
+          "by_default_all_enabled_shopify_payments_are_shown_by_default_but_here_you_can_ex": "ตามค่าเริ่มต้น การชำระเงิน Shopify ที่เปิดใช้งานทั้งหมดจะแสดงตามค่าเริ่มต้น แต่ที่นี่คุณสามารถขยายรายการได้ด้วยตนเอง"
+        }
+      }
+    },
+    "colors_mobile_bottom_navigation": {
+      "name": "สี - การนำทางด้านล่างบนมือถือ"
+    },
+    "changelog": {
+      "name": "การเปลี่ยนแปลง",
+      "settings": {
+        "content": {
+          "updates_history_https_big_skins_com_frontend_lumia_shopify_changelog": "[ประวัติการอัปเดต](https://big-skins.com/frontend/lumia-shopify-changelog/)",
+          "if_you_need_update_your_current_theme_version_to_the_latest_read_documentation_h": "หากคุณต้องการอัปเดตเวอร์ชันธีมปัจจุบันเป็นเวอร์ชันล่าสุด [เอกสารประกอบวิธีอัปเดตธีม](https://big-skins.com/lumia/documentation/online/updates/)",
+          "or_order_us_to_update_the_theme_and_we_will_do_everything_for_you_not_a_free_sol": "หรือสั่งให้เราอัปเดตธีมแล้วเราจะทำทุกอย่างให้คุณ (ไม่ใช่วิธีแก้ปัญหาฟรี) เพียง[สร้างตั๋ว](https://big-skins.com/help/)"
+        }
+      }
+    },
+    "product_swatches_global": {
+      "name": "ตัวอย่างผลิตภัณฑ์ - ทั่วโลก",
+      "settings": {
+        "content": {
+          "dimensions": "ขนาด",
+          "typography": "วิชาการพิมพ์",
+          "other": "อื่น",
+          "inventory_status": {
+            "content": "สถานะสินค้าคงคลัง",
+            "info": "แสดงสถานะสินค้าคงคลังบนตัวอย่าง (หากตัวเลือกขนาด < 3)"
+          }
+        }
+      }
+    },
+    "product_swatches_product_page": {
+      "name": "Swatches ผลิตภัณฑ์ - หน้าผลิตภัณฑ์",
+      "settings": {
+        "content": {
+          "product_page_quick_view_quick_shop": "หน้าผลิตภัณฑ์มุมมองด่วนร้านค้าด่วน",
+          "inherits_product_swatches_global_but_you_can_rewrite_settings": "สืบทอด \"ตัวอย่างผลิตภัณฑ์ - ทั่วโลก\" แต่คุณสามารถเขียนการตั้งค่าใหม่ได้",
+          "dimensions": "ขนาด",
+          "typography": "วิชาการพิมพ์",
+          "other": "อื่น"
+        }
+      }
+    },
+    "colors_product_swatches": {
+      "name": "สี - ตัวอย่างผลิตภัณฑ์",
+      "settings": {
+        "content": {
+          "product_cards_product_page_languages_dropdown": "บัตรผลิตภัณฑ์หน้าผลิตภัณฑ์แบบเลื่อนลงภาษา",
+          "passive_state": "สถานะพาสซีฟ",
+          "selected_state": "รัฐที่เลือก",
+          "hover_state": "รัฐโฮเวอร์",
+          "unavailable_state": "รัฐที่ไม่สามารถใช้งานได้",
+          "border": "ชายแดน"
+        }
+      }
+    },
+    "separators": {
+      "name": "ตัวคั่น",
+      "settings": {
+        "content": {
+          "global": "ทั่วโลก",
+          "header": "หัวข้อ",
+          "footer": "ส่วนท้าย",
+          "sections": "ส่วนต่างๆ"
+        }
+      }
+    },
+    "skins_installation": {
+      "name": "การติดตั้งสกิน"
+    },
+    "store_effects": {
+      "name": "เก็บเอฟเฟ็กต์",
+      "settings": {
+        "content": {
+          "scrolling_images_effect": "เอฟเฟกต์ภาพเลื่อน",
+          "the_recommended_images_size_is_400_x400_px": "ขนาดรูปภาพที่แนะนำคือ 400x400px"
+        }
+      }
+    }
+  },
+  "sections": {
+    "announcement-bar": {
+      "name": "ประกาศ",
+      "blocks": {
+        "link": {
+          "name": "ข้อความพร้อมลิงค์"
+        },
+        "discount": {
+          "name": "ข้อความพร้อมส่วนลด"
+        }
+      },
+      "settings": {
+        "height_desktop": {
+          "label": "ความสูงบนเดสก์ท็อป"
+        },
+        "height_mobile": {
+          "label": "ความสูงบนมือถือ"
+        },
+        "font_size_desktop": {
+          "label": "ขนาดตัวอักษรบนเดสก์ท็อป"
+        },
+        "font_size_mobile": {
+          "label": "ขนาดตัวอักษรบนมือถือ"
+        },
+        "content": {
+          "colorization": {
+            "content": "การปรับสี",
+            "info": "ตั้งอยู่ในการตั้งค่าธีม / สี - แถบประกาศ"
+          }
+        }
+      }
+    },
+    "apps": {
+      "name": "แอพ",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง"
+        }
+      },
+      "presets": {
+        "apps": {
+          "name": "แอพ"
+        }
+      }
+    },
+    "collection-product-cards-only": {
+      "name": "บัตรสินค้าเท่านั้น"
+    },
+    "custom-liquid": {
+      "name": "ของเหลวที่กำหนดเอง",
+      "settings": {
+        "content": {
+          "general": "ทั่วไป",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน"
+        }
+      },
+      "presets": {
+        "custom_liquid": {
+          "name": "ของเหลวที่กำหนดเอง"
+        }
+      }
+    },
+    "footer": {
+      "name": "ส่วนท้าย",
+      "settings": {
+        "content": {
+          "logo": "โลโก้",
+          "email_signup": {
+            "content": "สมัครอีเมล์",
+            "info": "สมาชิกเพิ่มโดยอัตโนมัติในรายชื่อลูกค้า \"การตลาดที่ยอมรับ\" ของคุณ [เรียนรู้เพิ่มเติม](https://help.shopify.com/manual/customers/manage-customers)"
+          },
+          "separator": "ตัวคั่น"
+        }
+      },
+      "blocks": {
+        "logo_text_socials": {
+          "name": "โลโก้+ข้อความ+โซเชียล",
+          "settings": {
+            "content": {
+              "social_media_icons": {
+                "content": "ไอคอนโซเชียลมีเดีย",
+                "info": "หากต้องการแสดงบัญชีโซเชียลมีเดีย ให้ลิงก์ในการตั้งค่าธีมของคุณ"
+              }
+            }
+          }
+        },
+        "contacts": {
+          "name": "ติดต่อ",
+          "settings": {
+            "column_opened": {
+              "label": "เปิดโดยค่าเริ่มต้นบนมือถือ"
+            }
+          }
+        },
+        "link_list": {
+          "name": "เมนู",
+          "settings": {
+            "column_opened": {
+              "label": "เปิดโดยค่าเริ่มต้นบนมือถือ"
+            }
+          }
+        },
+        "text": {
+          "name": "ข้อความ",
+          "settings": {
+            "column_opened": {
+              "label": "เปิดโดยค่าเริ่มต้นบนมือถือ"
+            }
+          }
+        },
+        "subscribe": {
+          "name": "ติดตาม"
+        },
+        "image": {
+          "name": "ภาพ"
+        }
+      }
+    },
+    "header-cart": {
+      "name": "header-cart"
+    },
+    "header": {
+      "name": "หัวข้อ",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "logo": "โลโก้",
+          "logo_for_transparent_header": {
+            "content": "โลโก้สำหรับส่วนหัวโปร่งใส",
+            "info": "โดยค่าเริ่มต้นเหมือนกับโลโก้ที่ไม่โปร่งใสก่อนหน้านี้ มีประโยชน์ในการตั้งค่าหากส่วนหัวโปร่งใสต้องมีโลโก้ที่สว่างกว่าและมืดตามปกติ"
+          },
+          "logo_for_sticky_header": "โลโก้สำหรับส่วนหัวติดหนึบ",
+          "other_settings": "การตั้งค่าอื่นๆ",
+          "header_layout_2": {
+            "content": "เค้าโครงส่วนหัว2",
+            "info": "การตั้งค่าสำหรับเค้าโครงส่วนหัวเท่านั้น2"
+          },
+          "separator": "ตัวคั่น"
+        },
+        "header_mobile_search_open": {
+          "label": "การค้นหาบนมือถือเปิดอยู่"
+        },
+        "header_border_on_home_page_disabled_select": {
+          "label": "ปิดการใช้งานเส้นขอบด้านล่างในหน้าแรก",
+          "options": {
+            "0": "เลขที่",
+            "1": "ใช่"
+          }
+        },
+        "header_sticky_compact": {
+          "label": "ส่วนหัวเหนียวชนิดบรรจุกล่อง",
+          "options": {
+            "0": "เลขที่",
+            "1": "ใช่"
+          }
+        }
+      }
+    },
+    "index-banner-grid": {
+      "name": "ตารางแบนเนอร์",
+      "settings": {
+        "content": {
+          "layout_general": "เค้าโครงทั่วไป",
+          "layout_for_desktop": "เค้าโครงสำหรับเดสก์ท็อป",
+          "layout_for_mobile": "เค้าโครงสำหรับมือถือ",
+          "heading": "หัวเรื่อง",
+          "content": "เนื้อหา",
+          "advanced": "ขั้นสูง",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        },
+        "lazyload": {
+          "label": "โหลดรูปภาพแบบ Lazyload"
+        },
+        "placeholder": {
+          "label": "แสดงตัวยึดตำแหน่งหากไม่มีรูปภาพ"
+        },
+        "boxed": {
+          "label": "รูปแบบกล่องสำหรับคำบรรยาย"
+        },
+        "layout": {
+          "options": {
+            "mosaic-2": "โมเสก 2 (ขั้นต่ำ 4 ป้าย)",
+            "mosaic-3": "โมเสก 3 (ขั้นต่ำ 3 ป้าย)",
+            "mosaic-4": "โมเสก 4 (ขั้นต่ำ 6 ป้าย)",
+            "slideshow_modern": "สไลด์โชว์ที่ทันสมัย",
+            "mosaic-5": "โมเสก 5 (ขั้นต่ำ 7 ป้าย)"
+          }
+        },
+        "style": {
+          "options": {
+            "style-14": "สไตล์ 14",
+            "style-15": "สไตล์ 15"
+          },
+          "info": "หากข้อความมีขนาดเล็กมากหรือในทางกลับกัน คุณต้องตั้งค่า 'มาตราส่วนขนาดตัวอักษร' สำคัญ! หากคุณตั้งค่าสไลด์โชว์ มีเพียงสไตล์ 1...8 เท่านั้นที่จะพร้อมใช้งานสำหรับเค้าโครงแบนเนอร์ 'สไลด์โชว์'"
+        }
+      },
+      "blocks": {
+        "banner": {
+          "name": "แบนเนอร์",
+          "settings": {
+            "content": {
+              "content": "เนื้อหา",
+              "button": "ปุ่ม",
+              "captions_box_desktop": {
+                "content": "กล่องคำบรรยาย Desktop",
+                "info": "สำหรับการตั้งค่าขั้นสูง"
+              },
+              "captions_box_mobile": {
+                "content": "กล่องคำบรรยาย มือถือ",
+                "info": "สำหรับการตั้งค่าขั้นสูง"
+              }
+            },
+            "video_loop": {
+              "label": "วิดีโอวนซ้ำ"
+            },
+            "custom_caption_colorization": {
+              "label": "ใช้การปรับสีของคำอธิบายภาพที่กำหนดเอง",
+              "info": "แทนที่จะใช้การปรับสีแบนเนอร์เริ่มต้นจากการตั้งค่าธีม / สี - แบนเนอร์"
+            },
+            "color_title": {
+              "label": "ชื่อ"
+            },
+            "color_subtitle": {
+              "label": "คำบรรยาย"
+            },
+            "color_description": {
+              "label": "คำอธิบาย"
+            },
+            "video": {
+              "label": "วีดีโอ"
+            },
+            "color_caption_bg": {
+              "label": "พื้นหลังคำบรรยาย (หากเปิดใช้งาน)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "banners_constructor": {
+          "name": "แบนเนอร์ / ตัวสร้าง"
+        },
+        "banners_preset_1_cars_ex_boxed_2_x2": {
+          "name": "แบนเนอร์ / พรีเซต 1 (รถยนต์ เช่น กล่อง 2x2)"
+        },
+        "banners_preset_2_fashion_ex_fullwidth_2_x1": {
+          "name": "แบนเนอร์ / พรีเซต 2 (แฟชั่น เช่น เต็มความกว้าง 2x1)"
+        },
+        "banners_preset_3_fashion_ex_fullwidth_3_x1_with_white_box": {
+          "name": "แบนเนอร์ / พรีเซต 3 (แฟชั่น เช่น เต็มความกว้าง 3x1 พร้อมกล่องสีขาว)"
+        },
+        "banners_preset_4_fashion_ex_fullwidth_4_x1_with_short_white_box": {
+          "name": "แบนเนอร์ / พรีเซต 4 (แฟชั่น เช่น เต็มความกว้าง 4x1 พร้อมกล่องสั้นสีขาว)"
+        },
+        "banners_preset_5_fashion_ex_fullwidth_2_x1_with_white_box": {
+          "name": "แบนเนอร์ / พรีเซต 5 (แฟชั่น เช่น เต็มความกว้าง 2x1 พร้อมกล่องสีขาว)"
+        },
+        "banners_preset_6_shoes_ex_fullwidth_2_x1": {
+          "name": "แบนเนอร์ / พรีเซต 6 (รองเท้า เช่น เต็มความกว้าง 2x1)"
+        },
+        "banners_preset_7_toys_ex_fullwidth_2_x1_1_x1": {
+          "name": "แบนเนอร์ / พรีเซต 7 (ของเล่น เช่น เต็มความกว้าง 2x1+1x1)"
+        },
+        "banners_preset_8_toys_ex_fullwidth_2_x1": {
+          "name": "แบนเนอร์ / พรีเซต 8 (ของเล่น เช่น เต็มความกว้าง 2x1)"
+        },
+        "banners_preset_9_bags_ex_fullwidth_mosaic_2_2": {
+          "name": "แบนเนอร์ / ที่ตั้งไว้ล่วงหน้า 9 (ถุงเช่น โมเสกเต็มความกว้าง 2+2)"
+        },
+        "banners_preset_11_pets_ex_4_x1": {
+          "name": "แบนเนอร์ / พรีเซต 11 (สัตว์เลี้ยง เช่น 4x1)"
+        },
+        "banners_preset_12_nutrition_ex_fullwidth_3_x1": {
+          "name": "แบนเนอร์ / พรีเซต 12 (โภชนาการ เช่น เต็มความกว้าง 3x1)"
+        },
+        "slideshow_constructor": {
+          "name": "สไลด์โชว์ / ตัวสร้าง"
+        },
+        "banners_preset_10_electronics_ex_mosaic_4_x1": {
+          "name": "แบนเนอร์ / ที่ตั้งไว้ล่วงหน้า 10 (อิเล็กทรอนิกส์ เช่น โมเสก 4x1)"
+        },
+        "banners_preset_13_fishing_ex_boxed_mosaic_3_x1_25_50_25": {
+          "name": "แบนเนอร์ / พรีเซ็ต 13 (ตกปลา เช่น โมเสกกล่อง 3x1 25%/50%/25%)"
+        },
+        "banners_preset_14_tshirts_ex_mosaic_2_2_2": {
+          "name": "แบนเนอร์ / พรีเซ็ต 14 (เสื้อยืด เช่น โมเสก 2+2+2)"
+        },
+        "banners_preset_15_cosmetics_ex_mosaic_2_3_2": {
+          "name": "แบนเนอร์ / พรีเซ็ต 15 (เครื่องสำอาง เช่น โมเสก 2+3+2)"
+        },
+        "banners_preset_16_games_ex_4_in_row": {
+          "name": "แบนเนอร์ / พรีเซ็ต 16 (เกม เช่น 4 เกมในแถว)"
+        },
+        "slideshow_preset_10_modern_games_ex": {
+          "name": "สไลด์โชว์ / พรีเซต 10 สมัยใหม่ (เช่น เกมส์)"
+        },
+        "slideshow_preset_1_classic_style_1": {
+          "name": "สไลด์โชว์ / ตั้งค่าล่วงหน้า 1 สไตล์คลาสสิก 1"
+        },
+        "slideshow_preset_2_classic_style_2": {
+          "name": "สไลด์โชว์ / ตั้งค่าล่วงหน้า 2 สไตล์คลาสสิก 2"
+        },
+        "slideshow_preset_3_fullheight_style_1": {
+          "name": "สไลด์โชว์ / ตั้งค่าล่วงหน้า 3 รูปแบบความสูงเต็ม 1"
+        },
+        "slideshow_preset_4_fullheight_style_2": {
+          "name": "สไลด์โชว์ / ตั้งค่าล่วงหน้า 4 รูปแบบความสูงเต็ม 2"
+        },
+        "slideshow_preset_5_boxed_style_1": {
+          "name": "สไลด์โชว์ / พรีเซต 5 แบบแบบกล่อง 1"
+        },
+        "slideshow_preset_6_ellipse": {
+          "name": "สไลด์โชว์ / ที่ตั้งไว้ล่วงหน้า 6 วงรี"
+        },
+        "slideshow_preset_7_ellipse_fullheight_style_3": {
+          "name": "สไลด์โชว์ / ที่ตั้งไว้ล่วงหน้า 7 รูปแบบ Ellipse Fullheight 3"
+        },
+        "slideshow_preset_8_fullheight_style_4": {
+          "name": "สไลด์โชว์ / ตั้งค่าล่วงหน้า 8 รูปแบบความสูงเต็ม 4"
+        },
+        "slideshow_preset_9_fullheight_style_5": {
+          "name": "สไลด์โชว์ / ตั้งค่าล่วงหน้า 9 รูปแบบความสูงเต็ม 5"
+        },
+        "slideshow_preset_11_boxed_sweets_ex": {
+          "name": "สไลด์โชว์ / พรีเซต 11 ชนิดบรรจุกล่อง (เช่น ขนมหวาน)"
+        }
+      }
+    },
+    "index-blog-posts": {
+      "name": "โพสต์บล็อก",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        },
+        "layout": {
+          "options": {
+            "accordion": "หีบเพลง"
+          }
+        },
+        "inner_space": {
+          "label": "พื้นที่ภายใน",
+          "info": "สำหรับการออกแบบหีบเพลงเท่านั้น"
+        }
+      },
+      "presets": {
+        "blog_posts_constructor": {
+          "name": "โพสต์บล็อก / ตัวสร้าง"
+        },
+        "blog_posts_preset_1_default": {
+          "name": "บล็อกโพสต์ / ที่ตั้งไว้ล่วงหน้า 1 Default"
+        },
+        "blog_posts_preset_2_modern": {
+          "name": "โพสต์บล็อก / ที่ตั้งไว้ล่วงหน้า 2 Modern"
+        },
+        "blog_posts_preset_3_compact": {
+          "name": "โพสต์ในบล็อก / ที่ตั้งไว้ล่วงหน้า 3 Compact"
+        },
+        "blog_posts_preset_4_accordion": {
+          "name": "โพสต์ในบล็อก / ที่ตั้งไว้ล่วงหน้า 4 หีบเพลง"
+        }
+      }
+    },
+    "index-brands-carousel": {
+      "name": "แบรนด์",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "button": "ปุ่ม",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        },
+        "brands_auto_limit": {
+          "label": "ขีดจำกัดสำหรับแบรนด์รถยนต์"
+        },
+        "slides_per_column": {
+          "label": "สไลด์ต่อคอลัมน์บนเดสก์ท็อป",
+          "info": "เฉพาะในกรณีที่แสดงเป็นภาพหมุนเท่านั้น"
+        },
+        "slides_per_column_mobile": {
+          "label": "สไลด์ต่อคอลัมน์บนมือถือ",
+          "info": "เฉพาะในกรณีที่แสดงเป็นภาพหมุนเท่านั้น"
+        },
+        "layout": {
+          "label": "แสดงเป็น",
+          "options": {
+            "grid_carousel": "ม้าหมุนแห่งกริด",
+            "grid": "กริด"
+          }
+        },
+        "style": {
+          "label": "เลือกรูปแบบการออกแบบของแบรนด์"
+        },
+        "images_auto_height_padding": {
+          "label": "อัตราส่วนกว้างยาวสำหรับความสูงอัตโนมัติ"
+        }
+      },
+      "blocks": {
+        "brand": {
+          "name": "ยี่ห้อ"
+        }
+      },
+      "presets": {
+        "brands_constructor": {
+          "name": "แบรนด์ / คอนสตรัคเตอร์"
+        },
+        "brands_preset_default": {
+          "name": "แบรนด์ / ที่ตั้งไว้ล่วงหน้า Default"
+        },
+        "brands_preset_1_4_x3_grid_carousel": {
+          "name": "ยี่ห้อ / ที่ตั้งไว้ล่วงหน้า 1 (4x3 grid-carousel)"
+        },
+        "brands_preset_2_6_x1_carousel_of_circles": {
+          "name": "ยี่ห้อ / ที่ตั้งไว้ล่วงหน้า 2 (วงล้อหมุน 6x1)"
+        },
+        "brands_preset_3_6_x1_carousel_of_rectangles": {
+          "name": "ยี่ห้อ / ที่ตั้งไว้ล่วงหน้า 3 (วงล้อสี่เหลี่ยม 6x1)"
+        },
+        "brands_preset_4_6_x1_carousel_of_bordered_circles": {
+          "name": "ยี่ห้อ / ที่ตั้งไว้ล่วงหน้า 4 (วงล้อ 6x1 ของวงกลมที่มีเส้นขอบ)"
+        },
+        "brands_preset_5_6_x1_large_ex_fish_skin": {
+          "name": "ยี่ห้อ / ค่าที่ตั้งไว้ 5 (ขนาดใหญ่ 6x1 - เช่น หนังปลา)"
+        }
+      }
+    },
+    "index-categories-styled": {
+      "name": "หมวดหมู่ styled",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "button": "ปุ่ม",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        }
+      },
+      "blocks": {
+        "category": {
+          "name": "หมวดหมู่"
+        }
+      },
+      "presets": {
+        "categories_styled": {
+          "name": "หมวดหมู่ styled"
+        }
+      }
+    },
+    "index-categories-with-subcategories-banners": {
+      "name": "หมวดหมู่ ต้นไม้ + ตัวเลื่อน",
+      "settings": {
+        "content": {
+          "content": "เนื้อหา",
+          "be_sure_that_you_created_navigation_catalog_with_all_1_st_level_and_2_nd_level_c": "ตรวจสอบให้แน่ใจว่าคุณได้สร้างการนำทาง -> แค็ตตาล็อกที่มีคอลเล็กชันระดับที่ 1 และระดับที่ 2 ทั้งหมด",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        }
+      },
+      "blocks": {
+        "banner": {
+          "name": "แบนเนอร์"
+        }
+      },
+      "presets": {
+        "categories_tree_slider": {
+          "name": "หมวดหมู่ ต้นไม้ + ตัวเลื่อน"
+        }
+      }
+    },
+    "index-categories-with-subcategories": {
+      "name": "หมวดหมู่ขยาย",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "be_sure_that_you_created_navigation_catalog_with_all_1_st_level_and_2_nd_level_c": "ตรวจสอบให้แน่ใจว่าคุณได้สร้างการนำทาง -> แค็ตตาล็อกที่มีคอลเล็กชันระดับที่ 1 และระดับที่ 2 ทั้งหมด",
+          "button": "ปุ่ม",
+          "widget_outputs_by_default_outputs_all_subcategories_from_selected_navigation_but": "วิดเจ็ตเอาท์พุตตามค่าเริ่มต้นจะส่งออกหมวดหมู่ย่อยทั้งหมดจากการนำทางที่เลือก แต่คุณสามารถส่งออกเฉพาะหมวดหมู่ที่ระบุด้วยตนเองโดยการเพิ่มบล็อกส่วน",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        }
+      },
+      "blocks": {
+        "category": {
+          "name": "หมวดหมู่"
+        }
+      },
+      "presets": {
+        "categories_expanded": {
+          "name": "หมวดหมู่ขยาย"
+        }
+      }
+    },
+    "index-categories": {
+      "name": "หมวดหมู่",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "button": "ปุ่ม",
+          "section_width": "ความกว้างของส่วน",
+          "autoloader": {
+            "content": "ตัวโหลดอัตโนมัติ",
+            "info": "เติมตัวอย่างคอลเลกชัน ชื่อ URL โดยอัตโนมัติแทนการกำหนดเอง (โดย 'เพิ่มแบนเนอร์')"
+          },
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        },
+        "autoload": {
+          "label": "เติมส่วนจากคอลเลกชัน",
+          "info": "แทน 'เพิ่มแบนเนอร์' ด้วยตนเอง"
+        },
+        "collection_list": {
+          "label": "เลือกคอลเลกชัน"
+        },
+        "style": {
+          "options": {
+            "tiny": "ขนาดเล็ก"
+          }
+        },
+        "heading": {
+          "label": "หัวเรื่อง"
+        },
+        "layout": {
+          "options": {
+            "title_middle_shaped": "ชื่อด้านใน (รูปทรง)"
+          }
+        }
+      },
+      "blocks": {
+        "category": {
+          "name": "หมวดหมู่",
+          "settings": {
+            "content": {
+              "informative_layout": "เค้าโครงข้อมูล",
+              "captions_colorization_instead_of_default_banners_colorization_from_theme_setting": "การปรับสีของคำบรรยาย แทนที่จะใช้การปรับสีแบนเนอร์เริ่มต้นจากการตั้งค่าธีม / สี - แบนเนอร์"
+            },
+            "title": {
+              "label": "ชื่อ"
+            },
+            "color_title": {
+              "label": "คำบรรยายภาพ"
+            },
+            "color_subtitle": {
+              "label": "คำบรรยาย"
+            }
+          }
+        }
+      },
+      "presets": {
+        "categories_constructor": {
+          "name": "หมวดหมู่ / ตัวสร้าง"
+        },
+        "categories_preset_default": {
+          "name": "หมวดหมู่ / ที่ตั้งไว้ล่วงหน้า Default"
+        },
+        "categories_preset_informative": {
+          "name": "หมวดหมู่ / ข้อมูลที่ตั้งไว้ล่วงหน้า"
+        },
+        "categories_preset_big": {
+          "name": "หมวดหมู่ / ที่ตั้งไว้ล่วงหน้า Big"
+        },
+        "categories_preset_title_inner": {
+          "name": "หมวดหมู่ / ที่ตั้งไว้ล่วงหน้า ชื่อ inner"
+        },
+        "categories_preset_title_inner_rectangular": {
+          "name": "หมวดหมู่ / ที่ตั้งไว้ล่วงหน้า ชื่อด้านใน (สี่เหลี่ยม)"
+        },
+        "categories_preset_title_inner_rectangular_fluid": {
+          "name": "หมวดหมู่ / ที่ตั้งไว้ล่วงหน้าชื่อของเหลวภายใน (สี่เหลี่ยม)"
+        },
+        "categories_preset_title_under_circle_4_in_row": {
+          "name": "หมวดหมู่ / ชื่อที่ตั้งล่วงหน้าภายใต้ (วงกลม 4 แถว)"
+        },
+        "categories_preset_title_under_circle_6_in_row": {
+          "name": "หมวดหมู่ / ชื่อที่ตั้งล่วงหน้าภายใต้ (วงกลม 6 แถว)"
+        },
+        "categories_preset_title_under_rectangular_4_in_row": {
+          "name": "หมวดหมู่ / ชื่อที่ตั้งล่วงหน้า ภายใต้ (สี่เหลี่ยม 4 แถว)"
+        },
+        "categories_preset_title_under_rectangular_6_in_row": {
+          "name": "หมวดหมู่ / ชื่อที่ตั้งล่วงหน้า ภายใต้ (สี่เหลี่ยม 6 แถว)"
+        },
+        "categories_preset_default_carousel": {
+          "name": "หมวดหมู่ / ที่ตั้งไว้ล่วงหน้า เริ่มต้น / ม้าหมุน"
+        },
+        "categories_preset_informative_carousel": {
+          "name": "หมวดหมู่ / ข้อมูลที่ตั้งไว้ล่วงหน้า / ม้าหมุน"
+        },
+        "categories_preset_big_carousel": {
+          "name": "หมวดหมู่ / ที่ตั้งไว้ล่วงหน้า ใหญ่ / ม้าหมุน"
+        },
+        "categories_preset_title_under_circle_4_in_row_carousel": {
+          "name": "หมวดหมู่ / ชื่อเรื่องที่กำหนดไว้ล่วงหน้าภายใต้ (วงกลม 4 แถว) / Carousel"
+        },
+        "categories_preset_title_under_circle_6_in_row_carousel": {
+          "name": "หมวดหมู่ / ชื่อเรื่องที่กำหนดไว้ล่วงหน้าภายใต้ (วงกลม 6 แถว) / Carousel"
+        },
+        "categories_preset_title_under_rectangular_4_in_row_carousel": {
+          "name": "หมวดหมู่ / ชื่อเรื่องที่กำหนดไว้ล่วงหน้าภายใต้ (สี่เหลี่ยม 4 แถว) / Carousel"
+        },
+        "categories_preset_title_under_rectangular_6_in_row_carousel": {
+          "name": "หมวดหมู่ / ชื่อเรื่องที่กำหนดไว้ล่วงหน้าภายใต้ (สี่เหลี่ยม 6 แถว) / Carousel"
+        },
+        "categories_preset_title_inner_carousel": {
+          "name": "หมวดหมู่ / ที่ตั้งไว้ล่วงหน้า ชื่อเรื่องภายใน / ม้าหมุน"
+        },
+        "categories_preset_title_inner_rectangular_carousel": {
+          "name": "หมวดหมู่ / ที่ตั้งไว้ล่วงหน้า หัวเรื่องด้านใน (สี่เหลี่ยม) / ม้าหมุน"
+        },
+        "categories_preset_title_inner_rectangular_fluid_carousel": {
+          "name": "หมวดหมู่ / ของเหลวชื่อเรื่องภายใน (สี่เหลี่ยม) ที่ตั้งไว้ล่วงหน้า / ม้าหมุน"
+        },
+        "categories_preset_title_under_circle_8_in_row": {
+          "name": "หมวดหมู่ / ชื่อที่ตั้งไว้ล่วงหน้าใต้ (วงกลม 8 ในแถว)"
+        },
+        "categories_preset_title_inner_shaped": {
+          "name": "หมวดหมู่ / ที่ตั้งไว้ล่วงหน้า ชื่อเรื่อง ภายใน (รูปทรง)"
+        },
+        "categories_preset_title_inner_shaped_carousel": {
+          "name": "หมวดหมู่ / ชื่อที่ตั้งไว้ล่วงหน้า (มีรูปทรง) / ม้าหมุน"
+        }
+      }
+    },
+    "index-chart": {
+      "name": "แผนภูมิข้อมูล",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        }
+      },
+      "blocks": {
+        "chart": {
+          "name": "แผนภูมิ"
+        },
+        "chart-custom": {
+          "name": "แผนภูมิกำหนดเอง"
+        }
+      },
+      "presets": {
+        "info_charts": {
+          "name": "ข้อมูล: Charts"
+        }
+      }
+    },
+    "index-contact": {
+      "name": "ติดต่อ",
+      "blocks": {
+        "form": {
+          "name": "รูปร่าง"
+        },
+        "map": {
+          "name": "แผนที่",
+          "settings": {
+            "content": {
+              "social_media_icons": {
+                "content": "ไอคอนโซเชียลมีเดีย",
+                "info": "หากต้องการแสดงบัญชีโซเชียลมีเดีย ให้เชื่อมโยงในการตั้งค่าธีมของคุณ"
+              },
+              "map": "แผนที่"
+            }
+          }
+        },
+        "info": {
+          "name": "ข้อมูล"
+        }
+      },
+      "presets": {
+        "contact_form_constructor": {
+          "name": "แบบฟอร์มการติดต่อ / คอนสตรัคเตอร์"
+        },
+        "contact_form_preset_1_feedback_form_map": {
+          "name": "แบบฟอร์มติดต่อ / ที่ตั้งไว้ล่วงหน้า 1 แบบฟอร์มคำติชม + แผนที่"
+        },
+        "contact_form_preset_2_map_feedback_form": {
+          "name": "แบบฟอร์มติดต่อ / ที่ตั้งไว้ล่วงหน้า 2 แผนที่ + แบบฟอร์มคำติชม"
+        },
+        "contact_form_preset_3_only_feedback_form": {
+          "name": "แบบฟอร์มติดต่อ / ที่ตั้งไว้ล่วงหน้า 3 แบบฟอร์มคำติชมเท่านั้น"
+        },
+        "contact_form_preset_4_only_map": {
+          "name": "แบบฟอร์มการติดต่อ / ที่ตั้งไว้ล่วงหน้า 4 แผนที่เท่านั้น"
+        }
+      },
+      "settings": {
+        "content": {
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        }
+      }
+    },
+    "index-faq": {
+      "name": "คำถามที่พบบ่อย",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน"
+        },
+        "collapsible_tabs": {
+          "label": "คำตอบแบบยุบได้"
+        },
+        "collapsible_tabs_style": {
+          "label": "รูปแบบคำตอบแบบพับได้",
+          "options": {
+            "default": "ค่าเริ่มต้น",
+            "bg": "พื้นหลัง"
+          }
+        }
+      },
+      "blocks": {
+        "qa": {
+          "name": "คำถามคำตอบ"
+        }
+      },
+      "presets": {
+        "faq_constructor": {
+          "name": "คำถามที่พบบ่อย / ตัวสร้าง"
+        },
+        "faq_preset_1_classic_tabbed": {
+          "name": "คำถามที่พบบ่อย / ที่ตั้งไว้ล่วงหน้า 1 แท็บคลาสสิก"
+        },
+        "faq_preset_2_full_list": {
+          "name": "คำถามที่พบบ่อย / ที่ตั้งไว้ล่วงหน้า 2 รายการทั้งหมด"
+        },
+        "faq_preset_3_alternate": {
+          "name": "คำถามที่พบบ่อย / ที่ตั้งไว้ล่วงหน้า 3 สำรอง"
+        },
+        "faq_preset_4_modern_tabbed": {
+          "name": "คำถามที่พบบ่อย / ที่ตั้งไว้ล่วงหน้า 4 แท็บสมัยใหม่"
+        },
+        "faq_preset_5_modern_full_list": {
+          "name": "คำถามที่พบบ่อย / ที่ตั้งไว้ล่วงหน้า 5 รายการเต็มที่ทันสมัย"
+        },
+        "faq_preset_2_full_list_collapsible": {
+          "name": "คำถามที่พบบ่อย / ที่ตั้งไว้ล่วงหน้า 2 รายการทั้งหมด - พับได้"
+        },
+        "faq_preset_6_tabbed_list_collapsible_style_2": {
+          "name": "คำถามที่พบบ่อย / ที่ตั้งไว้ล่วงหน้า 6 รายการแบบแท็บ - รูปแบบที่ยุบได้ 2"
+        }
+      }
+    },
+    "index-featured-product": {
+      "name": "สินค้าเดี่ยว",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "captions_colorization_instead_of_default_banners_colorization_from_theme_setting": "การปรับสีของคำบรรยาย แทนที่จะใช้การปรับสีแบนเนอร์เริ่มต้นจากการตั้งค่าธีม / สี - แบนเนอร์",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        },
+        "color_title": {
+          "label": "ชื่อผลิตภัณฑ์"
+        },
+        "color_subtitle": {
+          "label": "คำบรรยายผลิตภัณฑ์"
+        },
+        "color_stars": {
+          "label": "ดาวสินค้า"
+        },
+        "image_aspect_ratio": {
+          "label": "อัตราส่วนภาพของสื่อ"
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "ภาพ"
+        }
+      },
+      "presets": {
+        "product_single_constructor": {
+          "name": "ผลิตภัณฑ์เดียว / ตัวสร้าง"
+        },
+        "product_single_preset_1_central_image_toys_ex": {
+          "name": "สินค้าเดี่ยว/พรีเซ็ต 1 Central image(Toys ex.)"
+        },
+        "product_single_preset_1_central_image_reversed_toys_ex": {
+          "name": "สินค้าเดี่ยว / ที่ตั้งไว้ล่วงหน้า 1 ภาพกลางกลับด้าน (ของเล่นเช่น.)"
+        },
+        "product_single_preset_2_side_image_bags_ex": {
+          "name": "สินค้าเดี่ยว/พรีเซ็ต 2 ภาพด้านข้าง (Bags ex.)"
+        },
+        "product_single_preset_2_side_image_reversed_bags_ex": {
+          "name": "สินค้าเดี่ยว / ที่ตั้งไว้ล่วงหน้า 2 ภาพด้านข้างกลับด้าน (ถุงเช่น.)"
+        }
+      }
+    },
+    "index-gallery": {
+      "name": "แกลลอรี่",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        },
+        "ticker_mode": {
+          "label": "โหมดทิกเกอร์",
+          "info": "จะเปิดเฉพาะเมื่อมีรูปภาพมากกว่า 5 รูป"
+        },
+        "images_auto_height": {
+          "label": "ความสูงอัตโนมัติสำหรับรูปภาพ",
+          "info": "มีประโยชน์หากรูปภาพมีขนาดแตกต่างกัน"
+        },
+        "images_auto_height_padding": {
+          "label": "อัตราส่วนภาพของความสูงของภาพ"
+        },
+        "ticker_mode_size": {
+          "label": "ขนาดภาพทิกเกอร์",
+          "options": {
+            "sm": "เล็ก",
+            "md": "กลาง",
+            "lg": "ใหญ่"
+          }
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "ภาพ"
+        }
+      },
+      "presets": {
+        "gallery": {
+          "name": "แกลลอรี่"
+        },
+        "gallery_ticker": {
+          "name": "แกลเลอรี่ - ทิกเกอร์"
+        },
+        "gallery_ticker_small": {
+          "name": "แกลเลอรี่ - ทิกเกอร์ - เล็ก"
+        }
+      }
+    },
+    "index-icons": {
+      "name": "ไอคอน",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        },
+        "heading_alignment": {
+          "label": "การจัดตำแหน่งหัวเรื่อง",
+          "options": {
+            "left": "ซ้าย",
+            "center": "ศูนย์"
+          }
+        },
+        "heading": {
+          "label": "หัวเรื่อง"
+        },
+        "subtitle": {
+          "label": "คำบรรยาย"
+        },
+        "per_view": {
+          "label": "ไอคอนต่อแถวบนเดสก์ท็อป",
+          "info": "คอลัมน์ที่ระบุต่อแถวอาจแตกต่างจากชุดต่อแถวเนื่องจากส่วนนี้ใช้กริดอัจฉริยะเพื่อการจัดเรียงคอลัมน์ในแถวที่ประสบความสำเร็จสูงสุดและเพื่อให้ได้มุมมองที่ดีที่สุด",
+          "options": {
+            "2": "2",
+            "3": "3",
+            "4": "4",
+            "5": "5"
+          }
+        },
+        "per_view_mobile": {
+          "label": "ไอคอนต่อแถวบนมือถือ",
+          "options": {
+            "1": "1",
+            "2": "2",
+            "3": "3"
+          }
+        }
+      },
+      "blocks": {
+        "icon": {
+          "name": "ไอคอน",
+          "settings": {
+            "only_image": {
+              "label": "แสดงเฉพาะภาพ"
+            }
+          }
+        }
+      },
+      "presets": {
+        "icons_constructor": {
+          "name": "ไอคอน / ตัวสร้าง"
+        },
+        "icons_preset_1_horizontal": {
+          "name": "ไอคอน / ที่ตั้งไว้ล่วงหน้า 1 แนวนอน"
+        },
+        "icons_preset_2_vertical": {
+          "name": "ไอคอน / ที่ตั้งไว้ล่วงหน้า 2 แนวตั้ง"
+        },
+        "icons_preset_1_horizontal_style_2": {
+          "name": "ไอคอน / พรีเซ็ต 1 รูปแบบแนวนอน 2"
+        },
+        "icons_preset_1_horizontal_with_background": {
+          "name": "ไอคอน / พรีเซ็ต 1 แนวนอนพร้อมพื้นหลัง"
+        },
+        "icons_preset_2_vertical_with_background": {
+          "name": "ไอคอน / พรีเซ็ต 2 แนวตั้งพร้อมพื้นหลัง"
+        },
+        "icons_preset_3_vertical_bordered": {
+          "name": "ไอคอน / ที่ตั้งไว้ล่วงหน้า 3 มีขอบแนวตั้ง"
+        },
+        "icons_preset_4_vertical_partly_backgrounded": {
+          "name": "ไอคอน / ที่ตั้งไว้ล่วงหน้า 4 แนวตั้งพื้นหลังบางส่วน"
+        },
+        "icons_preset_4_horizontal_partly_backgrounded": {
+          "name": "ไอคอน / ที่ตั้งไว้ล่วงหน้า 4 พื้นหลังแนวนอนบางส่วน"
+        },
+        "icons_preset_4_horizontal_partly_backgrounded_tshirts": {
+          "name": "ไอคอน / พรีเซ็ต 4 พื้นหลังแนวนอนบางส่วน - เสื้อยืด"
+        }
+      }
+    },
+    "index-image-bg-text": {
+      "name": "ภาพเต็มความกว้างพร้อมข้อความ",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_general": "มาตราทั่วไป"
+        }
+      },
+      "presets": {
+        "text_with_image_preset_cars_in_footer": {
+          "name": "ข้อความพร้อมรูปภาพ / รถยนต์ที่ตั้งไว้ล่วงหน้าในส่วนท้าย"
+        },
+        "text_with_image_preset_cars_in_header": {
+          "name": "ข้อความพร้อมรูปภาพ / รถยนต์ที่ตั้งไว้ล่วงหน้าในส่วนหัว"
+        }
+      }
+    },
+    "index-instagram": {
+      "name": "อินสตาแกรม",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        },
+        "layout": {
+          "options": {
+            "square_grid_3": "ตารางสี่เหลี่ยม 3"
+          }
+        }
+      },
+      "blocks": {
+        "photo": {
+          "name": "รูปถ่าย"
+        }
+      },
+      "presets": {
+        "instagram_constructor": {
+          "name": "อินสตาแกรม / คอนสตรัคเตอร์"
+        },
+        "instagram_preset_1_grid_of_circles": {
+          "name": "Instagram / ที่ตั้งไว้ล่วงหน้า 1 ตารางวงกลม"
+        },
+        "instagram_preset_2_grid_of_squares": {
+          "name": "Instagram / ที่ตั้งไว้ล่วงหน้า 2 ตารางสี่เหลี่ยม"
+        },
+        "instagram_preset_3_grid_of_squares": {
+          "name": "Instagram / ที่ตั้งไว้ล่วงหน้า 3 ตารางสี่เหลี่ยม"
+        },
+        "instagram_preset_4_carousel_of_squares": {
+          "name": "Instagram / ที่ตั้งไว้ล่วงหน้า 4 Carousel of squares"
+        },
+        "instagram_preset_5_grid_of_squares_mixed": {
+          "name": "Instagram / ตั้งค่าล่วงหน้า 5 ตารางสี่เหลี่ยมผสม"
+        }
+      }
+    },
+    "index-lookbook": {
+      "name": "มองหนังสือ",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "button": "ปุ่ม",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        },
+        "per_row": {
+          "options": {
+            "1": "1"
+          }
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "ภาพ",
+          "settings": {
+            "content": {
+              "product_1": "สินค้า 1",
+              "product_2": "สินค้า2",
+              "product_3": "สินค้า 3",
+              "product_4": "สินค้า 4",
+              "product_5": "สินค้า 5"
+            }
+          }
+        }
+      },
+      "presets": {
+        "lookbook_constructor": {
+          "name": "Lookbook / ตัวสร้าง"
+        },
+        "lookbook_preset_1_fullwidth_3_x1": {
+          "name": "Lookbook / ที่ตั้งไว้ล่วงหน้า 1 เต็มความกว้าง 3x1"
+        },
+        "lookbook_preset_2_boxed_2_x2": {
+          "name": "Lookbook / พรีเซ็ต 2 กล่อง 2x2"
+        },
+        "lookbook_preset_3_boxed_3_x1": {
+          "name": "Lookbook / พรีเซ็ต 3 กล่อง 3x1"
+        },
+        "lookbook_preset_4_fullwidth_4_x2_no_space": {
+          "name": "Lookbook / ที่ตั้งไว้ล่วงหน้า 4 เต็มความกว้าง 4x2 ไม่มีช่องว่าง"
+        }
+      }
+    },
+    "index-product-carousel-tabs": {
+      "name": "แท็บม้าหมุนผลิตภัณฑ์",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        }
+      },
+      "blocks": {
+        "tab": {
+          "name": "แท็บ"
+        }
+      },
+      "presets": {
+        "products_carousel_tabbed": {
+          "name": "แท็บม้าหมุนผลิตภัณฑ์"
+        }
+      }
+    },
+    "index-product-carousel": {
+      "name": "สินค้าม้าหมุน",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "banner": "แบนเนอร์",
+          "background": {
+            "content": "พื้นหลัง",
+            "info": "ปิดการใช้งานโหมดของเหลว"
+          },
+          "section_width": "ความกว้างของส่วน",
+          "button": {
+            "content": "ปุ่ม",
+            "info": "เฉพาะเมื่อเค้าโครงหัวเรื่องตั้งค่าเป็น 'ซ้าย' หรือทำเครื่องหมายที่แบนเนอร์สำหรับภาพหมุน"
+          },
+          "advanced": "ขั้นสูง",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป",
+          "if_wide_layout_with_banner": "หากจัดวางแบบกว้างพร้อมแบนเนอร์"
+        },
+        "compact": {
+          "label": "โหมดกะทัดรัดหาก 1 สไลด์ต่อการดู"
+        },
+        "reverse": {
+          "label": "โหมดย้อนกลับหาก 1 สไลด์ต่อการดู"
+        },
+        "placeholder": {
+          "label": "แสดงตัวยึดตำแหน่งหากไม่มีรูปภาพ"
+        },
+        "hide_on_mobile": {
+          "label": "ซ่อนบนมือถือ"
+        },
+        "banner_position": {
+          "label": "ตำแหน่งแบนเนอร์",
+          "options": {
+            "flex-row-reverse": "ขวา",
+            "flex-row": "ซ้าย"
+          }
+        },
+        "banner_text_decor": {
+          "label": "การตกแต่งคำบรรยาย",
+          "info": "ใช้เส้นขีดกับชื่อเรื่องและเงาสำหรับคำบรรยาย"
+        },
+        "image_bg": {
+          "label": "พื้นหลังบล็อกด้านใน"
+        },
+        "pagination_invert_color": {
+          "label": "สลับสีการแบ่งหน้า"
+        }
+      },
+      "presets": {
+        "products_carousel_constructor": {
+          "name": "สินค้า carousel / constructor"
+        },
+        "products_carousel_preset_1_default": {
+          "name": "สินค้า carousel / preset 1 Default"
+        },
+        "products_carousel_preset_2_small_banner": {
+          "name": "สินค้าแบบหมุน / พรีเซต 2 แบนเนอร์ขนาดเล็ก"
+        },
+        "products_carousel_preset_3_wide_banner": {
+          "name": "สินค้า carousel / preset 3 Wide banner"
+        },
+        "products_carousel_preset_4_countdown": {
+          "name": "สินค้า carousel / preset 4 Countdown"
+        },
+        "products_carousel_preset_5_compact_heading": {
+          "name": "สินค้า carousel / preset 5 Compact heading"
+        },
+        "products_carousel_preset_6_single_product": {
+          "name": "ม้าหมุนผลิตภัณฑ์ / ตั้งค่าล่วงหน้า 6 ผลิตภัณฑ์เดียว"
+        }
+      }
+    },
+    "index-product-grid": {
+      "name": "ตารางผลิตภัณฑ์",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "banner": "แบนเนอร์",
+          "button": "ปุ่ม",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        },
+        "layout": {
+          "options": {
+            "fixed_banner_reversed": "แบนเนอร์คงที่ - ย้อนกลับ"
+          }
+        },
+        "mini_horizontal_banner_reversed": {
+          "label": "ย้อนกลับสำหรับ \"แนวนอนขนาดเล็กพร้อมแบนเนอร์\""
+        }
+      },
+      "presets": {
+        "products_grid_constructor": {
+          "name": "ผลิตภัณฑ์กริด / ตัวสร้าง"
+        },
+        "products_grid_preset_default": {
+          "name": "ตารางผลิตภัณฑ์ / ที่ตั้งไว้ล่วงหน้า Default"
+        },
+        "products_grid_preset_1_fullwidth_carousel_of_grids": {
+          "name": "ตารางผลิตภัณฑ์ / ที่ตั้งไว้ล่วงหน้า 1 ภาพหมุนเต็มความกว้างของกริด"
+        },
+        "products_grid_preset_2_mini": {
+          "name": "ตารางผลิตภัณฑ์ / ที่ตั้งไว้ล่วงหน้า 2 Mini"
+        },
+        "products_carousel_preset_6_carousel_2_x1_with_wide_card": {
+          "name": "สินค้า carousel / preset 6 Carousel 2x1 พร้อมการ์ดแบบกว้าง"
+        },
+        "products_grid_preset_3_mini_with_banner": {
+          "name": "ตารางผลิตภัณฑ์ / ที่ตั้งไว้ล่วงหน้า 3 มินิพร้อมแบนเนอร์"
+        },
+        "products_grid_preset_4_default_with_banner": {
+          "name": "ตารางผลิตภัณฑ์ / พรีเซ็ต 4 ค่าเริ่มต้นพร้อมแบนเนอร์"
+        },
+        "products_grid_preset_5_default_with_banner_reversed": {
+          "name": "ตารางผลิตภัณฑ์ / พรีเซ็ต 5 ค่าเริ่มต้นพร้อมแบนเนอร์ - กลับด้าน"
+        }
+      }
+    },
+    "index-quote-image": {
+      "name": "ข้อมูล: อ้าง + รูปภาพ",
+      "settings": {
+        "content": {
+          "content": "เนื้อหา",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        }
+      },
+      "presets": {
+        "info_quote_image": {
+          "name": "ข้อมูล: อ้าง + รูปภาพ"
+        }
+      }
+    },
+    "index-recently-viewed-items": {
+      "name": "รายการที่ดูล่าสุด",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        }
+      },
+      "presets": {
+        "recently_viewed_items": {
+          "name": "รายการที่ดูล่าสุด"
+        }
+      }
+    },
+    "index-reviews": {
+      "name": "รีวิวสินค้า",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "button": "ปุ่ม",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        },
+        "masonry": {
+          "label": "ตารางก่ออิฐ",
+          "info": "ไม่แนะนำหากเปิดใช้งานส่วน ajax"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "ทบทวน"
+        }
+      },
+      "presets": {
+        "product_reviews_constructor": {
+          "name": "บทวิจารณ์ผลิตภัณฑ์ / คอนสตรัคเตอร์"
+        },
+        "product_reviews_preset_toys": {
+          "name": "บทวิจารณ์สินค้า / ที่ตั้งไว้ล่วงหน้า ของเล่น"
+        }
+      }
+    },
+    "index-testimonials": {
+      "name": "รับรองร้านค้า",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "banner": {
+            "content": "แบนเนอร์",
+            "info": "สำหรับเค้าโครง Carousel พร้อมแบนเนอร์"
+          },
+          "button": {
+            "content": "ปุ่ม",
+            "info": "สำหรับเค้าโครง Carousel พร้อมแบนเนอร์"
+          },
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "ทบทวน"
+        }
+      },
+      "presets": {
+        "store_testimonials_constructor": {
+          "name": "รับรองการจัดเก็บ / ตัวสร้าง"
+        },
+        "store_testimonials_preset_1_carousel": {
+          "name": "รับรองร้านค้า / ที่ตั้งไว้ล่วงหน้า 1 Carousel"
+        },
+        "store_testimonials_preset_2_carousel_with_banner": {
+          "name": "รับรองร้านค้า / ที่ตั้งไว้ล่วงหน้า 2 ม้าหมุนพร้อมแบนเนอร์"
+        }
+      }
+    },
+    "index-text-social-media": {
+      "name": "ข้อมูล: ข้อความ + โซเชียลมีเดีย",
+      "blocks": {
+        "text": {
+          "name": "ข้อความ"
+        },
+        "social-media": {
+          "name": "สื่อสังคม",
+          "settings": {
+            "content": {
+              "social_media_icons": {
+                "content": "ไอคอนโซเชียลมีเดีย",
+                "info": "หากต้องการแสดงบัญชีโซเชียลมีเดีย ให้เชื่อมโยงในการตั้งค่าธีมของคุณ"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "social_icons_with_text": {
+          "name": "ไอคอนโซเชียลพร้อมข้อความ"
+        }
+      },
+      "settings": {
+        "content": {
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        }
+      }
+    },
+    "index-video": {
+      "name": "วีดีโอ",
+      "settings": {
+        "content": {
+          "layout_general": "เค้าโครงทั่วไป",
+          "content": "เนื้อหา",
+          "shopify_hosted_video": "วิดีโอที่โฮสต์โดย SHOPIFY",
+          "or_embed_video_from_url": "หรือฝังวิดีโอจาก URL",
+          "shows_when_no_shopify_hosted_video_is_selected": "แสดงเมื่อไม่ได้เลือกวิดีโอที่โฮสต์โดย Shopify",
+          "button": "ปุ่ม",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        }
+      },
+      "presets": {
+        "video_you_tube_player": {
+          "name": "เครื่องเล่นวิดีโอ YouTube"
+        },
+        "video_vimeo_player": {
+          "name": "เครื่องเล่นวิดีโอ Vimeo"
+        },
+        "video_self_hosted": {
+          "name": "โฮสต์วิดีโอด้วยตนเอง"
+        }
+      }
+    },
+    "index-welcome": {
+      "name": "ข้อความพร้อมรูปภาพ",
+      "settings": {
+        "content": {
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "image": "ภาพ",
+          "background": "พื้นหลัง",
+          "button": "ปุ่ม",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        },
+        "side_spaces": {
+          "label": "พื้นที่ด้านข้าง",
+          "info": "เฉพาะเค้าโครง 'ภาพด้านขวา (มีย้อนกลับ)' เท่านั้น"
+        },
+        "text_column_max": {
+          "label": "จำกัดความกว้างของเนื้อหา"
+        },
+        "text_column_max_width": {
+          "label": "ความกว้างของคอลัมน์เนื้อหา",
+          "info": "ความกว้าง MAX ของคอลัมน์เนื้อหาสำหรับเดสก์ท็อปและเลย์เอาต์ 3,4,5,6 เท่านั้น"
+        },
+        "image_column_width": {
+          "label": "ความกว้างของคอลัมน์รูปภาพ",
+          "info": "ความกว้างของคอลัมน์รูปภาพสำหรับเดสก์ท็อปและเลย์เอาต์ 3,4,5 เท่านั้น"
+        },
+        "color_placeholder": {
+          "label": "ตัวโหลดพื้นหลังตัวยึดตำแหน่ง",
+          "info": "ตั้งค่าสีหลักของภาพ (ทำให้ภาพดูนุ่มนวลขึ้น)"
+        },
+        "description_aligment": {
+          "label": "การจัดแนวข้อความ",
+          "info": "ใช้ไม่ได้กับทุกเลย์เอาต์",
+          "options": {
+            "start": "เริ่ม",
+            "center": "ศูนย์",
+            "end": "ขวา"
+          }
+        },
+        "layout": {
+          "options": {
+            "layout_6": "ข้อความภายในเมฆ"
+          }
+        },
+        "image_bg": {
+          "label": "ภาพพื้นหลัง"
+        }
+      },
+      "presets": {
+        "text_with_image_constructor": {
+          "name": "ข้อความพร้อมรูปภาพ / ตัวสร้าง"
+        },
+        "text_with_image_preset_shoes": {
+          "name": "ข้อความพร้อมรูปภาพ / รองเท้าที่กำหนดไว้ล่วงหน้า"
+        },
+        "text_with_image_preset_toys": {
+          "name": "ข้อความพร้อมรูปภาพ / ของเล่นที่ตั้งไว้ล่วงหน้า"
+        },
+        "text_with_image_preset_image_on_the_left": {
+          "name": "ข้อความที่มีรูปภาพ / รูปภาพที่ตั้งไว้ล่วงหน้าทางด้านซ้าย"
+        },
+        "text_with_image_preset_pets": {
+          "name": "ข้อความพร้อมรูปภาพ / สัตว์เลี้ยงที่ตั้งไว้ล่วงหน้า"
+        },
+        "text_with_image_preset_image_on_the_right": {
+          "name": "ข้อความที่มีรูปภาพ / รูปภาพที่ตั้งไว้ล่วงหน้าทางด้านขวา"
+        },
+        "text_with_image_preset_image_on_the_right_no_spaces": {
+          "name": "ข้อความพร้อมรูปภาพ / รูปภาพที่ตั้งไว้ทางด้านขวา (ไม่มีการเว้นวรรค)"
+        },
+        "text_inside_the_cloud_preset_sweets": {
+          "name": "ข้อความภายในคลาวด์ / ขนมหวานที่ตั้งไว้ล่วงหน้า"
+        }
+      }
+    },
+    "main-404": {
+      "name": "404",
+      "settings": {
+        "content": {
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน"
+        }
+      }
+    },
+    "main-article": {
+      "name": "โพสต์บล็อกหลัก",
+      "blocks": {
+        "featured_image": {
+          "name": "ภาพที่โดดเด่น"
+        },
+        "title": {
+          "name": "ชื่อ"
+        },
+        "content": {
+          "name": "เนื้อหา"
+        },
+        "share": {
+          "name": "แบ่งปัน",
+          "settings": {
+            "content": {
+              "if_you_include_a_link_in_social_media_posts_the_page_s_featured_image_will_be_sh": "หากคุณใส่ลิงก์ในโพสต์โซเชียลมีเดีย รูปภาพเด่นของเพจจะแสดงเป็นภาพตัวอย่าง [เรียนรู้เพิ่มเติม](https://help.shopify.com/manual/online-store/images/showing-social-media-thumbnail-images)",
+              "a_store_title_and_description_are_included_with_the_preview_image_learn_more_htt": "ชื่อร้านและคำอธิบายรวมอยู่ในภาพตัวอย่าง [เรียนรู้เพิ่มเติม](https://help.shopify.com/manual/promoting-marketing/seo/adding-keywords#set-a-title-and-description-for-your-online-store)"
+            }
+          }
+        },
+        "featured_post": {
+          "name": "กระทู้แนะนำ"
+        }
+      },
+      "settings": {
+        "content": {
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน"
+        }
+      }
+    },
+    "main-blog": {
+      "name": "บล็อกหลัก",
+      "settings": {
+        "content": {
+          "blog_post_card": "การ์ดโพสต์บล็อก",
+          "change_excerpts_by_editing_your_blog_posts_learn_more_https_help_shopify_com_man": "เปลี่ยนข้อความที่ตัดตอนมาโดยแก้ไขโพสต์ในบล็อกของคุณ [เรียนรู้เพิ่มเติม](https://help.shopify.com/manual/online-store/blogs/writing-blogs#display-an-excerpt-from-a-blog-post)",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน"
+        }
+      },
+      "blocks": {
+        "tags": {
+          "name": "ตัวกรองแท็ก",
+          "settings": {
+            "content": {
+              "tags_filter": {
+                "content": "ตัวกรองแท็ก",
+                "info": "แสดงแท็กทั้งหมดของบทความทั้งหมดในบล็อก"
+              }
+            }
+          }
+        },
+        "featured_posts": {
+          "name": "กระทู้แนะนำ"
+        },
+        "featured_products": {
+          "name": "สินค้าเด่น"
+        }
+      }
+    },
+    "main-cart-items": {
+      "name": "รายการ",
+      "settings": {
+        "content": {
+          "general": "ทั่วไป",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน"
+        }
+      },
+      "blocks": {
+        "subtotal": {
+          "name": "ราคารวมย่อย"
+        },
+        "buttons": {
+          "name": "ปุ่มชำระเงิน"
+        }
+      }
+    },
+    "main-collection-product-grid": {
+      "name": "คอลเลกชันหลัก",
+      "settings": {
+        "content": {
+          "general": "ทั่วไป",
+          "products_per_page_option_is_located_in_theme_settings_collection_page": "ตัวเลือกสินค้าต่อหน้าอยู่ในการตั้งค่าธีม/หน้าคอลเลกชัน",
+          "layout": "เค้าโครง",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน"
+        }
+      }
+    },
+    "main-page": {
+      "name": "หน้าหนังสือ",
+      "settings": {
+        "content": {
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน"
+        }
+      }
+    },
+    "main-password": {
+      "name": "หน้ารหัสผ่าน",
+      "blocks": {
+        "heading": {
+          "name": "หัวเรื่อง"
+        },
+        "paragraph": {
+          "name": "ย่อหน้า"
+        },
+        "email_form": {
+          "name": "แบบฟอร์มอีเมล",
+          "settings": {
+            "content": {
+              "each_email_subscription_creates_a_customer_account_learn_more_https_help_shopify": "การสมัครอีเมลแต่ละครั้งจะสร้างบัญชีลูกค้า [เรียนรู้เพิ่มเติม](https://help.shopify.com/en/manual/customers)"
+            }
+          }
+        }
+      }
+    },
+    "main-product": {
+      "name": "สินค้าหลัก",
+      "blocks": {
+        "meta": {
+          "name": "เมต้า",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง",
+              "general": "ทั่วไป"
+            }
+          }
+        },
+        "meta_extended": {
+          "name": "Meta ขยาย",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง",
+              "general": "ทั่วไป"
+            }
+          }
+        },
+        "divider": {
+          "name": "ตัวแบ่งสาย",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง"
+            }
+          }
+        },
+        "wish_free_ship": {
+          "name": "Wishlist + จัดส่งฟรี",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง",
+              "general": "ทั่วไป"
+            }
+          }
+        },
+        "short_description": {
+          "name": "คำอธิบายสั้น",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง"
+            }
+          }
+        },
+        "text": {
+          "name": "ข้อความ",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง",
+              "general": "ทั่วไป"
+            }
+          }
+        },
+        "title": {
+          "name": "ชื่อ",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง"
+            }
+          }
+        },
+        "price": {
+          "name": "ราคา",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง"
+            },
+            "product_page_price_tax_included": {
+              "label": "แสดงนโยบายการรวมภาษีหรือการจัดส่ง"
+            }
+          }
+        },
+        "variant_picker": {
+          "name": "ตัวเลือกตัวเลือก",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง",
+              "general": "ทั่วไป",
+              "if_selected_button": "-> หากเลือก 'ปุ่ม':",
+              "if_checked_use_product_variants_images": "->-> หากเลือก 'ใช้รูปภาพตัวเลือกสินค้า'"
+            }
+          }
+        },
+        "fbt": {
+          "name": "ของที่ซื้อบ่อย",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง",
+              "the_same_as_complementary_products_or_pairs_with_products": "เช่นเดียวกับ 'ผลิตภัณฑ์เสริม' หรือ 'จับคู่กับผลิตภัณฑ์'",
+              "click_save_and_open_frontend_view_of_the_store_to_see_the_widget_is_not_visible_": "!! คลิกบันทึกและเปิดมุมมองส่วนหน้าของร้านค้าเพื่อดูวิดเจ็ต (ไม่สามารถมองเห็นได้ในโหมดแก้ไข)",
+              "other_settings_you_can_find_in_theme_settings_frequently_bought_together": "การตั้งค่าอื่นๆ ที่คุณสามารถพบได้ในการตั้งค่าธีม / ซื้อร่วมกันบ่อย"
+            }
+          }
+        },
+        "buy_buttons": {
+          "name": "ซื้อปุ่ม",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง",
+              "general": "ทั่วไป",
+              "add_to_cart_button": "ปุ่มหยิบใส่ตะกร้า"
+            },
+            "wishlist": {
+              "label": "แสดงรายการสิ่งที่ปรารถนา"
+            },
+            "add_to_cart_ajax": {
+              "label": "อาแจ็กซ์ หยิบลงตะกร้า",
+              "info": "ยกเลิกการเลือกหากคุณต้องการไปที่หน้าตะกร้าสินค้าทันที"
+            },
+            "checkout_agreement": {
+              "label": "เห็นด้วยกับนโยบายของทางร้านครับ"
+            }
+          }
+        },
+        "description": {
+          "name": "คำอธิบาย",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง",
+              "general": "ทั่วไป"
+            }
+          }
+        },
+        "share": {
+          "name": "แบ่งปัน",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง",
+              "general": "ทั่วไป",
+              "if_you_include_a_link_in_social_media_posts_the_page_s_featured_image_will_be_sh": "หากคุณใส่ลิงก์ในโพสต์โซเชียลมีเดีย รูปภาพเด่นของเพจจะแสดงเป็นภาพตัวอย่าง [เรียนรู้เพิ่มเติม](https://help.shopify.com/manual/online-store/images/showing-social-media-thumbnail-images)",
+              "a_store_title_and_description_are_included_with_the_preview_image_learn_more_htt": "ชื่อร้านและคำอธิบายรวมอยู่ในภาพตัวอย่าง [เรียนรู้เพิ่มเติม](https://help.shopify.com/manual/promoting-marketing/seo/adding-keywords#set-a-title-and-description-for-your-online-store)"
+            }
+          }
+        },
+        "custom_liquid": {
+          "name": "ของเหลวที่กำหนดเอง",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง",
+              "general": "ทั่วไป"
+            }
+          }
+        },
+        "image": {
+          "name": "รับประกันการชำระเงินที่ปลอดภัย",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง",
+              "general": "ทั่วไป"
+            },
+            "payment_image": {
+              "label": "การอัปโหลดรายการการชำระเงินด้วยตนเอง",
+              "info": "แทนการชำระเงินอัตโนมัติจาก Shopify"
+            }
+          }
+        },
+        "collapsible_tab_apps": {
+          "name": "แท็บพับสำหรับแอพ",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง",
+              "general": "ทั่วไป",
+              "if_you_add_this_tab_then_all_apps_will_be_gathered_in_the_one_tab": "หากคุณเพิ่มแท็บนี้ แอปทั้งหมดจะรวมอยู่ในแท็บเดียว"
+            }
+          }
+        },
+        "collapsible_tab": {
+          "name": "แท็บพับ",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง",
+              "general": "ทั่วไป"
+            }
+          }
+        },
+        "ask_about_the_product": {
+          "name": "สอบถามสินค้า",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง",
+              "general": "ทั่วไป"
+            }
+          }
+        },
+        "popup": {
+          "name": "ป๊อปอัพ",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง",
+              "general": "ทั่วไป"
+            }
+          }
+        },
+        "rating": {
+          "name": "คะแนนผลิตภัณฑ์",
+          "settings": {
+            "content": {
+              "layout": "เค้าโครง",
+              "general": "ทั่วไป",
+              "to_display_a_rating_add_a_product_rating_app_learn_more_https_help_shopify_com_m": "หากต้องการแสดงการให้คะแนน ให้เพิ่มแอปให้คะแนนผลิตภัณฑ์ [เรียนรู้เพิ่มเติม](https://help.shopify.com/manual/online-store/themes/theme-structure/page-types#product-rating-block)"
+            }
+          }
+        },
+        "html": {
+          "name": "HTML ที่กำหนดเอง",
+          "settings": {
+            "content": {
+              "general": "ทั่วไป",
+              "you_can_fill_both_fields_and_html_outputs_one_after_another": "คุณสามารถกรอกข้อมูลทั้งสองช่องและเอาต์พุต html ทีละช่อง"
+            }
+          }
+        },
+        "icons": {
+          "name": "ข้อมูลไอคอน",
+          "settings": {
+            "content": {
+              "general": "ทั่วไป",
+              "icon_1": "ไอคอน 1",
+              "icon_2": "ไอคอน 2",
+              "icon_3": "ไอคอน 3",
+              "icon_4": "ไอคอน 4"
+            },
+            "only_image_1": {
+              "label": "แสดงเฉพาะภาพ"
+            },
+            "only_image_2": {
+              "label": "แสดงเฉพาะภาพ"
+            },
+            "only_image_3": {
+              "label": "แสดงเฉพาะภาพ"
+            },
+            "only_image_4": {
+              "label": "แสดงเฉพาะภาพ"
+            }
+          }
+        }
+      },
+      "settings": {
+        "content": {
+          "general": "ทั่วไป",
+          "media": {
+            "content": "สื่อ",
+            "info": "ดูข้อมูลเพิ่มเติมเกี่ยวกับ [ประเภทสื่อ](https://help.shopify.com/manual/products/product-media)"
+          },
+          "social_media_icons": {
+            "content": "ไอคอนโซเชียลมีเดีย",
+            "info": "หากต้องการแสดงบัญชีโซเชียลมีเดีย ให้เชื่อมโยงในการตั้งค่าธีมของคุณ"
+          },
+          "sticky_add_to_cart": "ปักหมุดใส่ตะกร้า",
+          "set_it_up_in_theme_settings_product_page": "ตั้งค่าในการตั้งค่าธีม / หน้าผลิตภัณฑ์",
+          "availability": "ความพร้อมใช้งาน",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน"
+        },
+        "inner_tabs_to_horizontal": {
+          "label": "เปลี่ยนแถบพับด้านในให้เป็นสไตล์แนวนอนสุดคลาสสิก"
+        },
+        "thumbs_cover": {
+          "label": "โหมดปกนิ้วหัวแม่มือ"
+        },
+        "color_title": {
+          "label": "ชื่อผลิตภัณฑ์ สี",
+          "info": "ตั้งค่าให้แทนที่การปรับสีทั่วโลก"
+        },
+        "color_price_regular": {
+          "label": "สีราคาปกติ",
+          "info": "ตั้งค่าให้แทนที่การปรับสีทั่วโลก"
+        },
+        "color_price_old": {
+          "label": "สีราคาเก่า",
+          "info": "ตั้งค่าให้แทนที่การปรับสีทั่วโลก"
+        }
+      }
+    },
+    "main-search": {
+      "name": "ผลการค้นหา",
+      "settings": {
+        "content": {
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน"
+        }
+      }
+    },
+    "megamenu": {
+      "name": "การนำทางแบบเลื่อนลง",
+      "blocks": {
+        "megamenu": {
+          "name": "การนำทางรายการดรอปดาวน์",
+          "settings": {
+            "content": {
+              "if_selected_boxed": {
+                "content": "-> ถ้าเลือก 'ชนิดบรรจุกล่อง'",
+                "info": "เลย์เอาต์แบบกล่องแสดง 3 คอลัมน์ลิงก์ + 1 แบนเนอร์ + แบรนด์แบบหมุน"
+              },
+              "banner": "แบนเนอร์",
+              "brands": "แบรนด์",
+              "if_selected_fullwidth": {
+                "content": "-> หากเลือก 'เต็มความกว้าง'",
+                "info": "เลย์เอาต์เต็มความกว้างแสดง 4 คอลัมน์ลิงก์ + 2 แบนเนอร์"
+              },
+              "banner_1": "แบนเนอร์ 1",
+              "banner_2": "แบนเนอร์2",
+              "if_selected_only_column_links": {
+                "content": "-> หากเลือก 'ลิงก์คอลัมน์เท่านั้น'",
+                "info": "การนำทางทั้งหมดของระดับที่สองและสามจะแสดงโดยอัตโนมัติ"
+              },
+              "if_selected_popup": {
+                "content": "-> ถ้าเลือก 'ป๊อปอัป'",
+                "info": "แสดงการนำทางที่เลือกเป็นแผนที่"
+              },
+              "popup_settings_are_in_the_theme_settings_catalog_popup": "การตั้งค่าป๊อปอัปอยู่ในการตั้งค่าธีม / CATALOG POPUP"
+            }
+          }
+        }
+      }
+    },
+    "predictive-search": {
+      "name": "ทำนาย-ค้นหา"
+    },
+    "product-recommendations": {
+      "name": "สินค้าแนะนำ",
+      "settings": {
+        "content": {
+          "general": "ทั่วไป",
+          "dynamic_recommendations_use_order_and_product_information_to_change_and_improve_": "คำแนะนำแบบไดนามิกใช้ข้อมูลคำสั่งซื้อและผลิตภัณฑ์เพื่อเปลี่ยนแปลงและปรับปรุงเมื่อเวลาผ่านไป [เรียนรู้เพิ่มเติม](https://help.shopify.com/themes/development/recommended-products)",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน"
+        }
+      }
+    },
+    "product-related": {
+      "name": "สินค้าที่เกี่ยวข้อง",
+      "settings": {
+        "content": {
+          "general": "ทั่วไป",
+          "products_limit_and_infinite_mode_you_can_disable_enable_in_theme_settings_produc": "ขีด จำกัด ผลิตภัณฑ์และโหมดไม่ จำกัด คุณสามารถปิด / เปิดใช้งานได้ในการตั้งค่าธีม / หน้าผลิตภัณฑ์",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน"
+        }
+      }
+    },
+    "promo-products": {
+      "name": "สินค้าโปรโมชั่น",
+      "settings": {
+        "content": {
+          "truncate_title": "ตัดทอนชื่อ"
+        },
+        "product_title_truncate": {
+          "label": "หลังจาก:",
+          "info": "ตัวอักษร"
+        }
+      }
+    },
+    "index-negative-space": {
+      "name": "พื้นที่เชิงลบสำหรับส่วนท้าย",
+      "settings": {
+        "content": {
+          "the_section_is_needed_in_order_to_glue_the_last_section_and_the_footer_it_is_rec": "จำเป็นต้องใช้ส่วนนี้เพื่อกาวส่วนสุดท้ายและส่วนท้าย ขอแนะนำให้ใช้เฉพาะส่วนสุดท้ายตามลำดับ",
+          "section_margin": "ขอบส่วน"
+        },
+        "spacing_sections": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนเดสก์ท็อป"
+        },
+        "spacing_sections_mobile": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนมือถือ"
+        },
+        "use_global_desktop_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนเดสก์ท็อป",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "use_global_mobile_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนมือถือ",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        }
+      },
+      "presets": {
+        "negative_space_for_footer": {
+          "name": "พื้นที่เชิงลบสำหรับส่วนท้าย"
+        },
+        "negative_space": {
+          "name": "พื้นที่เชิงลบ"
+        }
+      }
+    },
+    "index-heading": {
+      "name": "หัวข้อ H1-H2 สำหรับ SEO",
+      "settings": {
+        "content": {
+          "text": "ข้อความ",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_general": "มาตราทั่วไป"
+        }
+      },
+      "presets": {
+        "heading_h_1_h_2_for_seo": {
+          "name": "หัวข้อ H1-H2 สำหรับ SEO"
+        }
+      }
+    },
+    "index-ticker": {
+      "name": "ติ๊กเกอร์",
+      "presets": {
+        "ticker": {
+          "name": "ติ๊กเกอร์"
+        },
+        "ticker_double": {
+          "name": "ทิกเกอร์ - สองเท่า"
+        },
+        "ticker_large": {
+          "name": "ทิกเกอร์ - ใหญ่"
+        },
+        "ticker_large_countdown": {
+          "name": "Ticker - ใหญ่ + นับถอยหลัง"
+        }
+      },
+      "settings": {
+        "text_2": {
+          "label": "ข้อความทิกเกอร์ 2"
+        },
+        "megaphone": {
+          "label": "แสดงโทรโข่ง"
+        },
+        "under_slider": {
+          "info": "สไลด์โชว์ต้องเป็นแบบเต็มความสูงและอยู่ในลำดับแรก ส่วนไอคอนจะต้องอยู่ในลำดับที่สอง เฉพาะทิกเกอร์ไลน์เดียวเท่านั้น (ไม่ใช่ดับเบิ้ล)"
+        },
+        "content": {
+          "section_margin": "ขอบส่วน",
+          "section_general": "มาตราทั่วไป",
+          "layout": "เค้าโครง",
+          "if_large_ticker_text": "หากข้อความ TICKER ขนาดใหญ่",
+          "button": {
+            "content": "ปุ่ม",
+            "info": "เฉพาะในกรณีที่เค้าโครงส่วนหัวตั้งค่าเป็น 'ซ้าย' หรือเลือกแบนเนอร์เป็นภาพหมุนเท่านั้น"
+          },
+          "background": "พื้นหลัง",
+          "section_background": "พื้นหลังของส่วน"
+        },
+        "layout": {
+          "label": "เลือกรูปแบบการออกแบบสำหรับบรรทัดข้อความทิกเกอร์เดี่ยว",
+          "options": {
+            "default": "ค่าเริ่มต้น",
+            "large": "ใหญ่"
+          }
+        },
+        "color_text": {
+          "label": "สี 'ข้อความทิกเกอร์'"
+        },
+        "countdown": {
+          "label": "แสดงการนับถอยหลัง"
+        },
+        "countdown_text": {
+          "label": "คำอธิบายการนับถอยหลัง"
+        },
+        "color_countdown_text": {
+          "label": "สี 'คำอธิบายการนับถอยหลัง'"
+        },
+        "image_bg": {
+          "label": "พื้นหลัง",
+          "info": "ตั้งค่าว่างหากคุณต้องการใช้ 'การตั้งค่าพื้นหลังล่วงหน้า'"
+        },
+        "color_text2": {
+          "label": "สี 'ข้อความทิกเกอร์ 2'"
+        },
+        "spacing_padding_sections": {
+          "label": "ช่องว่างภายในแนวตั้งบนเดสก์ท็อป"
+        },
+        "use_global_desktop_space_padding": {
+          "label": "ใช้ช่องว่างภายในส่วนกลางบนเดสก์ท็อป",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "spacing_padding_sections_mobile": {
+          "label": "ช่องว่างภายในแนวตั้งบนมือถือ"
+        },
+        "use_global_mobile_space_padding": {
+          "label": "ใช้ช่องว่างภายในส่วนกลางบนมือถือ",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        }
+      }
+    },
+    "index-chart-grid": {
+      "name": "รายการคุณสมบัติ",
+      "settings": {
+        "content": {
+          "section_width": "ความกว้างของส่วน",
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        },
+        "spacing_sections": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนเดสก์ท็อป"
+        },
+        "use_global_desktop_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนเดสก์ท็อป",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "spacing_sections_mobile": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนมือถือ"
+        },
+        "use_global_mobile_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนมือถือ",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "spacing_padding_sections": {
+          "label": "ช่องว่างภายในแนวตั้งบนเดสก์ท็อป"
+        },
+        "use_global_desktop_space_padding": {
+          "label": "ใช้ช่องว่างภายในส่วนกลางบนเดสก์ท็อป",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "spacing_padding_sections_mobile": {
+          "label": "ช่องว่างภายในแนวตั้งบนมือถือ"
+        },
+        "use_global_mobile_space_padding": {
+          "label": "ใช้ช่องว่างภายในส่วนกลางบนมือถือ",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "heading_alignment": {
+          "label": "การจัดตำแหน่งหัวเรื่อง",
+          "options": {
+            "left": "ซ้าย",
+            "center": "ศูนย์"
+          }
+        },
+        "heading": {
+          "label": "หัวเรื่อง"
+        },
+        "subtitle": {
+          "label": "คำบรรยาย"
+        },
+        "image": {
+          "label": "ภาพ"
+        },
+        "layout": {
+          "label": "เค้าโครง",
+          "options": {
+            "grid": "กริด",
+            "circle": "วงกลม",
+            "cards": "การ์ด"
+          }
+        },
+        "url": {
+          "label": "ลิงค์รูปภาพ"
+        }
+      },
+      "blocks": {
+        "feature": {
+          "name": "คุณสมบัติ",
+          "settings": {
+            "auto_colorization": {
+              "label": "การปรับสีอัตโนมัติ",
+              "info": "ทำเครื่องหมายเพื่อให้มีสีเหมือนกับสี - ป้ายหรือตั้งค่าสีด้วยตนเอง"
+            },
+            "bg": {
+              "label": "สีพื้นหลัง"
+            },
+            "color": {
+              "label": "สีข้อความ"
+            },
+            "number": {
+              "label": "ตัวเลข"
+            },
+            "title": {
+              "label": "ชื่อ"
+            },
+            "content": {
+              "only_if_grid_layout": "เฉพาะในกรณีที่เค้าโครงตาราง",
+              "only_if_circle_or_cards_layout": "เฉพาะในกรณีที่เค้าโครงวงกลมหรือการ์ด",
+              "only_if_cards_layout": "เฉพาะในกรณีที่เค้าโครงการ์ด"
+            },
+            "bg_alt": {
+              "label": "เติมสีพื้นหลัง",
+              "info": "โดยค่าเริ่มต้นจะสืบทอดสีพื้นหลังรองจากการตั้งค่าธีม / สี - รองทั่วไป"
+            },
+            "description": {
+              "label": "คำอธิบาย"
+            }
+          }
+        }
+      },
+      "presets": {
+        "features_list_grid": {
+          "name": "รายการคุณสมบัติ - ตาราง"
+        },
+        "features_list_circle": {
+          "name": "รายการคุณสมบัติ - วงกลม"
+        },
+        "features_list_cards": {
+          "name": "รายการคุณสมบัติ - การ์ด"
+        }
+      }
+    },
+    "index-search": {
+      "name": "ค้นหา",
+      "settings": {
+        "content": {
+          "section_width": "ความกว้างของส่วน",
+          "heading": "หัวข้อ",
+          "subtitle": "คำบรรยาย",
+          "search": "ค้นหา",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง",
+          "section_general": "มาตราทั่วไป"
+        },
+        "fluid_bg": {
+          "label": "พื้นหลังของเหลว"
+        },
+        "spacing_sections": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนเดสก์ท็อป"
+        },
+        "use_global_desktop_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนเดสก์ท็อป",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "spacing_sections_mobile": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนมือถือ"
+        },
+        "use_global_mobile_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนมือถือ",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "spacing_padding_sections": {
+          "label": "ช่องว่างภายในแนวตั้งบนเดสก์ท็อป"
+        },
+        "use_global_desktop_space_padding": {
+          "label": "ใช้ช่องว่างภายในส่วนกลางบนเดสก์ท็อป",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "spacing_padding_sections_mobile": {
+          "label": "ช่องว่างภายในแนวตั้งบนมือถือ"
+        },
+        "use_global_mobile_space_padding": {
+          "label": "ใช้ช่องว่างภายในส่วนกลางบนมือถือ",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "global_alignment": {
+          "label": "การจัดตำแหน่งแนวนอน",
+          "options": {
+            "start": "ซ้าย",
+            "end": "ขวา",
+            "center": "ศูนย์"
+          }
+        },
+        "bg_color": {
+          "label": "สีพื้นหลังบล็อกด้านใน"
+        },
+        "bg_image": {
+          "label": "ภาพพื้นหลังบล็อกภายใน"
+        },
+        "invert_color": {
+          "label": "สลับสีคำอธิบายภาพ",
+          "info": "เปลี่ยนสีคุณสามารถตั้งค่าในการตั้งค่าธีม / ทั่วไป / สี - ทั่วไป"
+        },
+        "heading": {
+          "label": "ข้อความหัวเรื่อง"
+        },
+        "heading_tag": {
+          "label": "แท็กหัวเรื่อง",
+          "options": {
+            "h1": "H1",
+            "h2": "H2",
+            "h3": "H3",
+            "h4": "H4",
+            "h5": "H5",
+            "h6": "H6",
+            "p": "พี"
+          }
+        },
+        "font_heading_font_size_desktop": {
+          "label": "หัวเรื่องขนาดตัวอักษรบนเดสก์ท็อป"
+        },
+        "font_heading_font_size_mobile": {
+          "label": "ฟอนต์หัวเรื่องขนาดมือถือ"
+        },
+        "font_headings_weight": {
+          "label": "น้ำหนักแบบอักษรหัวเรื่อง",
+          "options": {
+            "300": "300",
+            "400": "400",
+            "500": "500",
+            "700": "700"
+          }
+        },
+        "font_headings_color": {
+          "label": "สีหัวเรื่อง"
+        },
+        "subtitle": {
+          "label": "ข้อความคำบรรยาย"
+        },
+        "subtitle_tag": {
+          "label": "แท็กคำบรรยาย",
+          "options": {
+            "h1": "H1",
+            "h2": "H2",
+            "h3": "H3",
+            "h4": "H4",
+            "h5": "H5",
+            "h6": "H6",
+            "p": "พี"
+          }
+        },
+        "font_subtitle_font_size_desktop": {
+          "label": "ขนาดตัวอักษรคำบรรยายบนเดสก์ท็อป"
+        },
+        "font_subtitle_font_size_mobile": {
+          "label": "ขนาดตัวอักษรคำบรรยายบนมือถือ"
+        },
+        "font_subtitle_weight": {
+          "label": "น้ำหนักตัวอักษรคำบรรยาย",
+          "options": {
+            "300": "300",
+            "400": "400",
+            "500": "500",
+            "700": "700"
+          }
+        },
+        "font_subtitle_color": {
+          "label": "สีของคำบรรยาย"
+        },
+        "search_width": {
+          "label": "ค้นหาความกว้างอินพุต"
+        },
+        "search_placeholder": {
+          "label": "ข้อความตัวยึดตำแหน่ง"
+        },
+        "search_text_color": {
+          "label": "สีข้อความ"
+        },
+        "search_placeholder_color": {
+          "label": "สีของตัวยึด"
+        },
+        "search_bg_color": {
+          "label": "สีพื้นหลัง"
+        },
+        "search_border_color": {
+          "label": "สีขอบ"
+        },
+        "search_border_focus_color": {
+          "label": "สีโฟกัสของเส้นขอบ"
+        },
+        "search_button_color": {
+          "label": "สีไอคอน"
+        },
+        "search_button_hover_color": {
+          "label": "ไอคอนสีโฮเวอร์"
+        }
+      },
+      "presets": {
+        "search_constructor": {
+          "name": "ค้นหา / ตัวสร้าง"
+        },
+        "search_boxed_background": {
+          "name": "ค้นหา / กล่อง + พื้นหลัง"
+        },
+        "search_fullwidth_with_background": {
+          "name": "ค้นหา / เต็มความกว้างพร้อมพื้นหลัง"
+        },
+        "search_boxed_only_input": {
+          "name": "ค้นหา / ใส่กล่องเท่านั้น"
+        }
+      }
+    },
+    "index-categories-accordion": {
+      "name": "หมวดหมู่ หีบเพลง",
+      "settings": {
+        "content": {
+          "section_general": "มาตราทั่วไป",
+          "layout": "เค้าโครง",
+          "content": "เนื้อหา",
+          "autoloader": {
+            "content": "ตัวโหลดอัตโนมัติ",
+            "info": "เติมตัวอย่างคอลเลกชัน ชื่อ URL โดยอัตโนมัติแทนการกำหนดเอง (โดย 'เพิ่มแบนเนอร์')"
+          },
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน",
+          "section_background": "พื้นหลังของส่วน",
+          "section_separator": "ตัวแยกส่วน",
+          "top_separator": "ตัวคั่นด้านบน",
+          "bottom_separator": "ตัวคั่นด้านล่าง"
+        },
+        "inner_space": {
+          "label": "พื้นที่ภายใน"
+        },
+        "title_font_size": {
+          "label": "ขนาดตัวอักษรชื่อเรื่อง"
+        },
+        "images_auto_height_padding": {
+          "label": "อัตราส่วนภาพของความสูงของภาพบนเดสก์ท็อป"
+        },
+        "images_auto_height_padding_mobile": {
+          "label": "อัตราส่วนภาพของความสูงของภาพบนมือถือ"
+        },
+        "heading_alignment": {
+          "label": "การจัดตำแหน่งหัวเรื่อง",
+          "options": {
+            "left": "ซ้าย",
+            "center": "ศูนย์"
+          }
+        },
+        "heading": {
+          "label": "หัวเรื่อง"
+        },
+        "autoload": {
+          "label": "เติมส่วนจากคอลเลกชัน",
+          "info": "แทน 'เพิ่มแบนเนอร์' ด้วยตนเอง"
+        },
+        "collection_list": {
+          "label": "เลือกคอลเลกชัน"
+        },
+        "invert_color_autoload": {
+          "label": "เปลี่ยนสีคำอธิบายภาพสำหรับคอลเลกชันที่โหลดอัตโนมัติ",
+          "info": "สลับสีที่คุณสามารถตั้งค่าได้ในการตั้งค่าธีม / ทั่วไป / สี - ทั่วไป"
+        },
+        "spacing_sections": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนเดสก์ท็อป"
+        },
+        "use_global_desktop_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนเดสก์ท็อป",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "spacing_sections_mobile": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนมือถือ"
+        },
+        "use_global_mobile_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนมือถือ",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "spacing_padding_sections": {
+          "label": "ช่องว่างภายในแนวตั้งบนเดสก์ท็อป"
+        },
+        "use_global_desktop_space_padding": {
+          "label": "ใช้ช่องว่างภายในส่วนกลางบนเดสก์ท็อป",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "spacing_padding_sections_mobile": {
+          "label": "ช่องว่างภายในแนวตั้งบนมือถือ"
+        },
+        "use_global_mobile_space_padding": {
+          "label": "ใช้ช่องว่างภายในส่วนกลางบนมือถือ",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        }
+      },
+      "blocks": {
+        "category": {
+          "name": "หมวดหมู่",
+          "settings": {
+            "title": {
+              "label": "ชื่อ"
+            },
+            "invert_color": {
+              "label": "สลับสีคำอธิบายภาพ",
+              "info": "สลับสีที่คุณสามารถตั้งค่าได้ในการตั้งค่าธีม / ทั่วไป / สี - ทั่วไป"
+            },
+            "content": {
+              "captions_colorization_instead_of_default_banners_colorization_from_theme_setting": "การปรับสีของคำบรรยาย แทนที่จะใช้การปรับสีแบนเนอร์เริ่มต้นจากการตั้งค่าธีม / สี - แบนเนอร์"
+            },
+            "color_title": {
+              "label": "คำบรรยายภาพ"
+            },
+            "image": {
+              "label": "ดูตัวอย่าง",
+              "info": "ขนาดที่แนะนำสำหรับจอเรตินาคือ 510x916px ????"
+            },
+            "image_mobile": {
+              "label": "รูปภาพสำหรับมือถือ",
+              "info": "ขนาดที่แนะนำสำหรับจอเรตินาคือ 510x916px ?????"
+            },
+            "color_placeholder": {
+              "label": "ตัวโหลดพื้นหลังตัวยึดตำแหน่ง",
+              "info": "ตั้งค่าสีหลักของภาพ (ทำให้ภาพดูนุ่มนวลขึ้น)"
+            },
+            "url": {
+              "label": "ลิงค์"
+            }
+          }
+        }
+      },
+      "presets": {
+        "categories_accordion": {
+          "name": "หมวดหมู่ หีบเพลง"
+        }
+      }
+    },
+    "main-account": {
+      "name": "บัญชีหลัก",
+      "settings": {
+        "content": {
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน"
+        },
+        "spacing_sections": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนเดสก์ท็อป"
+        },
+        "use_global_desktop_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนเดสก์ท็อป",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "spacing_sections_mobile": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนมือถือ"
+        },
+        "use_global_mobile_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนมือถือ",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        }
+      }
+    },
+    "main-activate-account": {
+      "name": "บัญชีเปิดใช้งานหลัก",
+      "settings": {
+        "content": {
+          "section_margin": "ขอบส่วน"
+        },
+        "spacing_sections": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนเดสก์ท็อป"
+        },
+        "use_global_desktop_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนเดสก์ท็อป",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "spacing_sections_mobile": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนมือถือ"
+        },
+        "use_global_mobile_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนมือถือ",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        }
+      }
+    },
+    "main-addresses": {
+      "name": "ที่อยู่หลัก",
+      "settings": {
+        "content": {
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน"
+        },
+        "spacing_sections": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนเดสก์ท็อป"
+        },
+        "use_global_desktop_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนเดสก์ท็อป",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "spacing_sections_mobile": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนมือถือ"
+        },
+        "use_global_mobile_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนมือถือ",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        }
+      }
+    },
+    "main-login": {
+      "name": "เข้าสู่ระบบหลัก",
+      "settings": {
+        "content": {
+          "section_general": "มาตราทั่วไป",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน"
+        },
+        "image_login_page": {
+          "label": "ภาพ",
+          "info": "ความกว้างที่แนะนำคือขั้นต่ำ 495px (สำหรับเรตินาควรใช้ขนาด 495x2 จะดีกว่า)"
+        },
+        "spacing_sections": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนเดสก์ท็อป"
+        },
+        "use_global_desktop_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนเดสก์ท็อป",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "spacing_sections_mobile": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนมือถือ"
+        },
+        "use_global_mobile_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนมือถือ",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        }
+      }
+    },
+    "main-order": {
+      "name": "ออเดอร์หลัก",
+      "settings": {
+        "content": {
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน"
+        },
+        "spacing_sections": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนเดสก์ท็อป"
+        },
+        "use_global_desktop_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนเดสก์ท็อป",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "spacing_sections_mobile": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนมือถือ"
+        },
+        "use_global_mobile_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนมือถือ",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        }
+      }
+    },
+    "main-register": {
+      "name": "ทะเบียนหลัก",
+      "settings": {
+        "content": {
+          "section_general": "มาตราทั่วไป",
+          "section_width": "ความกว้างของส่วน",
+          "section_margin": "ขอบส่วน"
+        },
+        "image_register_page": {
+          "label": "ภาพ",
+          "info": "ความกว้างที่แนะนำคือขั้นต่ำ 495px (สำหรับเรตินาควรใช้ขนาด 495x2 จะดีกว่า)"
+        },
+        "spacing_sections": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนเดสก์ท็อป"
+        },
+        "use_global_desktop_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนเดสก์ท็อป",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "spacing_sections_mobile": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนมือถือ"
+        },
+        "use_global_mobile_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนมือถือ",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        }
+      }
+    },
+    "main-reset-password": {
+      "name": "รีเซ็ตรหัสผ่านหลัก",
+      "settings": {
+        "content": {
+          "section_margin": "ขอบส่วน"
+        },
+        "spacing_sections": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนเดสก์ท็อป"
+        },
+        "use_global_desktop_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนเดสก์ท็อป",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        },
+        "spacing_sections_mobile": {
+          "label": "พื้นที่แนวตั้งเหนือส่วนบนมือถือ"
+        },
+        "use_global_mobile_space": {
+          "label": "ใช้พื้นที่ทั่วโลกบนมือถือ",
+          "info": "จากการตั้งค่าธีม / ทั่วไป / เค้าโครง"
+        }
+      }
+    }
+  }
+}

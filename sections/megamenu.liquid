@@ -1,0 +1,255 @@
+{% comment %}theme-check-disable NestedSnippet{% endcomment %}
+{% render 'header-navigation', show_dropdowns: true, section: section %}
+{% schema %}
+{
+  "name": "t:sections.megamenu.name",
+  "tag": "section",
+  "class": "hidden",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "upcase",
+      "label": "t:sections.megamenu.settings.upcase.label",
+      "info": "t:sections.megamenu.settings.upcase.info",
+      "default": true
+    }
+  ],
+  "blocks": [
+    {
+      "type": "megamenu",
+      "name": "t:sections.megamenu.blocks.megamenu.name",
+      "settings": [
+        {
+          "type": "select",
+          "id": "layout",
+          "label": "t:sections.megamenu.blocks.megamenu.settings.layout.label",
+          "options": [
+            {
+              "value": "default",
+              "label": "t:sections.megamenu.blocks.megamenu.settings.layout.options.default"
+            },
+            {
+              "value": "fullwidth",
+              "label": "t:sections.megamenu.blocks.megamenu.settings.layout.options.fullwidth"
+            },
+            {
+              "value": "boxed",
+              "label": "t:sections.megamenu.blocks.megamenu.settings.layout.options.boxed"
+            },
+            {
+              "value": "popup",
+              "label": "t:sections.megamenu.blocks.megamenu.settings.layout.options.popup"
+            },
+            {
+              "value": "columns",
+              "label": "t:sections.megamenu.blocks.megamenu.settings.layout.options.columns"
+            }
+          ],
+          "default": "default",
+          "info": "t:sections.megamenu.blocks.megamenu.settings.layout.info"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.megamenu.blocks.megamenu.settings.content.if_selected_boxed.content",
+          "info": "t:sections.megamenu.blocks.megamenu.settings.content.if_selected_boxed.info"
+        },
+        {
+          "type": "range",
+          "id": "boxed_columns_count",
+          "min": 3,
+          "max": 5,
+          "step": 1,
+          "label": "t:sections.megamenu.blocks.megamenu.settings.boxed_columns_count.label",
+          "default": 3,
+          "info": "t:sections.megamenu.blocks.megamenu.settings.boxed_columns_count.info"
+        },
+        {
+          "type": "paragraph",
+          "content": "t:sections.megamenu.blocks.megamenu.settings.content.banner"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_1_boxed",
+          "label": "t:sections.megamenu.blocks.megamenu.settings.image_1_boxed.label",
+          "info": "t:sections.megamenu.blocks.megamenu.settings.image_1_boxed.info"
+        },
+        {
+          "type": "color",
+          "id": "color_placeholder_image_1_boxed",
+          "label": "t:sections.megamenu.blocks.megamenu.settings.color_placeholder_image_1_boxed.label",
+          "info": "t:sections.megamenu.blocks.megamenu.settings.color_placeholder_image_1_boxed.info"
+        },
+        {
+          "type": "url",
+          "id": "image_1_href_boxed",
+          "label": "t:sections.megamenu.blocks.megamenu.settings.image_1_href_boxed.label"
+        },
+        {
+          "type": "text",
+          "id": "image_1_caption_1_boxed",
+          "label": "t:sections.megamenu.blocks.megamenu.settings.image_1_caption_1_boxed.label",
+          "default": "SELECTED SHIRTS"
+        },
+        {
+          "type": "text",
+          "id": "image_1_caption_2_boxed",
+          "label": "t:sections.megamenu.blocks.megamenu.settings.image_1_caption_2_boxed.label",
+          "default": "Summer Sale"
+        },
+        {
+          "type": "checkbox",
+          "id": "image_1_captions_invert_boxed",
+          "label": "t:sections.megamenu.blocks.megamenu.settings.image_1_captions_invert_boxed.label",
+          "default": false,
+          "info": "t:sections.megamenu.blocks.megamenu.settings.image_1_captions_invert_boxed.info"
+        },
+        {
+          "type": "text",
+          "id": "button_text",
+          "label": "Button text",
+          "default": "View all products"
+        },
+        {
+          "type": "url",
+          "id": "button_url",
+          "label": "Button link"
+        },
+        {
+          "type": "paragraph",
+          "content": "t:sections.megamenu.blocks.megamenu.settings.content.brands"
+        },
+        {
+          "type": "select",
+          "id": "brands",
+          "label": "t:sections.megamenu.blocks.megamenu.settings.brands.label",
+          "options": [
+            {
+              "value": "no",
+              "label": "t:sections.megamenu.blocks.megamenu.settings.brands.options.no"
+            },
+            {
+              "value": "manual",
+              "label": "t:sections.megamenu.blocks.megamenu.settings.brands.options.manual"
+            },
+            {
+              "value": "automatic",
+              "label": "t:sections.megamenu.blocks.megamenu.settings.brands.options.automatic"
+            }
+          ],
+          "default": "automatic",
+          "info": "t:sections.megamenu.blocks.megamenu.settings.brands.info"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.megamenu.blocks.megamenu.settings.content.if_selected_fullwidth.content",
+          "info": "t:sections.megamenu.blocks.megamenu.settings.content.if_selected_fullwidth.info"
+        },
+        {
+          "type": "paragraph",
+          "content": "t:sections.megamenu.blocks.megamenu.settings.content.banner_1"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_1_fullwidth",
+          "label": "t:sections.megamenu.blocks.megamenu.settings.image_1_fullwidth.label",
+          "info": "t:sections.megamenu.blocks.megamenu.settings.image_1_fullwidth.info"
+        },
+        {
+          "type": "color",
+          "id": "color_placeholder_image_1_fullwidth",
+          "label": "t:sections.megamenu.blocks.megamenu.settings.color_placeholder_image_1_fullwidth.label",
+          "info": "t:sections.megamenu.blocks.megamenu.settings.color_placeholder_image_1_fullwidth.info"
+        },
+        {
+          "type": "url",
+          "id": "image_1_href_fullwidth",
+          "label": "t:sections.megamenu.blocks.megamenu.settings.image_1_href_fullwidth.label"
+        },
+        {
+          "type": "text",
+          "id": "image_1_caption_1_fullwidth",
+          "label": "t:sections.megamenu.blocks.megamenu.settings.image_1_caption_1_fullwidth.label",
+          "default": "SELECTED SHIRTS"
+        },
+        {
+          "type": "text",
+          "id": "image_1_caption_2_fullwidth",
+          "label": "t:sections.megamenu.blocks.megamenu.settings.image_1_caption_2_fullwidth.label",
+          "default": "Summer Sale"
+        },
+        {
+          "type": "checkbox",
+          "id": "image_1_captions_invert_fullwidth",
+          "label": "t:sections.megamenu.blocks.megamenu.settings.image_1_captions_invert_fullwidth.label",
+          "default": false,
+          "info": "t:sections.megamenu.blocks.megamenu.settings.image_1_captions_invert_fullwidth.info"
+        },
+        {
+          "type": "paragraph",
+          "content": "t:sections.megamenu.blocks.megamenu.settings.content.banner_2"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_2_fullwidth",
+          "label": "Banner",
+          "info": "recommended size for high-resolution screens is 588x930px"
+        },
+        {
+          "type": "color",
+          "id": "color_placeholder_image_2_fullwidth",
+          "label": "t:sections.megamenu.blocks.megamenu.settings.color_placeholder_image_2_fullwidth.label",
+          "info": "t:sections.megamenu.blocks.megamenu.settings.color_placeholder_image_2_fullwidth.info"
+        },
+        {
+          "type": "url",
+          "id": "image_2_href_fullwidth",
+          "label": "Link the banner"
+        },
+        {
+          "type": "text",
+          "id": "image_2_caption_1_fullwidth",
+          "label": "Caption 1",
+          "default": "SELECTED SHIRTS"
+        },
+        {
+          "type": "text",
+          "id": "image_2_caption_2_fullwidth",
+          "label": "Caption 2",
+          "default": "Summer Sale"
+        },
+        {
+          "type": "checkbox",
+          "id": "image_2_captions_invert_fullwidth",
+          "label": "Invert captions color",
+          "default": false,
+          "info": "Invert color you can set in Theme Settings / General / Colors - General"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.megamenu.blocks.megamenu.settings.content.if_selected_only_column_links.content",
+          "info": "t:sections.megamenu.blocks.megamenu.settings.content.if_selected_only_column_links.info"
+        },
+        {
+          "type": "range",
+          "id": "columns_columns_count",
+          "min": 2,
+          "max": 5,
+          "step": 1,
+          "label": "Columns",
+          "default": 4,
+          "info": "if you set more then 3 then image banner will be hidden automatically. Click Save to see changes!"
+        },
+        {
+          "type": "header",
+          "content": "t:sections.megamenu.blocks.megamenu.settings.content.if_selected_popup.content",
+          "info": "t:sections.megamenu.blocks.megamenu.settings.content.if_selected_popup.info"
+        },
+        {
+          "type": "paragraph",
+          "content": "t:sections.megamenu.blocks.megamenu.settings.content.popup_settings_are_in_the_theme_settings_catalog_popup"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
