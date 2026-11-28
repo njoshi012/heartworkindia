@@ -30,10 +30,15 @@
     --faq-list-hover-color: #D90078;
   }
 
-  /* Faint heart pattern on the Pale Pink sections */
+  /* Hero: plain Pale Pink behind the slider dots (no hearts, no rounding) */
   [id^="shopify-section-"][id$="__hero-slideshow"],
   [id^="shopify-section-"][id$="__hero-slideshow"] main-slider,
-  [id^="shopify-section-"][id$="__hero-slideshow"] .swiper-slider-container,
+  [id^="shopify-section-"][id$="__hero-slideshow"] .swiper-slider-container {
+    background-color: #FDEAF3;
+    background-image: none;
+  }
+
+  /* Faint heart pattern on the Pale Pink sections */
   [id^="shopify-section-"][id$="__collections-grid"] > div,
   [id^="shopify-section-"][id$="__index_testimonials_wckhT8"] > div,
   [id^="shopify-section-"][id$="__index_trust_badges_3TkKyJ"] {
@@ -43,9 +48,6 @@
     background-repeat: repeat;
   }
   @media (max-width: 767px) {
-    [id^="shopify-section-"][id$="__hero-slideshow"],
-    [id^="shopify-section-"][id$="__hero-slideshow"] main-slider,
-    [id^="shopify-section-"][id$="__hero-slideshow"] .swiper-slider-container,
     [id^="shopify-section-"][id$="__collections-grid"] > div,
     [id^="shopify-section-"][id$="__index_testimonials_wckhT8"] > div,
     [id^="shopify-section-"][id$="__index_trust_badges_3TkKyJ"] { background-size: 240px 240px; }
@@ -110,8 +112,7 @@
 
   /* Rounded corners on image boxes and cards, to match the footer card */
   .prd-image-wrap,
-  [id^="shopify-section-"][id$="__collections-grid"] .image-container,
-  [id^="shopify-section-"][id$="__hero-slideshow"] .swiper-slide img {
+  [id^="shopify-section-"][id$="__collections-grid"] .image-container {
     border-radius: 16px;
     overflow: hidden;
   }
