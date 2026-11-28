@@ -1,5 +1,39 @@
 {% comment %}theme-check-disable ImgLazyLoading, UndefinedObject, NestedSnippet{% endcomment %}
-<style>.page-footer.mt-global{margin-top:0}</style>
+<style>
+  /* Heartwork brand overrides */
+  .page-footer.mt-global { margin-top: 0; }
+
+  /* Newsletter band: Raspberry with Mango button */
+  .page-footer .footer-top.subscribe-footer { background-color: #D90078; color: #FFFFFF; }
+  .page-footer .footer-top .subscribe-footer-title,
+  .page-footer .footer-top .subscribe-footer-title * { color: #FFFFFF; }
+  .page-footer .footer-top .subscribe-footer-input-group .btn,
+  .page-footer .footer-top .subscribe-footer-input-group button[type="submit"] {
+    background-color: #FFB81C !important;
+    border-color: #FFB81C !important;
+    color: #202A44 !important;
+  }
+  .page-footer .footer-top .subscribe-footer-input-group .btn:hover,
+  .page-footer .footer-top .subscribe-footer-input-group button[type="submit"]:hover {
+    background-color: #FFFFFF !important;
+    border-color: #FFFFFF !important;
+    color: #D90078 !important;
+  }
+
+  /* FAQ tabs: Raspberry active and hover state */
+  :root {
+    --faq-list-active-bg: #D90078;
+    --faq-list-active-color: #FFFFFF;
+    --faq-list-hover-bg: #FDEAF3;
+    --faq-list-hover-color: #D90078;
+  }
+
+  /* Collection card labels: readable over photos */
+  #shopify-section-collections-grid .swiper-slide-caption .swiper-slide-text {
+    font-weight: 600;
+    text-shadow: 0 1px 8px rgba(32, 42, 68, 0.9), 0 0 2px rgba(32, 42, 68, 0.8);
+  }
+</style>
 <style data-async-reload-css="footer-colors">
   {%- liquid
     assign default_rgba = 'rgba(0,0,0,0)'
