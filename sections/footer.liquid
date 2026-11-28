@@ -38,11 +38,11 @@
     background-image: none;
   }
 
-  /* Icon badges: plain Pale Pink, no hearts */
+  /* Collections and icon badges: plain Pale Pink, no hearts */
+  [id^="shopify-section-"][id$="__collections-grid"] > div,
   [id^="shopify-section-"][id$="__index_trust_badges_3TkKyJ"] { background-color: #FDEAF3; background-image: none; }
 
-  /* Faint heart pattern on the Pale Pink sections */
-  [id^="shopify-section-"][id$="__collections-grid"] > div,
+  /* Faint heart pattern: testimonials only */
   [id^="shopify-section-"][id$="__index_testimonials_wckhT8"] > div {
     background-color: #FDEAF3;
     background-image: url('{{ 'heartwork-hearts-faint.jpg' | asset_url }}');
@@ -50,7 +50,6 @@
     background-repeat: repeat;
   }
   @media (max-width: 767px) {
-    [id^="shopify-section-"][id$="__collections-grid"] > div,
     [id^="shopify-section-"][id$="__index_testimonials_wckhT8"] > div { background-size: 240px 240px; }
   }
 
