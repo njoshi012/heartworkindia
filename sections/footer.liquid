@@ -30,6 +30,27 @@
     --faq-list-hover-color: #D90078;
   }
 
+  /* Footer frame: heart pattern border around the Raspberry + Navy card */
+  .page-footer {
+    background-color: #FFFFFF;
+    background-image: url('{{ 'heartwork-hearts-pattern.jpg' | asset_url }}');
+    background-size: 340px 340px;
+    background-repeat: repeat;
+    padding: 40px 40px;
+  }
+  .page-footer > .footer-top,
+  .page-footer > .footer-content,
+  .page-footer > .footer-bottom { max-width: 1400px; margin-left: auto; margin-right: auto; }
+  .page-footer > .footer-content,
+  .page-footer > .footer-bottom { background-color: #202A44; }
+  .page-footer > .footer-top.subscribe-footer { border-radius: 24px 24px 0 0; }
+  .page-footer > .footer-bottom { border-radius: 0 0 24px 24px; }
+  @media (max-width: 767px) {
+    .page-footer { padding: 16px 12px; background-size: 240px 240px; }
+    .page-footer > .footer-top.subscribe-footer { border-radius: 16px 16px 0 0; }
+    .page-footer > .footer-bottom { border-radius: 0 0 16px 16px; }
+  }
+
   /* Collection card labels: readable over photos */
   #shopify-section-collections-grid .swiper-slide-caption .swiper-slide-text {
     font-weight: 600;
