@@ -337,6 +337,12 @@
     </div>
     <!-- /Two columns -->
 
+    <style>
+      /* Description moved to the bottom: hide the now-empty card on desktop (title shows beside the filters) */
+      @media (min-width: 992px) {
+        .category-page-description:not(:has(.category-page-description-text, swiper-carousel, .card-categories)) { display: none; }
+      }
+    </style>
     {%- if settings.collection_description and collection.description != blank and current_page == 1 -%}
       <div class="collection-bottom-description category-page-description-text text-center mx-auto">
         {{- collection.description -}}
