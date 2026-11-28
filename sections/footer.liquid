@@ -31,14 +31,19 @@
   }
 
   /* Faint heart pattern on the Pale Pink sections */
+  #shopify-section-hero-slideshow,
+  #shopify-section-hero-slideshow > div,
   #shopify-section-collections-grid > div,
   #shopify-section-index_testimonials_wckhT8 > div,
   #shopify-section-index_trust_badges_3TkKyJ {
+    background-color: #FDEAF3;
     background-image: url('{{ 'heartwork-hearts-faint.jpg' | asset_url }}');
     background-size: 340px 340px;
     background-repeat: repeat;
   }
   @media (max-width: 767px) {
+    #shopify-section-hero-slideshow,
+    #shopify-section-hero-slideshow > div,
     #shopify-section-collections-grid > div,
     #shopify-section-index_testimonials_wckhT8 > div,
     #shopify-section-index_trust_badges_3TkKyJ { background-size: 240px 240px; }
