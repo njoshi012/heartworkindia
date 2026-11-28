@@ -70,6 +70,34 @@
     .page-footer .footer-bottom { border-radius: 0 0 16px 16px; }
   }
 
+  /* FAQ category tabs: one horizontal, swipeable row on mobile */
+  @media (max-width: 767px) {
+    .faq-list.faq-list--inline {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: nowrap;
+      justify-content: flex-start !important;
+      gap: 8px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      padding: 0 0 6px;
+      margin: 0;
+    }
+    .faq-list.faq-list--inline::-webkit-scrollbar { display: none; }
+    .faq-list.faq-list--inline > li {
+      flex: 0 0 auto;
+      width: auto;
+      margin: 0;
+    }
+    .faq-list.faq-list--inline > li > a {
+      display: block;
+      white-space: nowrap;
+      padding: 10px 16px;
+      font-size: 13px;
+    }
+  }
+
   /* Collection card labels: readable over photos */
   #shopify-section-collections-grid .swiper-slide-caption .swiper-slide-text {
     font-weight: 600;
