@@ -1,7 +1,9 @@
 {% comment %}theme-check-disable ImgLazyLoading, UndefinedObject, NestedSnippet{% endcomment %}
 <style>
   /* Heartwork brand overrides */
-  .page-footer.mt-global { margin-top: 0; }
+  /* Home page only: coloured sections sit flush, so space above the footer comes from padding */
+  .template-index .page-footer.mt-global { margin-top: 0; }
+  .template-index .page-content { padding-bottom: 80px; }
 
   /* Newsletter band: Raspberry with Mango button */
   .page-footer .footer-top.subscribe-footer { background-color: #D90078; color: #FFFFFF; }
