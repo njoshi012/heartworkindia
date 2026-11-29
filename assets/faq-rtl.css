@@ -118,11 +118,11 @@
   background-color: #fff494
 }
 faq-section .block-accordion .tab-accordion-item:first-child > label {
-  margin-top: -30px
+  margin-top: 0
 }
 @media (max-width:767px) {
   faq-section .block-accordion .tab-accordion-item:first-child > label {
-    margin-top: -20px
+    margin-top: 0
   }
 }
 faq-section .block-accordion .tab-accordion-item-content-inside p:first-of-type {
