@@ -104,8 +104,8 @@
           "type": "collection",
           "settings": {
             "image": "shopify://shop_images/home-collection-pillow.jpg",
-            "title": "Pillow Covers",
-            "link": "/collections/pillow-cases"
+            "title": "Home linen",
+            "link": "/collections/Home linen"
           }
         },
         "tile-3": {
