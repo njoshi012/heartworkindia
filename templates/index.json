@@ -103,6 +103,7 @@
         "tile-4": {
           "type": "collection",
           "settings": {
+            "image": "shopify://shop_images/home-collection-pillow.jpg",
             "title": "Pillow Covers",
             "link": "/collections/pillow-cases"
           }
@@ -117,6 +118,7 @@
         "tile-2": {
           "type": "collection",
           "settings": {
+            "image": "shopify://shop_images/home-collection-table.jpg",
             "title": "Home Accents",
             "link": "/collections/table"
           }
