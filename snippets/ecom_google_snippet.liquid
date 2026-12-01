@@ -60,7 +60,7 @@
       {%- for variant in product.variants -%}
         {
           "@type": "Offer",
-          "price": "{{ variant.price | money_without_currency | replace: ",", "." }}",
+          "price": "{{ variant.price | divided_by: 100.0 }}",
           "priceCurrency": "{{ shop.currency }}",
           "itemCondition": "https://schema.org/NewCondition",
           "url": "{{ shop.secure_url }}{{ variant.url }}",
